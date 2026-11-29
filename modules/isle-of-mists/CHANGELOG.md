@@ -4,7 +4,7 @@ This module's version is its own. It does not follow the E9 Atlas (`modules/tool
 
 ## 0.4.17 (2026-11-29)
 
-- Rivers are baked into the 100-ft hexes (module.json `atlas.bake_rivers`, needs Hexmarch #90; Heph). Bog and trees no longer stand in a river: a hex the river runs through becomes open grass along the bank, and a hex under the water of a wide river (the Bóinn, the Life and the other big rivers) becomes "Lake or river". The painted March PNGs in `atlas/terrain/` are unchanged; the baking happens when the Atlas is built.
+- Rivers are baked into the 100-ft hexes (module.json `atlas.bake_rivers`, needs Hexmarch #90; Heph). Every hex a river's water touches rolls d6 + 6 × the share of the hex it covers: 1–2 no change, 3–4 bog, 5 or more water ("Lake or river"). Wide rivers such as the Bóinn at Trim become a strip of water hexes, and small streams leave scattered pools and marsh. The river lines are still drawn. The painted March PNGs in `atlas/terrain/` are unchanged; the baking happens when the Atlas is built.
 
 ## 0.4.16 (2026-11-18)
 
