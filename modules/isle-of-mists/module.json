@@ -5,7 +5,7 @@
  ],
  "title": "Beyond the Pale: The Isle of Mists, 1422",
  "short": "Beyond the Pale · The Isle of Mists, 1422",
- "version": "0.4.16",
+ "version": "0.4.17",
  "license": "CC-BY-4.0",
  "languages": {"ga": "Gaeilge", "en": "English"},
  "starts": [
@@ -135,7 +135,8 @@
    {"name": "St Kevin's Way", "class": "trail", "via": ["Cill Chuillinn", "Gleann Dá Loch"]},
    {"name": "The Lough Derg path", "class": "trail", "via": ["Mainistir Easa Rua", [54.596, -7.866]]}
   ],
-  "real": {"modern_water": [[53.13, -6.55, 4]]}
+  "real": {"modern_water": [[53.13, -6.55, 4]]},
+  "bake_rivers": true
  },
  "league": {
   "hex_mi": 0.5,

@@ -2,6 +2,10 @@
 
 This module's version is its own. It does not follow the E9 Atlas (`modules/tools/ATLAS_VERSION`) or the E9 Companion; a change to the tools or apps alone never bumps it. Bump it only for changes to this module's content (text, sites, creatures, encounters, maps), using the rules in [WORKFLOWS.md](../WORKFLOWS.md#versioning).
 
+## 0.4.17 (2026-11-29)
+
+- Rivers are baked into the 100-ft hexes (module.json `atlas.bake_rivers`, needs Hexmarch #90; Heph). Every hex a river's water touches rolls d6 + 6 × the share of the hex it covers: 1–2 no change, 3–4 bog, 5 or more water ("Lake or river"). Wide rivers such as the Bóinn at Trim become a strip of water hexes, and small streams leave scattered pools and marsh. The river lines are still drawn. The painted March PNGs in `atlas/terrain/` are unchanged; the baking happens when the Atlas is built.
+
 ## 0.4.16 (2026-11-18)
 
 - The Trim road crosses the Bóinn on the original medieval bridge at 53.556035, -6.791022, off the keep's north-west corner (Heph). On the keep's bank the road sweeps in one smooth curve close under the west wall and past the north-west tower to the bridge (Heph), then runs north to Baile Átha Buí. It no longer fords the river west of the keep, so the gate crossing serves only the keep. The bridge stretch is a traced course, so module.json now lists the Trim road in three pieces.
