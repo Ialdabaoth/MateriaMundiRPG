@@ -2052,28 +2052,6 @@
       "summary": "Shapeshifting cephalopod that poses as loot."
     },
     {
-      "id": "roper",
-      "name": "Roper",
-      "kind": "monster",
-      "page": 153,
-      "level": 8,
-      "size": "Large",
-      "movement": "Climb 3 paces",
-      "armor": "3",
-      "hp": "8d6 + 6 SP",
-      "attacks": "4 tentacles (grapple), bite (1d6 piercing)",
-      "saves": {
-        "death": 5,
-        "hold": 5,
-        "blast": 5,
-        "trick": 9,
-        "curse": 7,
-        "fear": 7
-      },
-      "feat": "Hard shell; paralyzing bite; nest of 1d6+1 piercers on the ceiling. Yields stone materia.",
-      "summary": "Stalagmite-like mollusc that drops on prey."
-    },
-    {
       "id": "wisp",
       "name": "Wisp",
       "kind": "fair folk",
@@ -3888,7 +3866,8 @@
           "stealth"
         ]
       },
-      "feat": "Hard Shell - A stoneconch’s structure points must be depleted before any hit point damage may be dealt, unless the attacker achieves a critical hit."
+      "feat": "Hard Shell - A stoneconch’s structure points must be depleted before any hit point damage may be dealt, unless the attacker achieves a critical hit.",
+      "summary": "Stalagmite-like mollusc that drops on prey."
     }
   ]
 }

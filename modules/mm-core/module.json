@@ -11,7 +11,7 @@
  "equipment": "equipment.json",
  "bestiary": "bestiary.json",
  "requires": {
-  "e9-core": "^0.2"
+  "e9-core": "^0.1"
  },
  "extends": "e9-core"
 }
