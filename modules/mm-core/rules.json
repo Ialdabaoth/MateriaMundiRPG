@@ -444,7 +444,7 @@
   },
   {
    "id": "beastfolk",
-   "name": "Beastfolk",
+   "name": "Beastfolk (strong)",
    "height": "5d6+50",
    "enhanced": [
     "str",
@@ -561,7 +561,7 @@
   },
   {
    "id": "beastfolk-wise",
-   "name": "Beastfolk (wise)",
+   "name": "Beastfolk (clever)",
    "height": "5d6+50",
    "enhanced": [
     "dex",
