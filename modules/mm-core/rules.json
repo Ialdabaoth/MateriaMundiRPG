@@ -56,7 +56,8 @@
   {
    "id": "human",
    "name": "Human",
-   "height": "4d6+55",
+   "height": "4d6+54",
+   "weight": "(2d6+H-45)x5",
    "enhanced": [],
    "deficient": [],
    "classes": [
@@ -73,7 +74,8 @@
   {
    "id": "dwarf",
    "name": "Dwarf",
-   "height": "2d6+30",
+   "height": "4d6+54",
+   "weight": "(2d6+H)x2",
    "enhanced": [
     "con",
     "str"
@@ -95,7 +97,8 @@
   {
    "id": "elf",
    "name": "Elf",
-   "height": "3d6+50",
+   "height": "4d6+54",
+   "weight": "(2d6+H-45)x4",
    "enhanced": [
     "dex",
     "wis"
@@ -118,6 +121,7 @@
    "id": "gnome",
    "name": "Gnome",
    "height": "1d6+30",
+   "weight": "(1d6+H)/2",
    "enhanced": [
     "dex",
     "cha"
