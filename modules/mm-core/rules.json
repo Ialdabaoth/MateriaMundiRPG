@@ -463,7 +463,101 @@
      "summary": "Pucca have a natural animal form they can wild shape into without a talisman. Centaurs have an animal's body below the waist and all its movement abilities."
     }
    ],
-   "note": "Fauns, pucca and centaurs; the subtype roll (pp. 135-136) sets which kind: owl and fox fauns, fox and owl pucca (Reyngarou, Stryx), garda and merfolk are the wise kind (Dex/Wis, expert + druid); all others are Str/Dex, fighter + druid."
+   "note": "Fauns, pucca and centaurs; the subtype roll (pp. 135-136) sets which kind: owl and fox fauns, fox and owl pucca (Reyngarou, Stryx), garda and merfolk are the wise kind (Dex/Wis, expert + druid); all others are Str/Dex, fighter + druid.",
+   "subtypes": [
+    {
+     "id": "goat-faun",
+     "name": "Goat faun",
+     "page": 135
+    },
+    {
+     "id": "wolf-faun",
+     "name": "Wolf faun",
+     "page": 135
+    },
+    {
+     "id": "cat-faun",
+     "name": "Cat faun",
+     "page": 135
+    },
+    {
+     "id": "deer-faun",
+     "name": "Deer faun",
+     "page": 135
+    },
+    {
+     "id": "arktoi",
+     "name": "Arktoi",
+     "page": 135,
+     "form": "Bear"
+    },
+    {
+     "id": "caitshee",
+     "name": "Caitshee",
+     "page": 135,
+     "form": "Cheetah"
+    },
+    {
+     "id": "loupgarou",
+     "name": "Loupgarou",
+     "page": 135,
+     "form": "Wolf"
+    },
+    {
+     "id": "sea-selkie",
+     "name": "Sea Selkie",
+     "page": 135,
+     "form": "Seal"
+    },
+    {
+     "id": "daimgarou",
+     "name": "Daimgarou",
+     "page": 135,
+     "form": "Deer"
+    },
+    {
+     "id": "river-selkie",
+     "name": "River Selkie",
+     "page": 135,
+     "form": "Otter"
+    },
+    {
+     "id": "tagashee",
+     "name": "Tagashee",
+     "page": 135,
+     "form": "Badger"
+    },
+    {
+     "id": "cervitaur",
+     "name": "Cervitaur",
+     "page": 136,
+     "summary": "Deer or small elk lower body: dash 40 paces unencumbered; difficult terrain is easy."
+    },
+    {
+     "id": "hippocentaur",
+     "name": "Hippocentaur",
+     "page": 136,
+     "summary": "Small pony lower body: dash 30 paces, 20 encumbered."
+    },
+    {
+     "id": "leotaur",
+     "name": "Leotaur",
+     "page": 136,
+     "summary": "Cheetah lower body: dash 40 paces unencumbered; difficult terrain is easy."
+    },
+    {
+     "id": "serpentfolk",
+     "name": "Serpentfolk",
+     "page": 136,
+     "summary": "Great snake lower body: not hobbled prone, dash 20 paces prone; tail grapple, reach 2 paces; saves vs. Hold to stay put are harder unless wrapped around something."
+    },
+    {
+     "id": "ettercap",
+     "name": "Ettercap",
+     "page": 136,
+     "summary": "Giant spider lower body: climb without an Agility check, dash 20 paces climbing; easy to avoid being knocked over or moved."
+    }
+   ]
   },
   {
    "id": "beastfolk-wise",
@@ -486,7 +580,43 @@
      "summary": "Pucca have a natural animal form they can wild shape into without a talisman. Centaurs have an animal's body below the waist and all its movement abilities."
     }
    ],
-   "note": "Fauns, pucca and centaurs; the subtype roll (pp. 135-136) sets which kind: owl and fox fauns, fox and owl pucca (Reyngarou, Stryx), garda and merfolk are the wise kind (Dex/Wis, expert + druid); all others are Str/Dex, fighter + druid."
+   "note": "Fauns, pucca and centaurs; the subtype roll (pp. 135-136) sets which kind: owl and fox fauns, fox and owl pucca (Reyngarou, Stryx), garda and merfolk are the wise kind (Dex/Wis, expert + druid); all others are Str/Dex, fighter + druid.",
+   "subtypes": [
+    {
+     "id": "owl-faun",
+     "name": "Owl faun",
+     "page": 135
+    },
+    {
+     "id": "fox-faun",
+     "name": "Fox faun",
+     "page": 135
+    },
+    {
+     "id": "reyngarou",
+     "name": "Reyngarou",
+     "page": 135,
+     "form": "Fox"
+    },
+    {
+     "id": "stryx",
+     "name": "Stryx",
+     "page": 135,
+     "form": "Owl"
+    },
+    {
+     "id": "garda",
+     "name": "Garda",
+     "page": 136,
+     "summary": "Small; owl, magpie, crow or raven head and shoulders and great wings: fly 20 paces as a dash when unencumbered. Small Size."
+    },
+    {
+     "id": "merfolk",
+     "name": "Merfolk",
+     "page": 136,
+     "summary": "Dolphin or porpoise lower body: hobbled on land, dash 30 paces underwater."
+    }
+   ]
   },
   {
    "id": "troll",
