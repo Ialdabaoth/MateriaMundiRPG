@@ -13,6 +13,10 @@
 .c-title { left: 26%; top: 5.2%; width: 64.5%; height: 9.6%; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 5.6cqw; line-height: 1.05; text-wrap: balance; }
 .c-type { left: 26%; top: 15.1%; width: 64.5%; height: 3.2%; display: flex; align-items: center; justify-content: center; font-style: italic; font-size: 3.7cqw; white-space: nowrap; }
 .c-title, .c-type { color: var(--card-line, #231f20); }
+/* The back (card-magic-back.html on card-magic-back.svg, Heph 2026-12-08): the symbol fills the centre circle. The
+   darker band is --card-field, a mix of the card's ornament and line colours unless a system sets its own. */
+.c-back-icon { left: 26.7%; top: 36%; width: 46.6%; height: 28%; }
+.card-face { --card-field: color-mix(in srgb, var(--card-ornament, #dcddde) 58%, var(--card-line, #231f20)); }
 /* Card colours (Heph 2026-12-08): --card-ornament fills the light bands and circle, --card-line draws the borders,
    title and type. Divine is gold; primal and arcane go by element; dweomers keep the art's grey. */
 .sys-divine { --card-ornament: #f2e4b5; --card-line: #6e4f0c; }
