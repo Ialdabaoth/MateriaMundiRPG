@@ -11,6 +11,18 @@
   "bestiary",
   "lore"
  ],
+ "kinds": {
+  "magic-user": {
+   "page": 14,
+   "features": [
+    {
+     "name": "Prepared Magic",
+     "level": 1,
+     "text": "At first level, a Magic-User chooses a form of magic that they will learn to prepare. Each kind of magic is sufficiently different that a magic-user may only ever learn one kind; thus magic-user characters are often referred to by their type of magic (Wizard, Priest, Druid, or Dweomersmith) rather than \"magic-users\"."
+    }
+   ]
+  }
+ },
  "origins": [
   {
    "id": "human",

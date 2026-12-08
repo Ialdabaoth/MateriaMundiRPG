@@ -1109,7 +1109,8 @@
       "senses": "Hearing (superior)",
       "behavior": "1 curious, 2-5 wary, 6 aggressive",
       "feat": "Can turn invisible until it attacks; may cast a major illusion of itself up to 5 paces away.",
-      "summary": "Large grinning cat with prehensile whisker-tendrils."
+      "summary": "Large grinning cat with prehensile whisker-tendrils.",
+      "text": "A barrow-cat is a large feline the size of a leopard with large, luminous eyes and a wide face with an oversized grinning mouth. Exceptionally long and prehensile tendrils extend from either side of its face like a pair of animated whiskers, each terminating in a ‘tuft’ of fur and true whiskers. The most common coloring for a barrow-cat is black, often with a white ‘star’ pattern on its chest."
     },
     {
       "id": "keryne",
@@ -1150,7 +1151,8 @@
       },
       "behavior": "Intelligent and malevolent",
       "feat": "Can cast beguile or fey illusion to lure mortals.",
-      "summary": "Snow-white hunthind with golden antlers."
+      "summary": "Snow-white hunthind with golden antlers.",
+      "text": "A keryne, also sometimes called a hunthind (female hunthart), is a snow-white deer or elk with gleaming golden antlers and hooves, piercing ice-blue eyes, and impossibly graceful movements."
     },
     {
       "id": "chuckboe",
@@ -1189,7 +1191,8 @@
         ]
       },
       "behavior": "1-2 curious, 3 wary, 4-6 aggressive",
-      "summary": "Flightless predatory bird; raised as a mount."
+      "summary": "Flightless predatory bird; raised as a mount.",
+      "text": "A chuckboe is a large flightless predatory bird with a massive, curved beak for tearing flesh, powerful legs, and vibrant colors. Barbarian tribes sometimes raise chuckboes as mounts."
     },
     {
       "id": "omencrow",
@@ -1230,7 +1233,8 @@
       },
       "behavior": "Intelligent and curious",
       "feat": "Casts as a druid and can cast mage hand.",
-      "summary": "Sapient, speech-capable crow."
+      "summary": "Sapient, speech-capable crow.",
+      "text": "An omencrow appears to be an oversized crow, magpie or raven with unusually intelligent eyes. They are sapient, and fully capable of learning mortal speech."
     },
     {
       "id": "firefox",
@@ -1271,7 +1275,8 @@
       },
       "behavior": "Intelligent and curious",
       "feat": "Casts as a druid.",
-      "summary": "Fox with a glowing, fanning tail."
+      "summary": "Fox with a glowing, fanning tail.",
+      "text": "A firefox appears to be a normal fox until it begins weaving glamour, at which point its tail begins to glow and fan out into multiple separate tails."
     },
     {
       "id": "dire-vole",
@@ -1311,7 +1316,8 @@
       },
       "behavior": "1 fearful, 2-3 wary, 4-6 aggressive",
       "feat": "Digs through solid earth at full dash speed, then leaps out to sneak attack.",
-      "summary": "Cat-sized vole with lightning reflexes."
+      "summary": "Cat-sized vole with lightning reflexes.",
+      "text": "A direvole seems to be the product of Faerie's odd sense of humor - a nearly cat-sized vole or shrew with lightning reflexes."
     },
     {
       "id": "phoenix",
@@ -1351,7 +1357,8 @@
       },
       "behavior": "1-3 curious, 4-5 wary, 6 aggressive",
       "feat": "Casts any Flame-based primal glamour; once per day, a primal revive.",
-      "summary": "Fiery raptor with a peacock's tail."
+      "summary": "Fiery raptor with a peacock's tail.",
+      "text": "A phoenix is a magnificent raptor nearly the size of a man, resembling an eagle with a peacock’s tail. Its feathers range from a deep red and ruddy purple at the neck and body, to a brilliant golden-orange at the wings and tail, which are adorned with an array of brightly glowing eyespots like embers from a fire."
     },
     {
       "id": "frostfang",
@@ -1392,7 +1399,8 @@
       "senses": "Smell (superior), Hearing (superior)",
       "behavior": "Semi-Intelligent",
       "feat": "Can cast call storm or the cone of cold spell.",
-      "summary": "Enormous white direwolf of winter."
+      "summary": "Enormous white direwolf of winter.",
+      "text": "A frostfang is an enormous white direwolf capable of summoning and controlling ice, snow, and winter storms."
     },
     {
       "id": "roc",
@@ -1433,7 +1441,8 @@
       "senses": "Sight (superior)",
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "feat": "Can lift and carry up to 4 tons.",
-      "summary": "Giant eagle the size of a horse."
+      "summary": "Giant eagle the size of a horse.",
+      "text": "A roc is a vast eagle the size of a horse, with a wingspan of 30 feet. Most are brown or grey."
     },
     {
       "id": "thunderbird",
@@ -1473,7 +1482,8 @@
       },
       "behavior": "1 curious, 2-5 wary, 6 aggressive",
       "feat": "Casts any Air-aspected primal glamour.",
-      "summary": "Storm-cloud eagle."
+      "summary": "Storm-cloud eagle.",
+      "text": "A thunderbird resembles a vast eagle the size of a horse, with black feathers streaked with gold and light blue reflective patches. The air around a thunderbird condenses into storm clouds as it flies, and the tips of its feathers crackle and glow with static electricity."
     },
     {
       "id": "landshark",
@@ -1513,7 +1523,8 @@
       },
       "behavior": "always aggressive",
       "feat": "Digs through solid earth at full dash speed, then leaps out with a 10-foot sneak attack.",
-      "summary": "Ox-sized fairy armadillo; always aggressive."
+      "summary": "Ox-sized fairy armadillo; always aggressive.",
+      "text": "The odd creature known as the \"landshark\" resembles a fairy armadillo the size of an ox, with an armored forehead and a fin-like bony protrusion on its back."
     },
     {
       "id": "kelpie",
@@ -1553,7 +1564,8 @@
       },
       "behavior": "Semi-Intelligent",
       "feat": "Casts beguile, fey illusion, mirage, and tidal wave glamours.",
-      "summary": "River-otter that drowns mortals it lures into water."
+      "summary": "River-otter that drowns mortals it lures into water.",
+      "text": "Kelpies are large river-otters with elongated faces that somewhat resemble a horse's. They attempt to lure mortals into the water, where they can drown and eat them."
     },
     {
       "id": "hippogryph",
@@ -1594,7 +1606,8 @@
       "senses": "Sight (superior)",
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "feat": "Gains +2d6 damage to each attack when injured.",
-      "summary": "Horse-bodied griffon with a kite's head."
+      "summary": "Horse-bodied griffon with a kite's head.",
+      "text": "A hippogryph is a type of griffon, a fey beast that merges a large mammal with a bird of prey. Its body and hindlegs are those of a large warhorse, while its wings, neck, and head are those of a giant red kite, and its forelegs end in a kite’s raptor-claws."
     },
     {
       "id": "leogryph",
@@ -1635,7 +1648,8 @@
       "senses": "Sight (superior)",
       "behavior": "1 curious, 2-3 wary, 4-6 aggressive",
       "feat": "Gains +2d6 damage to each attack when injured.",
-      "summary": "Lion-bodied griffon with an eagle's head."
+      "summary": "Lion-bodied griffon with an eagle's head.",
+      "text": "A leogryph’s body and hindlegs are those of a lion, while its wings, neck, and head are those of a giant eagle, and its forelegs end in an eagle’s raptor-claws."
     },
     {
       "id": "ursagryph",
@@ -1677,7 +1691,8 @@
       "senses": "Sight (superior)",
       "behavior": "1 curious, 2 wary, 3-6 aggressive",
       "feat": "Gains +2d6 damage to each attack when injured.",
-      "summary": "Bear-bodied griffon; a slow, silent flier."
+      "summary": "Bear-bodied griffon; a slow, silent flier.",
+      "text": "An ursagryph’s body and hindlegs are those of a brown or white bear, while its wings, neck, and head are those of a giant horned or snowy owl. Unlike other griffins, ursagryphs are usually slow fliers, although their wings are almost entirely silent."
     },
     {
       "id": "nightmare",
@@ -1719,7 +1734,8 @@
       "senses": "A nightmare can smell fear, giving it",
       "behavior": "Intelligent and malevolent",
       "feat": "Casts beguile, fey illusion, or sleep glamours, and cause fear. Senses fear.",
-      "summary": "Starved black warhorse with vulture wings."
+      "summary": "Starved black warhorse with vulture wings.",
+      "text": "A nightmare appears to be a large black warhorse, but starved enough that its ribs show through its sides. Two black vulture-wings sprout from its shoulder blades."
     },
     {
       "id": "pegasus",
@@ -1760,7 +1776,8 @@
       },
       "behavior": "1-2 curious, 3-5 wary, 6 aggressive",
       "feat": "Can spend 1 glamour to fly up to 160 paces.",
-      "summary": "White winged warhorse."
+      "summary": "White winged warhorse.",
+      "text": "A pegasus appears to be a large white warhorse, with two vast white gull-wings sprouting from its shoulder blades."
     },
     {
       "id": "unicorn",
@@ -1802,7 +1819,8 @@
       "senses": "Emotion Sense",
       "behavior": "Intelligent - 1-4 wary, 5-6 friendly",
       "feat": "Casts sanctuary and cure critical wounds miracles. Intelligent.",
-      "summary": "Intelligent horned horse; often speaks."
+      "summary": "Intelligent horned horse; often speaks.",
+      "text": "A unicorn appears to be a slender horse, similar to an Arabian breed, with pearlescent hooves and a spiraling pearlescent horn growing from its forehead."
     },
     {
       "id": "rustgrub",
@@ -1838,7 +1856,8 @@
       },
       "senses": "Can sense ferrous metals up to 5 paces",
       "feat": "Rust metal; spits corrosive saliva (2 glamour). Yields water and stone materia.",
-      "summary": "Metal-eating larva of the rust hulk."
+      "summary": "Metal-eating larva of the rust hulk.",
+      "text": "Rustgrubs are the larvae of rust hulks, which are capable of chewing through and digesting metal. They are attracted to iron and steel but ignore flesh.\n\nHarvesting - If properly harvested, a rustgrub yields 2d6 materia charges, half of which are water materia and half of which are stone materia.\n\nRust Metal - A rustgrub’s saliva will reduce the effectiveness of any steel weapon, shield, or armor by 1 point per round until it is either washed off, or the gear is completely destroyed. Any non-metallic gear with steel or iron fasteners instead makes a 12+ saving throw each round that it is exposed.\n\nSpit - A rustgrub has two glamour, which it can spend to propel a gob of corrosive saliva at anyone within 3 paces that it senses is wearing steel armor or wielding a steel weapon (treat as a range 1 thrown attack). This deals zero hit point damage, but begins sundering steel weapons and armor at 1 point per round until it is washed off, or the gear is completely destroyed."
     },
     {
       "id": "bloodstirge",
@@ -1876,7 +1895,8 @@
       },
       "senses": "Can sense warm-blooded creatures",
       "feat": "Drains Constitution each round until it's knocked off; can carry disease.",
-      "summary": "Giant mosquito that drains blood in swarms."
+      "summary": "Giant mosquito that drains blood in swarms.",
+      "text": "Bloodstirges are giant, bloated mosquitoes with powerful gripping claws on their forelegs. While not particularly dangerous alone, a large swarm of bloodstirges can drain a mortal of blood in seconds.\n\nDrain Blood - A bloodstirge that latches onto a victim will stay attached for 1d6 combat rounds. Each round, the victim must save vs. Death or suffer -1 to Constitution (reducing both hit points and maximum hit points accordingly).\n\nLost Constitution is healed via bedrest before any hit point damage is regained naturally. It can also be healed with a restoration miracle.\n\nDisease Carrier - A creature bitten by a stirge that achieves a critical hit, or a creature with a stirge latched onto it when that stirge is killed, must make a saving throw vs. Death or contract a nasty bloodborne infection."
     },
     {
       "id": "fire-beetle",
@@ -1911,7 +1931,8 @@
         ]
       },
       "feat": "Flamethrower: 3 glamour for a 4-pace cone of flame, 2d6 fire damage. Yields flame materia.",
-      "summary": "Glowing beetle that sprays flammable acid."
+      "summary": "Glowing beetle that sprays flammable acid.",
+      "text": "Fire beetles are massive beetles the size of a large dog, with brightly glowing patches on the sides of their head and abdomen. When threatened, they can produce a corrosive and highly flammable substance, which they then ignite and spray at the source of the threat.\n\nHarvesting - If properly harvested, a fire beetle yields 3d6 charges of flame materia.\n\nBioluminescence - A fire beetle’s lightspots produce bright light out to 2 paces, and dim light out to 5 paces.\n\nFlamethrower - A fire beetle has three points of glamour, which it can use to generate a 4-pace cone of flame in front of it that inflicts 2d6 fire damage."
     },
     {
       "id": "cave-spider",
@@ -1948,7 +1969,8 @@
         ]
       },
       "feat": "Ensnaring web; poison bite; web tremors sense creatures near its lair.",
-      "summary": "Overgrown faerie spider; webs cover its lair."
+      "summary": "Overgrown faerie spider; webs cover its lair.",
+      "text": "Cave Spiders are overgrown spiders infused with energy from faerie. While some cave spiders foray aboveground, most make their homes in dark caverns or abandoned ruins, where they can spin elaborate webs to trap prey. Cave spider silk is an important ingredient in various alchemical potions and magic items.\n\nHarvesting - A cave spider’s web can be harvested for 4d6 dinar worth of spider silk.\n\nEnsnaring Web - A creature grappled by the spider is restrained and immediately wrapped in webbing, immobilizing the victim until it saves to break free.\n\nPoison Bite - A cave spider’s bite inflicts ongoing poison damage, making the victim's movement and actions slower until they make a successful save vs. Hold.\n\nWeb Tremors - Cave spiders will lay almost invisibly thin strands of webbing across a large area surrounding their lair that conduct vibrations back to the spider, allowing it to sense the presence of any creature within 5’ of its web. Vibrations as subtle as breathing or a heartbeat can be picked up by the web. A cave spider’s webbing will typically stretch to cover an area up to 100’ from its lair."
     },
     {
       "id": "gelatinous-ooze",
@@ -1979,7 +2001,8 @@
         ]
       },
       "feat": "Paralyzing mucus; digestion heals it; splits when cut below half hit points.",
-      "summary": "Mindless, transparent slime that engulfs and digests."
+      "summary": "Mindless, transparent slime that engulfs and digests.",
+      "text": "Gelatinous Oozes are giant slime-mold colonies infused with water materia, making them nearly transparent and enhancing their acidic mucus to supernatural levels. An ooze is a mindless creature, which simply moves forward inexorably as it engulfs and digests any organic matter that it comes across - leaving inorganic material embedded in its bulk. While in a corridor less than 3 paces wide, the ooze’s shape perfectly fills the entire corridor to a depth and height of 10 feet.\n\nHarvesting - An ooze’s gelatinous remains can be alchemically processed to render 5d6 charges of water materia.\n\nParalyzing Mucus - Any creature grappled by the ooze suffers acid damage from a dissolve attack at the end of the round, and must also save vs. Hold to not be rendered helpless. Any creature that succeeds is hobbled and its actions are slower, but it may attempt to escape the ooze’s grapple on its next action with another hard save vs. Hold.\n\nDigestion - Any acid damage dealt to a living creature by the ooze also heals the ooze for that many hit points. If this increases the ooze above its current maximum hit points, it immediately increases in size until it can accommodate its new hit point total.\n\nMitosis - A large ooze that is reduced to half its hit points by weapon damage splits into two medium-sized oozes, each with half the original creature’s starting hit points; a medium ooze splits into two small oozes, and a small ooze splits into two tiny oozes."
     },
     {
       "id": "rust-hulk",
@@ -2010,7 +2033,8 @@
         "cha": 0
       },
       "feat": "Hard shell; frenzy when damaged. Yields stone materia.",
-      "summary": "Beetle-gorilla that eats metal."
+      "summary": "Beetle-gorilla that eats metal.",
+      "text": "Rust hulks appear to be a cross between a giant beetle and a gorilla, with a dark brown shell made of rusted iron.\n\nHarvesting - If properly harvested, a rust hulk yields 6d6 charges of stone materia.\n\nHard Shell - A rust hulk’s structure points must be depleted before any hit point damage may be dealt, unless the attacker achieves a critical hit.\n\nFrenzy - When any hit point damage is inflicted on a rust hulk, it may make two melee attacks on its next action."
     },
     {
       "id": "mimic",
@@ -2049,7 +2073,8 @@
         ]
       },
       "feat": "Crushing hug (1d6 bashing per round); poison bite; camouflage as treasure. Yields fey or dream materia.",
-      "summary": "Shapeshifting cephalopod that poses as loot."
+      "summary": "Shapeshifting cephalopod that poses as loot.",
+      "text": "Mimics are a strange kind of air-breathing cephalopod, which can adjust its coloration and shape to match nearly any small or medium object. Mimics are extraordinarily clever animals; a mimic in a dungeon will often transform itself into the appearance of valuable treasure, in order to lure unwary adventurers close. Once its prey is close enough, it lashes out with six long, rope-like tentacles to draw the victim towards its beak.\n\nHarvesting - If properly harvested, a mimic yields 7d6 charges of dream materia.\n\nCrushing Hug - A mimic’s tentacles begin squeezing once they grapple a target, dealing 1d6 blunt damage per round. Biting any target that it has already grappled is easier.\n\nPoison Bite - Any creature bitten by a mimic is poisoned, slowing its movement and actions until it successfully saves vs. Hold.\n\nCamouflage - Detecting a camouflaged mimic is a hard Alertness check. Mimics prefer to attack from ambush with their grappling tentacles; a hidden mimic can sneak attack. A successful sneak attack also hobbles its target."
     },
     {
       "id": "wisp",
@@ -2083,7 +2108,8 @@
         ]
       },
       "feat": "Primal magic: a first-circle glamour of its element. Regenerates at sunrise or sunset. Can serve a druid as a familiar.",
-      "summary": "Elemental bundle of materia; nearly indestructible."
+      "summary": "Elemental bundle of materia; nearly indestructible.",
+      "text": "Wisps are tiny, barely-sentient bundles of materia that occasionally manifest within faerie. Nearly indestructible, a wisp that suffers any damage at all will dissipate, then re-form at the next sunrise or sunset. Wisps come in five elemental aspects – stone, water, wood, air, and flame. Wisps are believed to be the “larval” form of other fair folk, eventually evolving into more powerful forms once they have gained enough experience to choose a coherent shape and personality.\n\nDeath — Hold — Blast 12+ Trick 15+ Curse 14+ Fear 12+\n\nPrimal Magic - The wisp has one glamour, which it can use to cast a first-circle primal glamour of its element.\n\nFamiliar Pact - By swearing a mutual geas with a druid, a wisp's glamour pool grows with the druid's level, allowing it to cast any glamour of its element by spending glamour equal to the desired effect's circle. A bonded wisp's glamour pool is equal to one third its druid's level, rounded up.\n\nRegeneration - A Wisp reduced to 0 hit points does not die, but instead regenerates at the next sunrise or sunset, emerging out of the nearest natural occurrence of its element."
     },
     {
       "id": "pixie",
@@ -2124,7 +2150,8 @@
         ]
       },
       "feat": "Casts primal magic as a druid.",
-      "summary": "Tiny fey wellspring of primal magic."
+      "summary": "Tiny fey wellspring of primal magic.",
+      "text": "Pixies appear to be diminutive elves with beautiful, diaphanous insect wings that sparkle in iridescent colors. All pixies are natural wellsprings of primal fey magic – a newborn pixie is able to cast primal glamours almost as quickly as a newborn foal is able to take its first steps. Pixies tend to see their magic as a natural extension of themselves, and thus do not usually think to use tools or technology the way the “big folk” do. A pixie is typically too small to wield a weapon larger than a sewing needle.\n\nPrimal Magic - As a druid."
     },
     {
       "id": "goodfellow",
@@ -2165,7 +2192,8 @@
         ]
       },
       "feat": "Casts primal magic as a druid. Can seal a promise as a sworn geas for 3 glamour.",
-      "summary": "Fair Folk posing as a traveler; trades aid for secrecy."
+      "summary": "Fair Folk posing as a traveler; trades aid for secrecy.",
+      "text": "Goodfellow are Fair Folk that wander deserted highways and unbroken earth, pretending to be mortal travelers. They may appear as any kind of mortal imaginable, but often appear as an elf, gnome, or goblin. A goodfellow will often have a particular unusual feature that might reveal their fey nature to a perceptive mortal - such as backward-facing hands or feet, eyes that don’t reflect the light as they should, or hair that blows the wrong way in the wind.\n\nA goodfellow that is spotted for what it is will typically immediately promise aid of some kind to the “clever mortal” that saw through its disguise, in exchange for a promise in kind to never tell another mortal soul about its true nature. Keeping this promise will usually “reward” the mortal with an even mixture of aid and mischief, while breaking the promise - even accidentally - will curse the mortal with no end of bad luck.\n\nPrimal Magic - As a druid.\n\nGeas - Once per encounter as its action, the goodfellow can spend three glamour to cause any promise made or implied to become a sworn geas, binding the speaker to its word."
     },
     {
       "id": "boggle",
@@ -2206,7 +2234,8 @@
         ]
       },
       "feat": "Shapeshifts to mimic any creature it has observed closely (3 glamour).",
-      "summary": "Grey goblin-faced shapechanger."
+      "summary": "Grey goblin-faced shapechanger.",
+      "text": "In their natural form, boggles appear to be small, twisted grey goblins with oversized heads, eyes, and hands. They frequently change shape to attempt to frighten away interlopers, taking on the form and apparent behavior of any living thing that they have observed long enough to mimic.\n\nShapeshift - The boggle has three glamour. It can spend one glamour as an exploration action to change its appearance and voice to match any other small, medium, or large creature it has closely observed for one previous exploration turn."
     },
     {
       "id": "thyrs",
@@ -2245,7 +2274,8 @@
         ]
       },
       "feat": "Regenerates by spending glamour; turned to stone in sunlight.",
-      "summary": "Stone troll of barbarian tribes."
+      "summary": "Stone troll of barbarian tribes.",
+      "text": "Thyrsa are a form of stone troll that form barbarian tribes across the wilds of Europa. All thyrsa have an innate affinity for stone and an aversion to sunlight, suffering 2d6 petrification damage per round when in bright sunlight, or 1d6 damage per round when in dim or diffuse sunlight.\n\nThyrsa are intelligent creatures, and often have an expert or druid class template. While often solitary, more sociable trolls occasionally gather together in family dwellings, or even establish small villages.\n\nRegenerate - The thyrs may spend one glamour to roll a hit die, then recover that many hit points.\n\nStoneheart - Thyrsa lose their regeneration ability until the next sunrise or sunset when exposed to sunlight, which inflicts 2d6 damage per round until the troll is turned to stone. At the next sunset, a troll that has been turned to stone immediately un-petrifies and rolls all its hit dice to heal."
     },
     {
       "id": "hag",
@@ -2285,7 +2315,8 @@
         ]
       },
       "feat": "Casts primal magic as a druid. Illusions and enslaved goblin-orc tribes.",
-      "summary": "Fear-of-strangers nightmare in an old woman's guise."
+      "summary": "Fear-of-strangers nightmare in an old woman's guise.",
+      "text": "Hags are fair folk nightmares that embody mortals’ fear of strangers and sorcery. In their natural form, a hag appears to be a hideously ugly, impossibly old woman with a maw full of razor-sharp teeth. However, most hags will cast illusions over themselves and their surroundings, most often in order to appear as kindly old women living in warm, inviting cottages.\n\nHags collect all manner of magical trinkets, regardless of their use to the hag, but items that aid in weaving illusions are especially coveted. They also delight in enslaving mortals, and turning them to cannibalism and depravity. A hag will occasionally “adopt” a goblin orc tribe, granting them magical protection in exchange for any shiny baubles they can bring back from their raids. Primal Magic -As a druid."
     },
     {
       "id": "oreiad",
@@ -2324,7 +2355,8 @@
         ]
       },
       "feat": "Casts Stone- or Fey-aspected glamours. Regenerates on natural stone.",
-      "summary": "Stone nymph bound to a boulder or vein."
+      "summary": "Stone nymph bound to a boulder or vein.",
+      "text": "Oreiades are nymphs that bind themselves to the earth itself, usually to a particular large boulder, vein of crystal, or precious metal.\n\nPrimal Magic - The oreiad has 7 glamour, and may cast any Stone or Wyrd glamour by spending glamour equal to its circle.\n\nRecharge - As its action, the oreiad may regain one glamour if it is touching solid unbroken earth or natural stone or bedrock.\n\nRegenerate - As its action, the oreiad rolls 1d6+3 and heals that many hit points, or one structure point if the die rolls a '6'. The oreiad must be on natural stone or bedrock to perform this action."
     },
     {
       "id": "naiad",
@@ -2363,7 +2395,8 @@
         ]
       },
       "feat": "Casts Water- or Fey-aspected glamours. Regenerates in its waters.",
-      "summary": "Water nymph bound to a river or lake."
+      "summary": "Water nymph bound to a river or lake.",
+      "text": "Like all nymphs, Naiadae are fey spirits that choose to bind themselves to the Material. A naiad binds themselves to a river, brook, lake, or other body of water.\n\nNaiad numina are fiercely loyal to their mortal subjects, so long as the health and purity of their waters are protected. A naiad numen whose water becomes polluted rapidly becomes corrupted and evil, delighting both in wanton destruction and minor acts of sadistic cruelty.\n\nOcean naiad, called nereid, bind themselves to a particular bay or inlet or other piece of coastland. They are less likely to become numen, but those that do are unparalleled protectors of the sailors within sight of their shores.\n\nPrimal Magic - The naiad has 7 glamour, and may cast any Water or Wyrd glamour by spending glamour equal to its circle.\n\nRecharge - As its action, the naiad may regain one glamour if it is touching its body of water.\n\nRegenerate - As its action, the naiad rolls 1d6+1 and heals that many hit points. The naiad must be within 100’ of its body of water to perform this action."
     },
     {
       "id": "dryad",
@@ -2403,7 +2436,8 @@
         ]
       },
       "feat": "Casts Wood- or Fey-aspected glamours. Regenerates near its tree.",
-      "summary": "Tree nymph; protects its grove."
+      "summary": "Tree nymph; protects its grove.",
+      "text": "Dryads are nymphs that choose to bind themselves to a single living tree. Eventually, their fey nature takes on enough aspects of the tree that its survival and health becomes their greatest passion.\n\nDryad numina are particularly benevolent, working to ensure bountiful harvests for their mortal subjects in exchange for protection from fire, disease, and drought. In exchange, any damage to their sacred tree - whether intentional or not - must be met with swift and cruel punishment, meted out within the dryad’s sacred grove.\n\nPrimal Magic - The dryad has 7 glamour, and may cast any Wood or Wyrd glamour by spending glamour equal to its circle.\n\nRecharge - As its action, the dryad may regain one glamour if it is touching its tree.\n\nRegenerate - As its action, the dryad rolls 1d6+2 and heals that many hit points. The dryad must be within 100’ of its tree to perform this action."
     },
     {
       "id": "auriad",
@@ -2442,7 +2476,8 @@
         ]
       },
       "feat": "Casts Air- or Fey-aspected glamours. Regenerates flying under open sky.",
-      "summary": "Wind nymph that never binds to matter."
+      "summary": "Wind nymph that never binds to matter.",
+      "text": "Unlike other nymphs, Auriadae choose to remain unbound from a single piece of base matter, embodying the freedom and capriciousness of the winds themselves. Auriadae almost never become numina, finding the binding nature of oaths inimical to their very natures.\n\nPrimal Magic - The auriad has 7 glamour, and may cast any Air or Wyrd glamour by spending glamour equal to its circle.\n\nRecharge - As its action, the auriad may regain one glamour if it is unrestrained and flying under the open sky.\n\nRegenerate - As its action, the auriad rolls 1d6 and heals that many hit points. The auriad must be unrestrained and flying under the open sky."
     },
     {
       "id": "hestaiad",
@@ -2482,7 +2517,8 @@
         ]
       },
       "feat": "Casts Flame- or Fey-aspected glamours. Regenerates within its hearth.",
-      "summary": "Hearth-flame nymph; wild ones consume what they touch."
+      "summary": "Hearth-flame nymph; wild ones consume what they touch.",
+      "text": "Hestaiadae are nymphs who choose to incarnate as sacred hearth-flames and household guardians. Most hestaiadae are drawn to peaceful households and sacred sites, and offer themselves up as numina almost immediately upon first manifesting a material body.\n\nThose hestaiadae who remain wild fair folk are terrifying elemental forces of rage and wildfire, eager to consume and burn down all that they see. Once they have devoured everything burnable, a wild hestaiad will typically gutter and “die”, returning to the Elemental Chaos until a new opportunity to burn and consume presents itself.\n\nPrimal Magic - The hestaiad has 7 glamour, and may cast any Flame or Wyrd glamour by spending glamour equal to its circle.\n\nRecharge - As its action, the hestaiad may regain one glamour if it is within its hearth.\n\nRegenerate - As its action, the hestaiad rolls 1d6+1 and heals that many hit points. The hestaiad must be within its hearth to perform this action."
     },
     {
       "id": "leannan-si",
@@ -2521,7 +2557,8 @@
         ]
       },
       "feat": "Casts primal glamours; drains a willing mortal's years to regain glamour.",
-      "summary": "Seductive fey who trades love for vitality."
+      "summary": "Seductive fey who trades love for vitality.",
+      "text": "The Leannán-Sí is an achingly beautiful Fair Folk seductress, who promises eternal love to a mortal in exchange for their vitality and life-force. A Leannán-Sí is not necessarily female; the fey spirit will reach into the mind of a vulnerable mortal, and weave itself a body that most perfectly matches that mortal’s desires. While it survives in this form, that mortal’s saving throws vs. Trick from the Leannán-Sí are harder.\n\nPrimal Magic - The Leannán-Sí has ten glamour, which it can spend to cast Wyrd or Dream effects. Casting a primal glamour costs a number of glamour equal to its circle. The leannan-sí may also perform bardsongs.\n\nFey Seductress - All of the Leannán-Sí’s beguiling effects are harder to resist.\n\nDrain Essence - As its action, the Leannán-Sí may touch a willing mortal, inflicting a critical hit as the mortal visibly ages 1d6 years. The Leannán-Sí then regains one glamour.\n\nA chosen mortal who swears their undying love to the Leannán-Sí receives its earnest and undying love in return, and will be genuinely cherished and protected as it gradually drains their life-force."
     },
     {
       "id": "horned-hunter",
@@ -2560,7 +2597,8 @@
         ]
       },
       "feat": "Casts primal glamours; Wild Hunt marks a quarry it always finds.",
-      "summary": "Antlered forest hunter with a spectral hound pack."
+      "summary": "Antlered forest hunter with a spectral hound pack.",
+      "text": "The Horned Hunter is an impossibly tall, intimidating Fair Folk hunter with elk antlers growing from its head, wearing hunting-garb woven from forest leaves. It often rides a Nightmare steed, and is surrounded by fey spirits that take the guise of Dire Wolves, which serve as its hunting-hounds.\n\nPrimal Hunter - The horned hunter has ten glamour, which it can spend to cast elemental primal effects. Casting a primal glamour costs a number of glamour equal to its circle.\n\nWild Hunt - As its action, the Horned Hunter may designate a quarry for its hunt. While it maintains focus, it unerringly knows the distance and direction to its quarry, regardless of any natural or supernatural means of concealment or misdirection, and it can always recognize its quarry despite any disguise or illusion."
     },
     {
       "id": "cockatrice",
@@ -2599,7 +2637,8 @@
       },
       "senses": "Dragons have a form of heat vision,",
       "feat": "Petrify: 3d6 stunning gaze in a 10-pace cone.",
-      "summary": "Degenerate dragon; its gaze turns flesh to stone."
+      "summary": "Degenerate dragon; its gaze turns flesh to stone.",
+      "text": "Petrify - The cockatrice has 3 points of ichor, which it can spend to make a 3d6 stunning petrification gaze attack in a 10-pace cone. Any creature stunned by the cockatrice’s gaze must save vs. Hold or be immobilized and suffer a critical hit; a creature reduced to 0 hit points by its petrification attack is turned completely to stone, and can only be revived with a remove curse or similar effect."
     },
     {
       "id": "basilisk",
@@ -2638,7 +2677,8 @@
       },
       "senses": "Dragons have a form of heat vision,",
       "feat": "Petrify: 8 ichor for a 3d6 stunning gaze in a 10-pace cone.",
-      "summary": "Six-legged crocodile-dragon with a petrifying gaze."
+      "summary": "Six-legged crocodile-dragon with a petrifying gaze.",
+      "text": "Petrify - The basilisk has 8 points of ichor, which it can spend to make a 3d6 stunning petrification gaze attack in a 10-pace cone. Any creature stunned by the basilisk’s gaze must save vs. Hold or be immobilized and suffer a critical hit; a creature reduced to 0 hit points by its petrification attack is turned completely to stone, and can only be revived with a remove curse or similar effect"
     },
     {
       "id": "celestial-dragon",
@@ -2676,7 +2716,8 @@
       },
       "senses": "Dragons have a form of heat vision,",
       "feat": "9 ichor: glamours, breath attack (2D6 structural elemental, 30-pace cone), focused breath (60-pace line).",
-      "summary": "Metallic-scaled, made dragon; often a local god."
+      "summary": "Metallic-scaled, made dragon; often a local god.",
+      "text": "While smaller and weaker than their Primordial kin, a Celestial dragon is still a terrifying force of nature. Many Celestial dragons set themselves up as local gods and protectors, much like the Fair Folk; some of these beings have even become Numina under the aegis of the holy Church, taking their place within the Faith as incarnate protectors of a place or people. A Celestial Dragon numen’s various lizardfolk and serpentfolk servants find themselves in an awkward position, as does the Church; so long as the cannibalistic fertility rites necessary for their reproduction are performed willingly, posthumously, and only upon their own kind, the representatives of the Church in most Successor Kingdoms will do their best to look the other way.\n\nWhile Primordial Dragons are colored based on the elemental energies they have infused into their bodies, the scales of Celestial Dragons are typically a brilliant array of metallic hues and lustrous gem-like inclusions. No two Celestial Dragons have the same coloration, but translucent scales of ruby-red, jade-green, amethyst-purple, and turquoise-blue are common, usually in alternating stripes against metallic shades of bronze, copper, silver, gold, or rainbow metallic patinas.\n\nAll Celestial dragons are made, not born. A dragonborn lizardfolk that has lived for a century and proven itself worthy undergoes a primal ritual, where they consume and merge with a Dragon Pearl over an arduous month-long process of transformation. Once its mortality has been fully burned away by the materia’s power, the new Celestial dragon takes its place as a leader of its tribe.\n\nCelestial Dragons are much less inimical to humankind than their Primordial cousins. Some celestial dragons claim to have been the source of the myth of the fabled Serpents of\n\nParadise - a corrupted memory of their original role, they claim, of uplifting the ancestors of human and dwarfkind from simple apes into true thinking beings. Certainly, many celestial dragons show credible linkages to ancient serpent-cults in prehistoric Europa and Asia.\n\nDragonscale - In addition to hit points, a dragon’s hide is protected by a thick layer of dragonscale. Before any hit point damage can be dealt to the dragon, this armor must be penetrated.\n\nElemental Ichor\nThe dragon has eight points of elemental ichor. It may cast any glamour by spending ichor equal to its circle, or may spend ichor on the following feats:\n\nBreath Attack - The dragon spends 1 ichor to make a breath attack with a 30-pace cone area, which inflicts 1D6 structural elemental damage to everything along its path.\n\nFocused Breath - The dragon spends 3 ichor to make a breath attack with a 60-pace line area, which inflicts 2D6 structural elemental damage to everything along its path. If the line is stopped short by a barrier, roll each damage die one at a time against the barrier until it gives way; if it does, the line continues past the barrier reduced by the number of damage dice rolled."
     },
     {
       "id": "primordial-wyrmling",
@@ -2714,7 +2755,8 @@
       },
       "senses": "Dragons have a form of heat vision,",
       "feat": "10 ichor: elemental glamours and breath attacks; halves damage of its own element.",
-      "summary": "Adult primordial dragon in the making; ravenous for metal."
+      "summary": "Adult primordial dragon in the making; ravenous for metal.",
+      "text": "While Celestial dragons are impressively powerful beings, they are not the pinnacle of draconic potential. Before the Starfall, Celestial dragons discovered a means to transform themselves into a new class of being, the Primordial dragon, through a dark and bloody ritual.\n\nA Celestial dragon must tear out its own Dragon Pearl, alchemically refine it, and then bathe it in the heartsblood of thousands of worthy mortals over the course of a century. Once the pearl is sufficiently anointed it is re-implanted, and the transformation into a Primordial wyrm is rapid and spectacular. Primordial wyrmlings are ravenously hungry both for meat and precious metals, which their bodies alchemically smelt into orichalc and feysilver. These materials are incorporated into the wyrmling’s scales as it grows, giving it nearly impenetrable armor and greatly enhancing its magical abilities.\n\nDragonscale - In addition to hit points, a dragon’s hide is protected by a thick layer of dragonscale. Before any hit point damage can be dealt to the dragon, this armor must be penetrated. While any structure points remain, a primordial dragon halves all elemental damage that matches its element.\n\nElemental Ichor\nThe dragon has nine points of elemental ichor. It may cast any glamour of its element by spending ichor equal to its circle, or may cast a glamour of any other element by spending ichor equal to twice its circle. It can also spend its ichor on the following feats:\n\nBreath Attack - The dragon spends 1 ichor to make a breath attack in a 10-pace cone, which inflicts 2D6 structural elemental damage to everything along its path.\n\nFocused Breath - The dragon can spend 3 ichor to make a breath attack in a 50-pace line, which inflicts 3D6 structural elemental damage to everything along its path. If the line is stopped short by a barrier, roll each damage die one at a time against the barrier until it gives way; if it does, the line continues past the barrier reduced by the number of damage dice rolled to penetrate it."
     },
     {
       "id": "shade",
@@ -2732,7 +2774,8 @@
         "blast": 14,
         "curse": 14
       },
-      "summary": "Echo of a passion, repeating a fixed routine."
+      "summary": "Echo of a passion, repeating a fixed routine.",
+      "text": "Shades are the sad echoes of mortals who die with will and passion sufficient to keep fighting for something, but insufficient to hold onto their identity and consciousness. A shade repeats a few scripted sets of actions, over and over again, until the passion that drove it to manifest is fulfilled. Any attempt to interfere with a shade’s routine will be met with terrifying hostility.\n\nDeath — Hold — Blast 14+ Trick — Curse 14+ Fear —\n\nSpirit Form - As incorporeal beings, shades are immune to all damage except aetheric, psychic, and radiant damage. When its hit points are reduced to zero it is banished, and cannot manifest again until the sunrise or sunset before the next full moon."
     },
     {
       "id": "wraith",
@@ -2750,6 +2793,7 @@
       "attacks": "2d6 stunning necrotic (critical on a 6)",
       "feat": "Has dark faith equal to its level for death-domain curses.",
       "summary": "Spirit of a mortal who kept their identity.",
+      "text": "Wraiths are the spirits of mortals with sufficient willpower to maintain their identity and consciousness as they cross the Veil into Shadow. While most ghosts choose to move onto the Everafter, or content themselves in Shadow with maintaining their descendants’ ancestor-cults, a rare few vex the living with darker passions.\n\nNecromancy\nThe wraith has dark faith equal to its level, which it may use to cast any curse from the Death domain.\n\nSpirit Form - As incorporeal beings, wraiths are immune to all damage except aetheric, psychic, and radiant damage. When its hit points are reduced to zero it is banished, and cannot manifest again until the sunrise or sunset before the next full moon.",
       "abilities": "Dex *, Int +0, Wis *, Cha *; talents any it had in life"
     },
     {
@@ -2768,6 +2812,7 @@
       "attacks": "per wielded weapon",
       "feat": "Half damage from piercing; double from blunt; instantly slain by divine attacks that deal hit point damage.",
       "summary": "Animated bones; a mindless wight.",
+      "text": "Skeletons suffer half damage from piercing weapons, but 2x damage from blunt weapons. They are instantly slain by any divine attack that inflicts hit point damage.",
       "abilities": "Con +2, Str +0, Dex +0, Int -2, Wis -2"
     },
     {
@@ -2786,6 +2831,7 @@
       "attacks": "unarmed strike (d6+2 bashing), grapple, bite (d6 piercing)",
       "feat": "Half damage from piercing; always slow; infectious (plague).",
       "summary": "Plague-bearing corpse; can't dash or react.",
+      "text": "Shamblers suffer half damage from all piercing weapons. They are instantly slain by any divine attack that inflicts hit point damage. A shambler's actions are always slow, and it can’t dash or interrupt other creatures' actions.\n\nInfectious - A creature bitten by a shambler must save vs. Death or contract the plague. Plague prevents a victim from healing hit points, and inflicts 1d6 damage per day until the victim dies. Saving throws vs. plague are hard, and natural recovery requires three days of consecutive saves.\n\nCuring the plague magically requires a remove curse or restoration miracle; a cure poison or disease miracle will merely allow the target to regain hit points normally for one hour. Any creature killed by plague rises as a shambler on the next sunset.",
       "abilities": "Con +4, Str +2, Dex -2, Int -4, Wis -4"
     },
     {
@@ -2804,6 +2850,7 @@
       "attacks": "as mortal; bite (1d6+1 stunning necrotic) on a restrained or grappled creature",
       "feat": "Dark faith equal to its level; raises shamblers and skeletons; each 10 hit points it inflicts heals 1d6+2.",
       "summary": "Intelligent undead born of a curse or a botched revival.",
+      "text": "More dangerous are the intelligent undead, who possess all the cunning and drive that they did in life. An intelligent undead is a conduit for necromantic power, able to cast dark curses or raise armies of lesser undead to do their bidding.\n\nA revenant is the result of a curse, or a botched attempt to revive a mortal. A revenant possesses all of the intelligence and memories of the mortal it once was, but its living spirit does not control its body; instead, it is guided only by malevolent, feral desires for cruelty and vengeance on the living.\n\nNecromancy\nThe revenant has dark faith equal to its level, which it may use to cast any miracle from the Death or War domain.\n\nRaise Undead - By touching a corpse and spending faith equal to the corpse’s desired level, the revenant may bid it arise and join its ranks as a shambler or skeleton, based on its current level of decay. The Revenant then rolls 2d6 + its own hit dice; if the result is greater than the total number of shamblers and skeletons the revenant currently controls, the corpse arises as a new shambler or skeleton under the Revenant’s control.",
       "abilities": "Con +2, Str +2, Dex +0, Int +0, Wis +0, Cha +0; talents any it had in life"
     },
     {
@@ -2822,6 +2869,7 @@
       "attacks": "as mortal (x2); bite (1d6 piercing) on a restrained or grappled creature",
       "feat": "Spends blood for extra actions, damage, and dark miracles; thralls; immune to poison and disease; rises again unless staked.",
       "summary": "Apex blood-drinking undead that makes thralls.",
+      "text": "Vampires are the apex predator of the undead, stalking the night to drink the blood of the living. Vampires may use their blood to create thralls. A thrall is a mortal or vampire minion that has been fed the blood of a vampire - even unwillingly or unknowingly - and whose will is thus completely enslaved to their vampiric master.\n\nVampiric Blood\nThe vampire has blood equal to its level, which it can spend as follows:\n\nBlood Frenzy - The vampire may spend three blood to gain an additional action on its turn.\n\nUndead Strength -The vampire may spend any amount of blood when it hits with a Strength-based melee attack to add 1d6 to its damage roll per blood spent.\n\nBlood Potency - The vampire may spend one blood to make any one roll easier.\n\nDark Miracles - The vampire may cast a necromantic version of any Divine miracle by spending blood equal to twice its circle. Miracles which deal damage inflict necrotic damage.\n\nEnthrall - The vampire gives a lower-level mortal or vampire a drop of its blood to drink, enthralling them and granting them the vampire’s bite attack and a +1 bonus to each of their abilities for one lunar month. Enthralled creatures cannot save vs. their master’s powers, and must make a save vs. Curse whenever adjacent to a living mortal to deny the desire to drink blood. If an enthralled mortal tastes another mortal’s living blood and is subsequently killed, it will arise upon death as a new vampire, still enthralled to its master.\n\nUndead Vigor - A vampire is immune to poison and disease, and halves all damage received from any non-Divine attack that isn’t fire or radiant damage, or inflicted by a feysilver weapon. Any fire or radiant damage that a vampire receives also inflicts ongoing fire damage.\n\nEven if a vampire is “killed”, it rises again the next night unless it is staked through the heart with a rowanwood shaft, after which the lay to rest miracle must be performed on its incapacitated body by a priest, followed by decapitation with a feysilver blade. Correctly performing this process is a hard Lore check.",
       "abilities": "Con +2, Str +2, Dex +2, Int +2, Wis +2, Cha +2; talents any it had in life"
     },
     {
@@ -2860,6 +2908,7 @@
       },
       "feat": "10 dark faith: death-domain miracles; arcane spells as a fifth-level wizard; raises undead without limit; regenerates from its animating relic.",
       "summary": "Undead sorcerer-priest bound to a relic.",
+      "text": "A lich is an undead creature whose soul has been preserved through ancient Atlantean arts, known only in modern times through the funeral-rites of the Khemetian pharaohs. Unlike a vampire, a lich requires no sustenance to maintain their undead form; so long as their animating relic remains undisturbed, they can slowly regenerate from literally any injury, including the complete annihilation of their body. A lich temporarily bereft of physical form functions as a 10 hd wraith until they can possess a new host, or their original form regenerates sufficiently to move about.\n\nMaster Necromancer\nLiches have 10 points of dark faith, which they can use as follows:\n\nPriest-King of Undeath - A Lich may perform any divine miracle from the Death domain by spending faith equal to its circle; they can also prepare miracles from any other domains into prayer strips. Their considerable knowledge and occult power also allows them to prepare arcane spells as a fifth level wizard, spending their faith as they prepare the spell as if it was a prayer strip.\n\nRaise Undead - By touching a corpse and spending faith equal to the corpse’s base hit dice, the lich may bid it arise and join its ranks as a shambler or skeleton, based on its current level of decay. Unlike a revenant, a lich has no limit to the number of mindless undead that they can control.\n\nAnimating Relic - Each lich has an animating relic that binds their soul to the material plane. If this relic is found, a sufficiently powerful group of Divine priests might be able to destroy it with a collective ritual. Determining the necessary rituals and sacrifices is likely to be an extended, and arduous, research task.\n\nBlush of Life - When at full hit points, a lich appears to be a living, breathing mortal in exceptionally good health. Only as they take damage is their undead nature revealed. When the lich first takes damage, anyone paying close attention can make a hard Alertness check to notice that something is amiss. Once the lich is injured (at or below half its hit points), this check becomes easy; at zero hit points, noticing is automatic.\n\nA lich in the process of regenerating from destruction is a ghastly sight indeed, often little more than a bleached skeleton with dried flesh hanging off it in rags.",
       "abilities": "Con +4, Str +0, Dex +0, Int +5, Wis +5, Cha +5; talents all"
     },
     {
@@ -2900,7 +2949,8 @@
         ]
       },
       "feat": "Djinn magic: Stone- or Fey-aspected glamours. Conjures treasure once a day.",
-      "summary": "Earth djinn; conjures wealth and palaces."
+      "summary": "Earth djinn; conjures wealth and palaces.",
+      "text": "The Djinn of earth are the most concerned with matters of the directly material, offering their “masters” undreamed-of wealth and material resources. Gems, precious metals, and ornate statuary carved from the rarest of lapis and marble are child’s play for the jabal to conjure at its “master’s” mere whim. Legend says that Shelomon himself commanded a great host of jabali to carve his Temple from living rock, establishing the first permanent place of worship for the people from whom the Prophet would eventually descend.\n\nConjure Treasure - Once per day as its action, the jabal may conjure one of the following:\n\n• precious metals, gems, and other treasures worth 5d6 x 1000 gold.\n• three uncommon, two rare, or one legendary magic item.\n• A palace keep that occupies up to 100 x 100 paces, with exceptional facilities."
     },
     {
       "id": "marid",
@@ -2941,7 +2991,8 @@
         ]
       },
       "feat": "Djinn magic: Water- or Fey-aspected glamours. Inspires Finesse, Charm, or Bearing rolls.",
-      "summary": "Water djinn that counsels its masters toward ruin."
+      "summary": "Water djinn that counsels its masters toward ruin.",
+      "text": "Water-djinn seem, at first glance, to be the kindest of the djinnfolk. They tend to counsel their “masters” towards wisdom and fulfillment of an emotional nature, offering advice on love and grief, joy and pain, and unimagined beauty and creativity.\n\nThe advice and aid of a free marid never quite seems to satisfy, though, always pushing their “master” onward towards deeper and greater passions. A marid muse will push their master towards greater and greater expressive talent, right up until the artist takes their own life to drown out the maddeningly perfect visions of inspiration that they can never quite conjure into the mortal world. A lover counseled by a marid matchmaker will find themselves a perfect seducer and rake, able to make anyone fall in love with them, but never quite finding satisfaction in any of them.\n\nInspire Perfection - The marid may cause any Finesse, Charm, or Bearing skill roll that a mortal makes to become easier."
     },
     {
       "id": "sila",
@@ -2982,7 +3033,8 @@
         ]
       },
       "feat": "Djinn magic: Wood- or Fey-aspected glamours. Perfect Lover makes beguiling easier.",
-      "summary": "Wood djinn of lust and indulgence."
+      "summary": "Wood djinn of lust and indulgence.",
+      "text": "Wood-djinn take after the guise of natural animals or fey beasts, often resembling particularly comely beastfolk. Legends from the near Orient suggest that some beastfolk, called the benu silat, were originally begat from the union of Silatu and mortals. Many mortals of the near East thus harbor a natural prejudice against their local beastfolk neighbors, believing them permanently tainted by their supposedly infernal origins.\n\nAbove all else, Sila delight in fulfilling desires of the flesh, enticing their mortal “masters” into all manners of lustful and gluttonous debauchery. The pleasure-palaces of the Sultans are said to be filled with “bound” Sila slaves of all shapes and sizes, ready to make any mortal’s earthly fantasies come to life.\n\nDjinn Magic - The sila may cast any Wood- or Wyrd-aspected glamour effect by spending glamour equal to its circle.\n\nPerfect Lover - The sila may make any roll to beguile a creature easier, and make that creature’s saving throws against its beguilement harder."
     },
     {
       "id": "jatham",
@@ -3021,7 +3073,8 @@
         ]
       },
       "feat": "Djinn magic: Air- or Fey-aspected glamours. Sage Counsel makes knowledge rolls easier.",
-      "summary": "Air djinn of intrigue, travel, and visions."
+      "summary": "Air djinn of intrigue, travel, and visions.",
+      "text": "The great Shelomon the Wise is said to have bound more jatham than any other kind of djinn, and so for many mortals, jatham are the only kind of djinn they know. A being of mercurial air, the jatham delights in weaving illusions and visions, in treachery and deceit, and in counseling its “master” towards intrigue, politics, and too-clever strategy. They are also masters of travel, granting their masters the power of flight and teleportation, and revealing secrets and visions from far distant times and places.\n\nSage Counsel - The jatham may make any Craft, Medicine, Lore, or Alertness roll that a mortal makes easier."
     },
     {
       "id": "ifrit",
@@ -3062,7 +3115,8 @@
         ]
       },
       "feat": "Djinn magic: Flame- or Fey-aspected glamours. Spur to Glory eases combat rolls while it maintains focus.",
-      "summary": "Fire djinn of war and conquest."
+      "summary": "Fire djinn of war and conquest.",
+      "text": "Of all the djinn, none are so haughty and boastful as the ifrit. As befits their nature as beings of fire and smoke, the ifrit delight in fulfilling dreams of war, conquest, and violence. An ifrit “bound” into service with a mortal will push them onwards towards greater and greater martial glories, up until their “master’s” ambition leads to a glorious but bloody downfall - at which point, some new unfortunate will be offered a chance at victory under the ifrit’s humble but masterful tutelage.\n\nSpur to Glory - The ifrit may make all the attacks and saving throws of one mortal hero or an entire formation of mortal soldiers easier while it maintains focus. When it stops, those rolls all become harder until the next sunrise or sunset."
     },
     {
       "id": "shedim",
@@ -3101,7 +3155,8 @@
         ]
       },
       "feat": "Possesses a human host, adding its hit dice and abilities. Three favor: life- or death-aspected dark miracles, possession.",
-      "summary": "Possessing demon that waits for a weak-willed host."
+      "summary": "Possessing demon that waits for a weak-willed host.",
+      "text": "Shedim are possessing demons that lurk in the Shadow, waiting for a weak-willed human to inhabit. Once they have possession of a mortal’s body, they add their hit dice and abilities to that mortal’s. However, once they sense that their mortal host might be in true danger, they flee, leaving them to their fate.\n\nSpirit Form\nA shedim (or its host) is immune to poison, disease, and critical hits. When its hit points are reduced to zero the shedim is banished, and cannot be summoned again for a month.\n\nDivine Vulnerability - A shedim (or its host) suffers double damage from divine magic.\n\nInfernal Favor\nThe shedim has three points of favor, which it can spend as follows:\n\nDark Miracles - The shedim may cast any Life- or Death-aspected miracle by spending favor equal to its circle.\n\nPossess - The shedim may touch a human to attempt to possess them. If the human is unwilling, they may make a save vs. Fear to resist possession. Once possessed, the human host gains +2 to each ability, gains the Charm and Wit skills at 2+ if they were lower, and gains 3 additional hit dice worth of hit points (up to a maximum of 10 hit dice), reducing each of their saves and attack throws by one per hit die gained (to a minimum of 5+)."
     },
     {
       "id": "imp",
@@ -3141,7 +3196,8 @@
         ]
       },
       "feat": "Two favor: dark miracles; disappears into the Shadow. Immune to poison and critical hits.",
-      "summary": "Tiny summoned demon that whispers to its summoner."
+      "summary": "Tiny summoned demon that whispers to its summoner.",
+      "text": "Imps are tiny demon servants, often summoned and bound by warlocks to aid them in their quest for power. An imp may be summoned unwittingly by any sufficiently vile act of selfish cruelty, and often follows its “summoner”, whispering subtle suggestions that they mistake for their own thoughts. In this manner, imps begin the process of recruiting new cultists to summon more powerful demons into the world.\n\nSpirit Form\nAn imp is immune to poison, disease, and critical hits. When its hit points are reduced to zero it is banished, and cannot be summoned again for one lunar month.\n\nDivine Vulnerability - An imp suffers double damage from any divine magic.\n\nInfernal Favor\nThe imp has two points of favor, which it can spend as follows:\n\nDark Miracle - The imp may cast an infernal version of any Divine miracle by spending favor equal to its circle. Miracles which deal damage inflict aetheric damage.\n\nDisappear - The imp may become invisible and intangible at will, hiding within the Shadow until it decides to re-manifest. While intangible, the imp cannot be touched or damaged by mundane weapons."
     },
     {
       "id": "hellhound",
@@ -3179,7 +3235,8 @@
       },
       "senses": "Smell (superior), Hearing (superior)",
       "feat": "Five favor: war- or death-aspected dark miracles; tracks prey.",
-      "summary": "Black, red-eyed dire wolf that guards infernal cults."
+      "summary": "Black, red-eyed dire wolf that guards infernal cults.",
+      "text": "Hellhounds are the hunters and guardians of infernal cultists, summoned to protect the cult and dispatch its enemies. A hellhound manifests as a large black dire wolf with glowing red eyes, a scorpion tail, and a ridge of poisonous spines down its back.\n\nSpirit Form\nA hellhound is immune to poison, disease, and critical hits. When its hit points are reduced to zero it is banished, and cannot be summoned again for one lunar month.\n\nDivine Vulnerability - A hellhound suffers double damage from any divine magic.\n\nInfernal Favor\nThe hellhound has five points of favor, which it can spend as follows:\n\nDark Miracles - The hellhound may cast any War- or Death-aspected miracle by spending favor equal to its circle.\n\nTrack Prey - The hellhound may designate one mortal target that it has smelled, seen, or been given a treasured possession to examine. While it maintains focus, it knows that creature’s direction and distance."
     },
     {
       "id": "lilin",
@@ -3219,7 +3276,8 @@
         ]
       },
       "feat": "Seven favor: beauty, freedom, or fate dark miracles; shapeshifts; succubus kiss (2d6 necrotic).",
-      "summary": "Demon of lust who breeds half-infernal children."
+      "summary": "Demon of lust who breeds half-infernal children.",
+      "text": "A lilin (sometimes called a succubus) is an infernal ambassador into the mortal world, manifesting as a spirit of lustful temptation and carnal desire. Lilin often manifest explicitly to breed with mortals, creating half-infernal offspring. These demon-blooded children will usually be raised into their infernal parent’s cult, where they will in turn be used as breeding-stock, creating more and more potent demonic bloodlines.\n\nSpirit Form\nA lilin is immune to poison, disease, and critical hits. When its hit points are reduced to zero it is banished, and cannot be summoned again for one lunar month.\n\nDivine Vulnerability - A lilin suffers double damage from any divine magic.\n\nInfernal Favor\nThe lilin has seven points of favor, which it can spend as follows:\n\nDark Miracles - The lilin may cast any Beauty-, Freedom- or Fate-aspected miracle by spending favor equal to its circle. Miracles which deal damage inflict psychic damage.\n\nShapeshift - As its action, the lilin may disguise itself as a mortal with any apparent features that it desires.\n\nSuccubus Kiss - The lilin may touch a willing or beguiled mortal as its action to inflict 2d6 necrotic damage, then regain one favor."
     },
     {
       "id": "baal-malak",
@@ -3258,7 +3316,8 @@
         ]
       },
       "feat": "Ten favor: fate, war, or death dark miracles; smite (+5d6). Accompanied by 2d20 warlock cultists.",
-      "summary": "Duke of Hell that needs a sacrificing cult to manifest."
+      "summary": "Duke of Hell that needs a sacrificing cult to manifest.",
+      "text": "A baal-malak is a Duke of Hell, a vast arch-fiend summoned to the mortal plane to spread misery and destruction. In order for a baal-malak to manifest, a sizable cult of worshipers must already exist to feed it a steady supply of mortal sacrifice. While its cult empowers it, a baal-malak is nearly invincible.\n\nSpirit Form\nA baal-malak is immune to poison, disease, and critical hits. When its structure points are reduced to zero, it is banished, and cannot be summoned again for one lunar month.\n\nDivine Vulnerability - The baal-malak suffers double damage from any divine magic.\n\nInfernal Panoply - A baal-malak’s armor and weapons are an innate part of its form, and disappear if it is banished. It can grant a loyal mortal the use of one or both of its weapons on “loan”, and can change the size of its weapons to fit whoever it bestows them to. They still inflict their full structure damage even when shrunk to fit in a mortal’s hand.\n\nInfernal Favor\nThe baal-malak has ten points of favor, which it can spend as follows:\n\nDark Miracles - The baal-malak may cast an infernal version of any Divine miracle from the Fate, War, or Death domains, by spending favor equal to its circle. Any Miracle which deals damage inflicts fire or lightning damage at the baal-malak’s choice.\n\nShapeshift - The baal-malak disguises itself as a medium or small mortal, giving itself any appearance that it desires.\n\nSmite - The baal-malak makes a melee weapon attack and adds +5D6 damage if it hits.\n\nCultists\nA baal-malak will be accompanied by 5d6 mortal warlocks. Two of these warlocks will be initiates (5 hd) and one will be the high priest (9 hd); the remainder are 3 hd acolytes. Any warlock may perform a blood sacrifice, wounding itself or a restrained mortal captive with its ceremonial dagger to heal the baal-malak for 1D6 structure points or restore one favor to it."
     },
     {
       "id": "yuggothi-infiltrator",
@@ -3299,7 +3358,8 @@
       },
       "senses": "Arcane Sense (superior)",
       "feat": "Eldritch artificer: brews potions and arcane inventions as a fifth-level dweomersmith. Enthralls mortals.",
-      "summary": "Fungal crab-insect that enslaves a town."
+      "summary": "Fungal crab-insect that enslaves a town.",
+      "text": "Few mortals have seen a Yuggothim in their natural form and lived. The creatures are said to be strange, fungal mixtures of crab and insect, with thin membranous wings that are too diaphanous to support flight in our world.\n\nAs worshipers of Shub-Nergath and peerless sculptors of flesh, Yuggothim that encroach into our world tend to begin by enthralling mortals into their service. A Yuggoth master will typically have an entire town completely bent to its will before it is discovered; any mortal under its sway will be irredeemably lost, its brain consumed and replaced with a rotten fibrous mass that links it to the Yuggothi hive-mind.\n\nEldritch Artificer - The infiltrator can brew potions and construct arcane inventions as a fifth level dweomersmith."
     },
     {
       "id": "hound-of-tindalos",
@@ -3337,7 +3397,8 @@
       },
       "senses": "Arcane Sense (superior)",
       "feat": "Two charge: tracks prey caught in a temporal paradox; teleports to prey. Immune to poison and critical hits.",
-      "summary": "Spiked shadow hunting temporal trespassers."
+      "summary": "Spiked shadow hunting temporal trespassers.",
+      "text": "Hounds of Tindalos are Qlipphothic aberrations attracted to - or possibly formed by - wizards who attempt to violate the causal flow of past to future. Manifesting as painfully thin, spiked shadows with a vaguely quadrupedal silhouette, a hound of Tindalos seeks to devour anything out of place from the timestream. Anything or anyone touched by a “time traveler” or subject to the effects of a temporal paradox may find itself hunted to the ends of Creation by the Hounds.\n\nQlipphothic Charge - The hound has six points of charge, which it can spend as follows:\n\nTrack Prey - The hound may designate one mortal target that has been exposed to a temporal paradox. While it maintains focus, it knows its quarry’s direction and distance.\n\nTeleport - The hound may teleport from anywhere, into any space within 20 paces of its prey that is adjacent to two solid surfaces that meet at a 90 degree or sharper angle.\n\nAetheric Form - A hound is immune to poison, disease, and critical hits. When its structure points are reduced to zero it is banished, and cannot manifest again until the next sunrise or sunset."
     },
     {
       "id": "eye-of-yog-sothoth",
@@ -3378,7 +3439,8 @@
       },
       "senses": "Sight, Arcane Sense (superior)",
       "feat": "Ten charge: any arcane spell by spending its circle; devour magic in a 5-pace cone.",
-      "summary": "Sphere of eyes that unmakes magic."
+      "summary": "Sphere of eyes that unmakes magic.",
+      "text": "Eyes of Yog-Sothoth are Qlipphothic aberrations that manifest wherever arcane elemental forces have strained the Material laws of physics beyond their breaking point. An Eye of Yog-Sothoth manifests as a large sphere surrounded by a mane of writhing tentacles, each tipped with a staring, lidless dark globe like the eye of a mollusc. Centered in the main body is yet another vast eye, with a lid that resembles a mouth when closed.\n\nQlipphothic Charge - The eye has ten points of arcane charge, and may cast any arcane spell by spending an amount of charge equal to that spell's circle.\n\nDevour magic - as its action, the central eye can make a 5-pace cone area attack vs. all active or prepared magics, magic items, or alchemical formulae within its gaze. The eye negates each effect that fails a save vs. Curse, then regains an amount of charge equal to each devoured effect’s circle or rarity. Drained magic items recharge at the next sunrise or sunset."
     },
     {
       "id": "treant",
@@ -3416,7 +3478,8 @@
         ]
       },
       "feat": "Hit locations; regenerates its body; sweep attack; Wood-aspected spells.",
-      "summary": "Awakened tree; warden of its forest."
+      "summary": "Awakened tree; warden of its forest.",
+      "text": "A huge tree may be awakened by a primal ritual, granting it motion and sentience. If left to its own devices, such a creature typically becomes a warden and guardian of the forest where it first sprouted, learning primal magic and tending to the living things within it.\n\nA treant’s thoughts and reactions are naturally slow, but that does not make it stupid. When given time to think, a treant can show a deep and clever wisdom - although it will seldom apply that wisdom beyond its duties. Above all else, treants love peace, quiet, and sunlight; if nothing threatens their forest home, they are content to sit and meditate for years on end, soaking up nourishment from sun and rain and soil as they contemplate the beauty of the world around them.\n\nHuge Size - A treant’s hit points are split between multiple body sections. When the treant is hit by an attack that wasn’t easy, the attacker must roll 2d6 and consult the following chart:\n\n3-4 Left Leg 1x [hp]\n5 Left Arm 1x [hp]\n6-8 Body 4x [hp]\n9 Right Arm 1x [hp]\n10-11 Right Leg 1x [hp]\n2, 12 Face ½ [hp]\n\nBarkskin - The treant halves all weapon damage inflicted on it that isn’t inflicted by a sundering weapon, but all fire damage against it automatically inflicts the ongoing fire damage condition.\n\nCripple - A critical hit to any location halves that location’s remaining hp, or reduces that section’s hp to zero if it fails its saving throw. Reducing the body to zero hp kills the treant, while reducing either leg to zero hp hobbles it, reducing either arm to zero hp makes all attacks harder, and reducing the face to zero hp blinds it.\n\nFrenzy - Whenever any location is reduced to zero hit points, the treant immediately regains all glamour and makes a sweep attack.\n\nSweep Attack - The treant may spend 1 glamour to sweep its limbs in a wide arc. Each creature within 3 paces receives 1D6 blunt structure damage and may either save vs. Blast or save vs. Hold to halve this damage. Any creature that fails to save is knocked prone and flung 1d6 paces away.\n\nPrimal Magic - The treant has 4 glamour, and may cast any Wood-aspected glamour by spending glamour equal to its circle.\n\nRegenerate - The treant chooses a damaged location that has not been reduced to zero hit points and spends 1 glamour, then rolls 1d6+5 to heal that section for that many hit points."
     },
     {
       "id": "ogre",
@@ -3455,7 +3518,8 @@
       },
       "senses": "Smell (superior)",
       "feat": "Hit locations; frenzy; sweep attack with rage; smells blood a mile away.",
-      "summary": "Huge, blood-hungry goblin-orc."
+      "summary": "Huge, blood-hungry goblin-orc.",
+      "text": "A well-fed goblin redcap will eventually grow into a hobgoblin, and a well-fed hobgoblin will eventually grow into a bugbear. A bugbear that can keep its bottomless stomach full might eventually become an ogre.\n\nOther processes exist that can create ogres; certain fey curses can transform a mortal into an ogre, for example, and ogres might themselves beget more goblin-whelps already at ogre size.\n\nAn ogre’s appetite is truly voracious, and above all else they crave the flesh of other mortals. It is possible for an ogre to ignore this hunger, for a time, but the smell of blood will invariably send them into a feeding-frenzy that they have little hope of denying.\n\nAnd ogres can smell blood from miles away.\n\nSweep Attack - The ogre has 3 rage; it may spend 1 rage to sweep its maul in a wide arc. Each creature within 3 paces receives 3D6+4 blunt structure damage and may either save vs. Blast or save vs. Hold to halve this damage. Any creature that fails to save is knocked prone and flung 1d6 paces away. Loss of the ogre's maul, or an arm, prevents the ogre from using this attack.\n\nHuge Size - An ogre’s hit points are split between multiple body sections. When the ogre is hit by an attack that wasn’t easy, the attacker must roll 2d6 and consult the following chart:\n\n3-4 Left Leg 1x [hp]\n5 Left Arm 1x [hp]\n6-8 Body 4x [hp]\n9 Right Arm 1x [hp]\n10-11 Right Leg 1x [hp]\n2, 12* Head ½ [hp]\n\n*Duck - The ogre can spend 1 rage to force an attack that hits its head to re-roll another location; damage to its head stuns it.\n\nCripple - A critical hit to any location halves that location’s remaining hp, or reduces that section’s hp to zero if it fails its saving throw. Reducing the head or body to 0 hp kills the ogre, while reducing a leg to 0 hp hobbles it, and reducing an arm to 0 hp makes all its attack throws harder.\n\nFrenzy - Whenever any location is reduced to zero hit points, the ogre immediately regains all rage and makes a sweep attack.\n\nSmell Blood - Ogres automatically succeed on any attempt to smell blood, and can smell freshly-spilt mortal blood from a distance of nearly a league."
     },
     {
       "id": "jotunn",
@@ -3494,7 +3558,8 @@
         ]
       },
       "feat": "Hit locations; elemental glamour and attacks; elemental armor.",
-      "summary": "Titanic Fair Folk king of the elements."
+      "summary": "Titanic Fair Folk king of the elements.",
+      "text": "The titanic kings of the Elemental Chaos, Jötnar are massive Fair Folk the size of hills, wielding terrifying elemental powers. Each jötunn embodies a single element - stone, ice (water), thunder (air), or flame.\n\nElemental Glamour - The jötunn has eight points of glamour, which it can spend as follows:\n\nElemental Attack - The jötunn makes a melee weapon attack and adds +3D6 elemental structure damage if it hits.\n\nPrimal Magic - The jötunn may cast any primal glamour of its element by spending glamour equal to its circle.\n\nElemental Vulnerability - The jötunn halves all elemental damage that matches its element, but suffers double damage from any damage of an opposing element.\n\nHuge Size - A jötunn’s hit points are split between multiple body sections. When the jötunn is hit by an attack that wasn’t easy, the attacker must roll 2d6 and consult the following chart:\n\n3-4 Left Leg 1x [hp]\n5 Left Arm 1x [hp]\n6-8 Body 4x [hp] + 2 SP\n9 Right Arm 1x [hp]\n10-11 Right Leg 1x [hp]\n2, 12* Head ½ [hp]\n\n*Duck - The jötunn can spend 1 glamour to force an attack that hits its head to re-roll another location; damage to its head stuns it.\n\nElemental Armor - In addition to hit points, a jötunn is protected by elemental armor, providing it with a small amount of structure. Before any hit point damage can be dealt to its body, this armor must be penetrated.\n\nCripple - A critical hit to any location halves that location’s remaining hp, or reduces that section’s hp to zero if it fails its saving throw. Reducing the head or body to 0 hp kills the jötunn, while reducing a leg to 0 hp hobbles it, and reducing an arm to 0 hp makes all attacks harder.\n\nFrenzy - Whenever any location is reduced to zero hit points, the jötunn immediately replenishes all glamour and makes an elemental attack without spending glamour."
     },
     {
       "id": "primordial-dragon",
@@ -3532,7 +3597,8 @@
       },
       "senses": "Dragons have a form of heat vision,",
       "feat": "Hit locations; ten ichor: breath attacks (3D6+15 focused line); dragonscale.",
-      "summary": "Fully grown primordial dragon with an elemental essence."
+      "summary": "Fully grown primordial dragon with an elemental essence.",
+      "text": "Primordial wyrmlings that survive for more than a few centuries eventually grow into adult primordial dragons. Each primordial dragon has imbued itself with one of the five elemental essences – Stone, Water, Wood, Air, or Flame – in a primal ritual that also grows its body to an enormous size.\n\nElemental Ichor\nThe dragon has ten points of elemental ichor. It may cast any primal glamour of its element by spending ichor equal to its circle, or may cast a glamour of any other element by spending ichor equal to twice its circle. It can also spend ichor on the following feats:\n\nDive Bomb - The dragon can spend 1 ichor to fly up to 160 paces (8 plethrons) or dash 100 paces (5 plethrons), then make an attack or breath attack.\n\nBreath Attack - The dragon spends 1 ichor to make a breath attack in a 10-pace cone, which inflicts 2D6 structural elemental damage to everything along its path.\n\nFocused Breath - The dragon can spend 3 ichor to make a breath attack in a 60-pace line, which inflicts 3D6+15 structural elemental damage to everything along its path. If the line is stopped short by a barrier, roll each damage die one at a time against the barrier until it gives way; if it does, the line continues past the barrier reduced by the number of damage dice rolled to penetrate it.\n\nHuge Size - A dragon’s hit points are split between multiple body sections. When the dragon is hit by an attack, the attacker must roll 2d6 and consult the following chart unless the attack was easy:\n\n2, 3, 11 Tail 2x [hp] + 15 SP\n\n4 Right Foreleg 1x [hp] + 5 SP\n5 Right Hindleg 1x [hp] + 7 SP\n6 Right Wing ½ [hp] + 3 SP\n7 Body 3x [hp] + 25 SP\n8 Left Wing ½ [hp] + 3 SP\n9 Left Hindleg 1x [hp] + 7 SP\n10 Left Foreleg 1x [hp] + 5 SP\n12 Head* ½ [hp] + 5 SP\n\n*Duck - The dragon can spend 1 ichor to force an attack that hits its head to re-roll another location; any hit point damage to its head stuns it.\n\nDragonscale - In addition to hit points, a dragon’s hide is protected by a thick layer of dragonscale. Before any hit point damage can be dealt to a location, this armor must be penetrated. While any structure points remain in a location, a primordial dragon halves all elemental damage to that location that matches its element.\n\nCripple - A critical hit to any location halves that location’s remaining hp, or reduces that section’s hp to zero if it fails its saving throw. Reducing the head or body to 0 hp kills the dragon, while reducing a leg to 0 hp slows it and makes all claw attacks harder; and reducing a wing to 0 hp prevents the dragon from flying.\n\nFrenzy - Whenever the head suffers hit point damage or any location is reduced to zero hit points, the dragon immediately replenishes all ichor, then makes a focused breath attack without spending ichor if it isn't stunned."
     },
     {
       "id": "tarrasque",
@@ -3553,7 +3619,8 @@
         "fear": 3
       },
       "feat": "Legendary threat: hit by location and ranged damage; ten rage: roar, thrash, aetheric breath; regenerates.",
-      "summary": "Island-sized dragon; the only one of its kind."
+      "summary": "Island-sized dragon; the only one of its kind.",
+      "text": "There are huge creatures, and then there is the tarrasque. The tarrasque is a vast draconic creature the size of a small island. It spends most of its time lurking beneath the waves, but can be roused from its slumber by warfare or powerful works of magic. Once awakened, the beast will rampage across the earth, devastating settlements and toppling tall buildings, until it can be laid low.\n\nTowering hundreds of feet high, the tarrasque’s roar and aetheric breath are devastating weapons that can destroy cities before the creature even reaches shore. Once landed, the tarrasque’s trampling feet and thrashing tail destroy buildings and bridges, while crushing thousands underfoot.\n\nIt is believed that there is only one tarrasque in all the world. No known power has yet managed to kill it – when gravely injured, the tarrasque will retreat into the waves and submerge, wandering along the seabed until it finds its nest. There, it slumbers until some new disturbance awakens it.\n\nPrimordial Rage\nThe tarrasque has ten points of rage, which it can spend as follows:\n\nRoar - For one rage, the tarrasque’s roar inflicts 1D6+10 thunder structure damage and 3d6 psychic hp damage to everything within 40 paces (2 plethrons). Each creature must save vs. Fear or be frightened for 1d6 minutes; this saving throw is hard.\n\nThrash - As its full action, the tarrasque spends one rage to make an area attack vs. everything within 20 paces (1 plethron) of it. Any creature that fails to save vs. Blast or Hold suffers 5D6+10 structure damage and is knocked prone and stunned.\n\nAetheric Breath - The tarrasque can spend 5 rage to deal 5D6+10 structure damage in a 100-pace cone or 500-pace line.\n\nHuge Size - Ranged and melee attacks against the tarrasque are always easy.\n\nThe tarrasque’s hit points are split between multiple body sections. When the tarrasque is hit by an attack at long range, the attacker rolls 2d6 and consults the following chart:\n\n2, 4, 10 Tail 300 hp, 100 SP\n\n3 Right Foreleg 100 hp, 40 SP\n5 Right Hindleg 250 hp, 50 SP\n6-8 Body 500 hp, 200 SP\n9 Left Hindleg 250 hp, 50 SP\n11 Left Foreleg 100 hp, 40 SP\n12* Head 50 hp, 20 SP\n\n*Duck - The tarrasque can spend 1 rage to force any ranged attack that hits its head from any range to re-roll another location; any hit point damage to its head stuns it.\n\nDragonscale - In addition to hit points, a tarrasque’s hide is protected by a thick layer of dragonscale. Before any hit point damage can be dealt to a location, this armor must be penetrated. While any structure points remain in a location, the tarrasque ignores all critical hits to that location that aren’t from attacks that deal structure damage.\n\nCripple - Once the dragonscale is penetrated, a critical hit to any location halves that location’s remaining hp, or reduces that section’s hp to zero if it fails its saving throw. Reducing a leg to 0 hp hobbles the tarrasque, while reducing the head or body to 0 hp incapacitates it.\n\nFrenzy - Whenever the head suffers hit point damage or any location is reduced to zero hit points, the tarrasque immediately replenishes all rage and makes a thrash attack without spending rage if it isn't stunned.\n\nRegenerate - The tarrasque regenerates 1d6 hp and 1 SP per damaged section at the end of each round, even if that section has been reduced to 0 hp."
     },
     {
       "id": "redcap",
@@ -3867,7 +3934,8 @@
         ]
       },
       "feat": "Hard Shell - A stoneconch’s structure points must be depleted before any hit point damage may be dealt, unless the attacker achieves a critical hit.",
-      "summary": "Stalagmite-like mollusc that drops on prey."
+      "summary": "Stalagmite-like mollusc that drops on prey.",
+      "text": "A Stoneconch is a mollusc that evolved to metabolize Earth materia, allowing it to grow to enormous size and camouflage itself as a stalagmite. Its young are called stonespats, and hang from the ceiling near their parent, waiting to drop on unsuspecting creatures and impale them with their sharp shells.\n\nHarvesting - If properly harvested, a stoneconch’s shell yields 8d6 charges of stone materia.\n\nHard Shell - A stoneconch’s structure points must be depleted before any hit point damage may be dealt, unless the attacker achieves a critical hit. Its shell is indistinguishable from a stalagmite when not moving.\n\nParalyzing Bite - The stoneconch’s bite injects a paralyzing poison, slowing the victim's movement and actions until it successfully saves vs. Hold.\n\nStonespat Nest - The stoneconch will be accompanied by 1d6+1 stonespats (small 1 hd larval stoneconches with 2 hp and 1 sp each), which cling to the ceiling and resemble stalactites. Stonespats drop down on creatures grappled by the conch; treat each dropping stonespat as a sneak attack with an attack threshold of 12+ that deals 1d6 piercing damage and achieves a critical hit if the damage die rolls a '6'. Spats that critically hit embed themselves into the target and must be dug out, or they will keep their host paralyzed as they slowly devour them from the inside. Digging out a stonespat requires a hard Medicine check while inflicting damage onto the victim with a dagger."
     }
   ]
 }
