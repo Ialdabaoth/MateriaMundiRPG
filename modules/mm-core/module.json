@@ -3,22 +3,15 @@
  "kind": "rules",
  "id": "mm-core",
  "title": "Materia Mundi",
- "version": "0.1.0",
+ "version": "0.2.0",
  "license": "CC-BY-4.0",
  "ruleset": "mm",
- "private": true,
- "source": "Materia Mundi Compendium, first edition (Heph, Bakagaijin Productions), with material from the SRD 5.2 (CC BY 4.0) and E9 (CC BY-SA 4.0)",
+ "source": "Materia Mundi Compendium, Second Edition (Heph, Bakagaijin Productions), rebuilt for the E9 core rules, with material from the SRD 5.2 (CC BY 4.0)",
  "rules": "rules.json",
  "equipment": "equipment.json",
  "bestiary": "bestiary.json",
- "options": [
-  {
-   "id": "e9",
-   "title": "Materia Mundi for E9",
-   "ruleset": "e9mm",
-   "requires": { "e9-core": "^0.1" },
-   "rules": "e9/rules.json",
-   "equipment": "e9/equipment.json"
-  }
- ]
+ "requires": {
+  "e9-core": "^0.1"
+ },
+ "extends": "e9-core"
 }

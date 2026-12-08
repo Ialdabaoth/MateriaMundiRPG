@@ -13,15 +13,16 @@
       "id": "giant-rat",
       "name": "Giant Rat",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 0.5,
       "size": "Small",
       "movement": "Normal",
       "armor": "0",
       "hp": "2",
+      "attack": 16,
       "attacks": "bite (d6÷2 piercing)",
       "saves": {
-        "doom": 16,
+        "death": 16,
         "hold": 16,
         "blast": 13,
         "trick": 18,
@@ -36,6 +37,15 @@
         "wis": 1,
         "cha": -1
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-2 fearful, 3-5 wary, 6 aggressive",
       "summary": "Scavenging rodent; fights when cornered."
     },
@@ -43,15 +53,16 @@
       "id": "bat",
       "name": "Bat",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 0.5,
       "size": "Small",
       "movement": "Slow / Fly Fast",
       "armor": "0",
       "hp": "2",
+      "attack": 17,
       "attacks": "bite (1)",
       "saves": {
-        "doom": 16,
+        "death": 16,
         "hold": 16,
         "blast": 11,
         "trick": 18,
@@ -66,6 +77,15 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sonar (special)",
       "behavior": "Wary",
       "feat": "Sonar.",
       "summary": "Night flier; navigates by sonar."
@@ -74,15 +94,16 @@
       "id": "hawk",
       "name": "Hawk",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 0.5,
       "size": "Small",
       "movement": "Slow / Fly Fast",
       "armor": "0",
       "hp": "3",
+      "attack": 14,
       "attacks": "bite (d6÷2 piercing), talons (d6-1)",
       "saves": {
-        "doom": 15,
+        "death": 15,
         "hold": 15,
         "blast": 12,
         "trick": 18,
@@ -97,6 +118,15 @@
         "wis": 2,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (superior), Hearing (superior)",
       "behavior": "Wary",
       "summary": "Small raptor."
     },
@@ -104,15 +134,16 @@
       "id": "owl",
       "name": "Owl",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 0.5,
       "size": "Small",
       "movement": "Slow / Fly",
       "armor": "0",
       "hp": "3",
+      "attack": 15,
       "attacks": "bite (d6÷2 piercing), talons (d6-1)",
       "saves": {
-        "doom": 15,
+        "death": 15,
         "hold": 15,
         "blast": 12,
         "trick": 18,
@@ -127,6 +158,16 @@
         "wis": 2,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (low light), Hearing (superior)",
       "behavior": "Wary",
       "summary": "Nocturnal raptor."
     },
@@ -134,15 +175,16 @@
       "id": "raven",
       "name": "Raven",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 0.5,
       "size": "Small",
       "movement": "Slow / Fly",
       "armor": "0",
       "hp": "3",
+      "attack": 16,
       "attacks": "bite (d6÷2 piercing), talons (d6÷2)",
       "saves": {
-        "doom": 15,
+        "death": 15,
         "hold": 16,
         "blast": 12,
         "trick": 15,
@@ -157,6 +199,15 @@
         "wis": 2,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "finesse",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-2 wary, 3-5 curious, 6 aggressive",
       "summary": "Clever corvid."
     },
@@ -164,15 +215,16 @@
       "id": "badger",
       "name": "Badger",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 1,
       "size": "Small",
       "movement": "Normal",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "7",
+      "attack": 14,
       "attacks": "bite (d6 piercing), claws (d6÷2)",
       "saves": {
-        "doom": 13,
+        "death": 13,
         "hold": 14,
         "blast": 14,
         "trick": 18,
@@ -187,6 +239,14 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (poor), Smell (superior)",
       "behavior": "1 wary, 2-5 indifferent, 6 aggressive",
       "summary": "Burrowing omnivore with a thick hide."
     },
@@ -194,15 +254,16 @@
       "id": "fox",
       "name": "Fox",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 1,
       "size": "Small",
       "movement": "Fast",
       "armor": "0",
       "hp": "5",
+      "attack": 15,
       "attacks": "bite (d6÷2 piercing)",
       "saves": {
-        "doom": 15,
+        "death": 15,
         "hold": 15,
         "blast": 12,
         "trick": 16,
@@ -217,6 +278,16 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Smell (superior)",
       "behavior": "1 fearful, 2-4 wary, 5-6 curious",
       "summary": "Small, quick canid."
     },
@@ -224,17 +295,18 @@
       "id": "otter",
       "name": "Otter",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 1,
       "size": "Small",
       "movement": "Swim Fast",
       "armor": "0",
       "hp": "5",
+      "attack": 15,
       "attacks": "bite (d6÷2 piercing)",
       "saves": {
-        "doom": 15,
+        "death": 15,
         "hold": 15,
-        "blast": 13,
+        "blast": 11,
         "trick": 18,
         "curse": 13,
         "fear": 14
@@ -247,6 +319,16 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Touch (superior)",
       "behavior": "1 fearful, 2-4 wary, 5-6 curious",
       "summary": "River mustelid."
     },
@@ -254,15 +336,16 @@
       "id": "sheep",
       "name": "Sheep",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 1,
       "size": "Medium",
       "movement": "Normal",
       "armor": "1",
       "hp": "8",
+      "attack": 14,
       "attacks": "charge (2d6 blunt)",
       "saves": {
-        "doom": 13,
+        "death": 12,
         "hold": 14,
         "blast": 14,
         "trick": 18,
@@ -277,6 +360,13 @@
         "wis": 0,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "survival"
+        ]
+      },
       "behavior": "1-3 wary, 4-5 curious, 6 aggressive",
       "summary": "Grazing flock animal; charges when threatened."
     },
@@ -284,15 +374,16 @@
       "id": "viper",
       "name": "Viper",
       "kind": "animal",
-      "page": 144,
+      "page": 140,
       "level": 1,
       "size": "Small",
       "movement": "Normal",
       "armor": "0",
       "hp": "5",
-      "attacks": "bite (d6 piercing + d6 ongoing poison)",
+      "attack": 12,
+      "attacks": "bite (d6 piercing+ d6 ongoing poison)",
       "saves": {
-        "doom": 15,
+        "death": 15,
         "hold": 15,
         "blast": 12,
         "trick": 18,
@@ -307,53 +398,34 @@
         "wis": 1,
         "cha": -1
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Heat vision (special)",
       "behavior": "1 fearful, 2-5 wary, 6 aggressive",
       "feat": "Heat vision (special) senses.",
       "summary": "Venomous snake."
     },
     {
-      "id": "black-bear",
-      "name": "Black Bear",
-      "kind": "animal",
-      "page": 145,
-      "level": 2,
-      "size": "Large",
-      "movement": "Normal",
-      "armor": "2",
-      "hp": "(2d6+6)x2",
-      "attacks": "claws (2d6), grapple (2d6+3 blunt)",
-      "saves": {
-        "doom": 10,
-        "hold": 10,
-        "blast": 13,
-        "trick": 17,
-        "curse": 13,
-        "fear": 13
-      },
-      "adjustments": {
-        "con": 3,
-        "str": 3,
-        "dex": 0,
-        "int": -4,
-        "wis": 0,
-        "cha": 0
-      },
-      "behavior": "1 wary, 2-5 indifferent, 6 aggressive",
-      "summary": "Forest bear; aggressive when provoked."
-    },
-    {
       "id": "cheetah",
       "name": "Cheetah",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 2,
       "size": "Medium",
       "movement": "Very Fast",
       "armor": "1",
       "hp": "2d6",
+      "attack": 11,
       "attacks": "bite (2d6 piercing), claws (d6)",
       "saves": {
-        "doom": 13,
+        "death": 13,
         "hold": 13,
         "blast": 9,
         "trick": 17,
@@ -368,6 +440,15 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 fearful, 2-5 wary, 6 curious",
       "summary": "Fastest runner of the plains."
     },
@@ -375,15 +456,16 @@
       "id": "deer",
       "name": "Deer",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 2,
       "size": "Medium",
       "movement": "Fast",
       "armor": "1",
       "hp": "2d6+4",
+      "attack": 11,
       "attacks": "charge (2d6 blunt or piercing)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 12,
         "blast": 12,
         "trick": 17,
@@ -398,6 +480,14 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 fearful, 2-5 wary, 6 aggressive",
       "summary": "Timid grazer; bolts when startled."
     },
@@ -405,15 +495,16 @@
       "id": "donkey-mule",
       "name": "Donkey / Mule",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 2,
       "size": "Medium",
       "movement": "Normal",
       "armor": "0",
       "hp": "2d6+4",
+      "attack": 10,
       "attacks": "bite (d6 piercing), hooves (2d6 blunt)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 10,
         "blast": 13,
         "trick": 17,
@@ -428,6 +519,14 @@
         "wis": 0,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 wary, 2-5 indifferent, 6 aggressive",
       "summary": "Pack animal."
     },
@@ -435,17 +534,18 @@
       "id": "goat",
       "name": "Goat",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 2,
       "size": "Medium",
       "movement": "Climb",
       "armor": "1",
       "hp": "2d6+6",
+      "attack": 11,
       "attacks": "charge (2d6+1 blunt or piercing)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 12,
-        "blast": 12,
+        "blast": 13,
         "trick": 17,
         "curse": 12,
         "fear": 13
@@ -458,6 +558,14 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 wary, 2-5 indifferent, 6 aggressive",
       "summary": "Hardy climber; butts with its horns."
     },
@@ -465,15 +573,16 @@
       "id": "seal",
       "name": "Seal",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 2,
       "size": "Medium",
       "movement": "Slow, Swim Fast",
       "armor": "1",
       "hp": "2d6+2",
+      "attack": 12,
       "attacks": "bite (d6 piercing)",
       "saves": {
-        "doom": 12,
+        "death": 12,
         "hold": 13,
         "blast": 13,
         "trick": 17,
@@ -488,6 +597,14 @@
         "wis": 0,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-2 wary, 3-6 indifferent",
       "summary": "Coastal swimmer."
     },
@@ -495,15 +612,16 @@
       "id": "leopard",
       "name": "Leopard",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 3,
       "size": "Medium",
       "movement": "Fast",
       "armor": "0",
       "hp": "3d6+3",
+      "attack": 10,
       "attacks": "bite (d6+2 piercing), claws (2d6+2)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 10,
         "blast": 10,
         "trick": 16,
@@ -518,6 +636,16 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Smell (superior)",
       "behavior": "1 fearful, 2-5 wary, 6 aggressive",
       "summary": "Solitary big cat; ambush hunter."
     },
@@ -525,15 +653,16 @@
       "id": "wolf-mastiff",
       "name": "Wolf / Mastiff",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 3,
       "size": "Medium",
       "movement": "Fast",
       "armor": "0",
       "hp": "3d6+3",
+      "attack": 11,
       "attacks": "bite (d6+2 piercing), grapple (2d6)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 10,
         "blast": 11,
         "trick": 15,
@@ -548,6 +677,15 @@
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Smell (superior)",
       "behavior": "1 curious, 2-5 wary, 6 aggressive",
       "summary": "Pack hunter."
     },
@@ -555,15 +693,16 @@
       "id": "dire-wolf",
       "name": "Dire Wolf",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 3,
       "size": "Large",
       "movement": "Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(3d6+6)x2",
+      "attack": 9,
       "attacks": "bite (d6+3 piercing), grapple (3d6+3)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 9,
         "blast": 11,
         "trick": 14,
@@ -578,6 +717,15 @@
         "wis": 1,
         "cha": 2
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Smell (superior), Hearing (superior)",
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "summary": "Large wolf that hunts in packs."
     },
@@ -585,20 +733,21 @@
       "id": "war-horse",
       "name": "War Horse",
       "kind": "animal",
-      "page": 146,
-      "level": 3,
+      "page": 142,
+      "level": 4,
       "size": "Large",
       "movement": "Fast",
-      "armor": "1 (0)",
-      "hp": "(3d6+9)x2",
+      "armor": "1",
+      "hp": "(4d6+12)x2",
+      "attack": 8,
       "attacks": "hooves (2d6 blunt)",
       "saves": {
-        "doom": 9,
-        "hold": 9,
-        "blast": 12,
-        "trick": 16,
-        "curse": 11,
-        "fear": 11
+        "death": 8,
+        "hold": 8,
+        "blast": 11,
+        "trick": 15,
+        "curse": 10,
+        "fear": 10
       },
       "adjustments": {
         "con": 3,
@@ -608,6 +757,13 @@
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 curious, 2-5 wary, 6 aggressive",
       "feat": "Trample: passes through medium or smaller creatures when it dashes, dealing 1d6 blunt damage to each that doesn't save vs. Blast.",
       "summary": "Trained battle mount."
@@ -616,20 +772,21 @@
       "id": "ox",
       "name": "Ox",
       "kind": "animal",
-      "page": 146,
-      "level": 3,
+      "page": 142,
+      "level": 4,
       "size": "Large",
       "movement": "Normal",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(4d6+16)x2",
-      "attacks": "hooves (2d6), horns (2d6+4 piercing)",
+      "attack": 7,
+      "attacks": "hooves (2d6 blunt), horns (2d6+4 piercing)",
       "saves": {
-        "doom": 8,
-        "hold": 8,
-        "blast": 13,
-        "trick": 16,
-        "curse": 12,
-        "fear": 12
+        "death": 7,
+        "hold": 7,
+        "blast": 12,
+        "trick": 15,
+        "curse": 11,
+        "fear": 11
       },
       "adjustments": {
         "con": 4,
@@ -647,15 +804,16 @@
       "id": "boar",
       "name": "Boar",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 3,
       "size": "Medium",
       "movement": "Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(3d6+6)",
+      "attack": 9,
       "attacks": "gore (2d6+3), charge (3d6+3 piercing)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 9,
         "blast": 12,
         "trick": 16,
@@ -670,6 +828,12 @@
         "wis": 0,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "survival"
+        ]
+      },
       "behavior": "1-4 wary, 5-6 aggressive",
       "summary": "Tusked forest pig; charges."
     },
@@ -677,15 +841,16 @@
       "id": "cattle",
       "name": "Cattle",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 3,
       "size": "Large",
       "movement": "Normal",
       "armor": "0",
       "hp": "(3d6+9)x2",
+      "attack": 9,
       "attacks": "hooves (2d6), horns (2d6+3 piercing)",
       "saves": {
-        "doom": 9,
+        "death": 9,
         "hold": 9,
         "blast": 12,
         "trick": 16,
@@ -708,15 +873,16 @@
       "id": "dolphin",
       "name": "Dolphin",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 3,
       "size": "Large",
       "movement": "Slow / Swim Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(3d6+6)x2",
+      "attack": 11,
       "attacks": "bite (d6 piercing)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 11,
         "blast": 10,
         "trick": 12,
@@ -731,6 +897,15 @@
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sonar",
       "behavior": "Intelligent – 1-3 wary, 4-6 curious",
       "feat": "Sonar.",
       "summary": "Intelligent sea mammal."
@@ -739,20 +914,21 @@
       "id": "draft-horse",
       "name": "Draft Horse",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 3,
       "size": "Large",
       "movement": "Fast",
       "armor": "0",
       "hp": "(3d6+6)x2",
+      "attack": 9,
       "attacks": "hooves (2d6 blunt)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 9,
         "blast": 12,
         "trick": 16,
-        "curse": 12,
-        "fear": 12
+        "curse": 11,
+        "fear": 13
       },
       "adjustments": {
         "con": 2,
@@ -760,7 +936,14 @@
         "dex": 0,
         "int": -4,
         "wis": 1,
-        "cha": 0
+        "cha": -1
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "alertness",
+          "survival"
+        ]
       },
       "behavior": "1 fearful, 2-5 wary, 6 curious",
       "feat": "Trample: as the War Horse.",
@@ -770,15 +953,16 @@
       "id": "elk",
       "name": "Elk",
       "kind": "animal",
-      "page": 145,
+      "page": 140,
       "level": 3,
       "size": "Large",
       "movement": "Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(3d6+9)x2",
-      "attacks": "hooves (2d6), charge (3d6+2 piercing)",
+      "attack": 10,
+      "attacks": "hooves (2d6 blunt), charge (3d6+2 pierce)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 10,
         "blast": 12,
         "trick": 16,
@@ -793,6 +977,13 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 fearful, 2-5 wary, 6 aggressive",
       "feat": "Trample: as the War Horse.",
       "summary": "Antlered forest grazer."
@@ -801,15 +992,16 @@
       "id": "shark",
       "name": "Shark",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 4,
       "size": "Large",
       "movement": "Slow / Swim Fast",
-      "armor": "2 (1)",
+      "armor": "2",
       "hp": "(4d6+12)x2",
-      "attacks": "bite (d6 piercing)",
+      "attack": 8,
+      "attacks": "bite (2d6+3 piercing)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 10,
         "trick": 15,
@@ -824,6 +1016,14 @@
         "wis": 0,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-4 wary, 5-6 aggressive",
       "feat": "Frenzy: adds +2d6 damage to an attack if the target is injured.",
       "summary": "Predatory fish."
@@ -832,15 +1032,16 @@
       "id": "orca",
       "name": "Orca",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 4,
       "size": "Large",
       "movement": "Slow / Swim Fast",
-      "armor": "2 (1)",
+      "armor": "2",
       "hp": "(4d6+12)x2",
-      "attacks": "bite (d6 piercing)",
+      "attack": 8,
+      "attacks": "bite (2d6+3 piercing)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 10,
         "trick": 11,
@@ -855,6 +1056,15 @@
         "wis": 0,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sonar",
       "behavior": "1-4 wary, 5-6 aggressive",
       "feat": "Sonar.",
       "summary": "Pod-hunting dolphin of the deep."
@@ -863,15 +1073,16 @@
       "id": "barrow-cat",
       "name": "Barrow-Cat",
       "kind": "fey beast",
-      "page": 148,
+      "page": 144,
       "level": 3,
       "size": "Medium",
       "movement": "Very Fast",
       "armor": "1",
       "hp": "3d6+3",
+      "attack": 9,
       "attacks": "bite (2d6+3 piercing), claws (2d6+3)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 9,
         "blast": 8,
         "trick": 14,
@@ -886,6 +1097,16 @@
         "wis": 1,
         "cha": 2
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "stealth",
+          "survival"
+        ]
+      },
+      "senses": "Hearing (superior)",
       "behavior": "1 curious, 2-5 wary, 6 aggressive",
       "feat": "Can turn invisible until it attacks; may cast a major illusion of itself up to 5 paces away.",
       "summary": "Large grinning cat with prehensile whisker-tendrils."
@@ -894,17 +1115,18 @@
       "id": "keryne",
       "name": "Keryne",
       "kind": "fey beast",
-      "page": 148,
+      "page": 144,
       "level": 3,
       "size": "Medium",
       "movement": "Very Fast",
       "armor": "0",
       "hp": "3d6+3",
-      "attacks": "bite (2d6+3 piercing), claws (2d6+3)",
+      "attack": 10,
+      "attacks": "hooves (2d6 blunt), antlers (2d6+3 piercing)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 10,
-        "blast": 8,
+        "blast": 10,
         "trick": 13,
         "curse": 11,
         "fear": 10
@@ -917,6 +1139,15 @@
         "wis": 1,
         "cha": 2
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "stealth",
+          "survival"
+        ]
+      },
       "behavior": "Intelligent and malevolent",
       "feat": "Can cast beguile or fey illusion to lure mortals.",
       "summary": "Snow-white hunthind with golden antlers."
@@ -925,15 +1156,16 @@
       "id": "chuckboe",
       "name": "Chuckboe",
       "kind": "fey beast",
-      "page": 148,
+      "page": 144,
       "level": 3,
       "size": "Large",
       "movement": "Fast",
       "armor": "0",
       "hp": "(3d6+3)x2",
+      "attack": 9,
       "attacks": "bite (2d6+2 piercing), talons (2d6)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 11,
         "blast": 10,
         "trick": 16,
@@ -948,6 +1180,14 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-2 curious, 3 wary, 4-6 aggressive",
       "summary": "Flightless predatory bird; raised as a mount."
     },
@@ -955,15 +1195,16 @@
       "id": "omencrow",
       "name": "Omencrow",
       "kind": "fey beast",
-      "page": 148,
+      "page": 144,
       "level": 3,
       "size": "Medium",
       "movement": "Very Fast",
       "armor": "0",
       "hp": "3d6-3",
-      "attacks": "bite (2d6+3 piercing), claws (2d6+3)",
+      "attack": 13,
+      "attacks": "peck (d6 piercing), talons (d6-1)",
       "saves": {
-        "doom": 13,
+        "death": 13,
         "hold": 13,
         "blast": 10,
         "trick": 11,
@@ -978,6 +1219,15 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "stealth",
+          "survival"
+        ]
+      },
       "behavior": "Intelligent and curious",
       "feat": "Casts as a druid and can cast mage hand.",
       "summary": "Sapient, speech-capable crow."
@@ -986,15 +1236,16 @@
       "id": "firefox",
       "name": "Firefox",
       "kind": "fey beast",
-      "page": 148,
+      "page": 144,
       "level": 3,
       "size": "Small",
       "movement": "Very Fast",
       "armor": "0",
       "hp": "3d6-3",
+      "attack": 13,
       "attacks": "bite (1d6 piercing), claws (1d6)",
       "saves": {
-        "doom": 13,
+        "death": 13,
         "hold": 13,
         "blast": 10,
         "trick": 12,
@@ -1009,23 +1260,33 @@
         "wis": 2,
         "cha": 2
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "stealth",
+          "survival"
+        ]
+      },
       "behavior": "Intelligent and curious",
       "feat": "Casts as a druid.",
       "summary": "Fox with a glowing, fanning tail."
     },
     {
       "id": "dire-vole",
-      "name": "Dire Vole",
+      "name": "Direvole",
       "kind": "fey beast",
-      "page": 148,
+      "page": 144,
       "level": 3,
       "size": "Small",
       "movement": "Very Fast",
       "armor": "0",
       "hp": "3d6",
-      "attacks": "bite (d6+1 piercing), claws (d6+1) x2",
+      "attack": 9,
+      "attacks": "bite (d6+1 piercing), claws (d6+1)",
       "saves": {
-        "doom": 12,
+        "death": 12,
         "hold": 11,
         "blast": 8,
         "trick": 16,
@@ -1040,6 +1301,14 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 fearful, 2-3 wary, 4-6 aggressive",
       "feat": "Digs through solid earth at full dash speed, then leaps out to sneak attack.",
       "summary": "Cat-sized vole with lightning reflexes."
@@ -1048,15 +1317,16 @@
       "id": "phoenix",
       "name": "Phoenix",
       "kind": "fey beast",
-      "page": 149,
+      "page": 145,
       "level": 4,
       "size": "Medium",
       "movement": "Slow / Fly Fast",
       "armor": "0",
       "hp": "4d6",
+      "attack": 9,
       "attacks": "bite (1d6+2 piercing), talons (2d6)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 9,
         "blast": 7,
         "trick": 14,
@@ -1071,6 +1341,14 @@
         "wis": 2,
         "cha": 2
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-3 curious, 4-5 wary, 6 aggressive",
       "feat": "Casts any Flame-based primal glamour; once per day, a primal revive.",
       "summary": "Fiery raptor with a peacock's tail."
@@ -1079,15 +1357,16 @@
       "id": "frostfang",
       "name": "Frostfang",
       "kind": "fey beast",
-      "page": 149,
-      "level": 4,
+      "page": 145,
+      "level": "4, Large",
       "size": "Large",
       "movement": "Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(4d6+8)x2",
+      "attack": 8,
       "attacks": "bite (d6+3 piercing), grapple (3d6+3)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 10,
         "trick": 13,
@@ -1102,6 +1381,15 @@
         "wis": 1,
         "cha": 2
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Smell (superior), Hearing (superior)",
       "behavior": "Semi-Intelligent",
       "feat": "Can cast call storm or the cone of cold spell.",
       "summary": "Enormous white direwolf of winter."
@@ -1110,15 +1398,16 @@
       "id": "roc",
       "name": "Roc",
       "kind": "fey beast",
-      "page": 149,
+      "page": 145,
       "level": 4,
       "size": "Large",
       "movement": "Slow / Fly Fast",
       "armor": "0",
       "hp": "(4d6+8)x2",
+      "attack": 7,
       "attacks": "bite (2d6 piercing), talons (3d6+4 sunder)",
       "saves": {
-        "doom": 9,
+        "death": 9,
         "hold": 7,
         "blast": 9,
         "trick": 15,
@@ -1133,6 +1422,15 @@
         "wis": 2,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (superior)",
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "feat": "Can lift and carry up to 4 tons.",
       "summary": "Giant eagle the size of a horse."
@@ -1141,15 +1439,16 @@
       "id": "thunderbird",
       "name": "Thunderbird",
       "kind": "fey beast",
-      "page": 149,
+      "page": 145,
       "level": 4,
       "size": "Large",
       "movement": "Slow / Fly Fast",
       "armor": "0",
       "hp": "4d6x2",
+      "attack": 9,
       "attacks": "bite (2d6 piercing), talons (3d6+2 sunder)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 9,
         "blast": 7,
         "trick": 14,
@@ -1164,6 +1463,14 @@
         "wis": 2,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 curious, 2-5 wary, 6 aggressive",
       "feat": "Casts any Air-aspected primal glamour.",
       "summary": "Storm-cloud eagle."
@@ -1172,15 +1479,16 @@
       "id": "landshark",
       "name": "Landshark",
       "kind": "fey beast",
-      "page": 149,
+      "page": 145,
       "level": 4,
       "size": "Large",
       "movement": "Dig Very Fast",
       "armor": "1",
       "hp": "(4d6+16)x2",
+      "attack": 8,
       "attacks": "bite (2d6+3 piercing), claws (2d6+3)",
       "saves": {
-        "doom": 7,
+        "death": 7,
         "hold": 8,
         "blast": 9,
         "trick": 15,
@@ -1195,7 +1503,15 @@
         "wis": 1,
         "cha": 0
       },
-      "behavior": "Always aggressive",
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "behavior": "always aggressive",
       "feat": "Digs through solid earth at full dash speed, then leaps out with a 10-foot sneak attack.",
       "summary": "Ox-sized fairy armadillo; always aggressive."
     },
@@ -1203,18 +1519,19 @@
       "id": "kelpie",
       "name": "Kelpie",
       "kind": "fey beast",
-      "page": 149,
+      "page": 145,
       "level": 4,
       "size": "Large",
-      "movement": "Dig Very Fast",
+      "movement": "Fast / Swim Fast",
       "armor": "0",
       "hp": "(4d6+4)x2",
+      "attack": 10,
       "attacks": "bite (2d6+3 piercing), grapple",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 10,
         "blast": 10,
-        "trick": 12,
+        "trick": 13,
         "curse": 10,
         "fear": 11
       },
@@ -1226,6 +1543,14 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "Semi-Intelligent",
       "feat": "Casts beguile, fey illusion, mirage, and tidal wave glamours.",
       "summary": "River-otter that drowns mortals it lures into water."
@@ -1234,15 +1559,16 @@
       "id": "hippogryph",
       "name": "Hippogryph",
       "kind": "fey beast",
-      "page": 150,
+      "page": 146,
       "level": 5,
       "size": "Large",
       "movement": "Fast / Fly Fast",
       "armor": "1",
       "hp": "(5d6+10)x2",
-      "attacks": "bite (2d6+2 piercing), claws (3d6+2 sunder) x2",
+      "attack": 8,
+      "attacks": "bite (2d6+2 pierce), claws (3d6+2 sunder)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 8,
         "trick": 14,
@@ -1257,6 +1583,15 @@
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (superior)",
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "feat": "Gains +2d6 damage to each attack when injured.",
       "summary": "Horse-bodied griffon with a kite's head."
@@ -1265,15 +1600,16 @@
       "id": "leogryph",
       "name": "Leogryph",
       "kind": "fey beast",
-      "page": 150,
+      "page": 146,
       "level": 5,
       "size": "Large",
       "movement": "Fast / Fly Fast",
       "armor": "1",
       "hp": "(5d6+10)x2",
-      "attacks": "bite (2d6+3 piercing), claws (3d6+3 sunder) x2",
+      "attack": 7,
+      "attacks": "bite (2d6+3 pierce), claws (3d6+3 sunder)",
       "saves": {
-        "doom": 7,
+        "death": 7,
         "hold": 8,
         "blast": 8,
         "trick": 14,
@@ -1288,6 +1624,15 @@
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (superior)",
       "behavior": "1 curious, 2-3 wary, 4-6 aggressive",
       "feat": "Gains +2d6 damage to each attack when injured.",
       "summary": "Lion-bodied griffon with an eagle's head."
@@ -1296,15 +1641,16 @@
       "id": "ursagryph",
       "name": "Ursagryph",
       "kind": "fey beast",
-      "page": 150,
+      "page": 146,
       "level": 5,
       "size": "Large",
       "movement": "Fly",
       "armor": "1",
       "hp": "(5d6+15)x2",
-      "attacks": "bite (2d6+3 piercing), claws (3d6+3 sunder) x2",
+      "attack": 7,
+      "attacks": "bite (2d6+3 pierce), claws (3d6+3 sunder)",
       "saves": {
-        "doom": 7,
+        "death": 7,
         "hold": 7,
         "blast": 10,
         "trick": 14,
@@ -1319,6 +1665,16 @@
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Sight (superior)",
       "behavior": "1 curious, 2 wary, 3-6 aggressive",
       "feat": "Gains +2d6 damage to each attack when injured.",
       "summary": "Bear-bodied griffon; a slow, silent flier."
@@ -1327,29 +1683,40 @@
       "id": "nightmare",
       "name": "Nightmare",
       "kind": "fey beast",
-      "page": 150,
+      "page": 146,
       "level": 5,
       "size": "Large",
       "movement": "Very Fast / Fly",
       "armor": "1",
       "hp": "(5d6+15)x2",
+      "attack": 8,
       "attacks": "hooves (2d6+3 blunt)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 7,
         "blast": 9,
-        "trick": 14,
+        "trick": 12,
         "curse": 9,
-        "fear": 10
+        "fear": 9
       },
       "adjustments": {
         "con": 2,
         "str": 3,
         "dex": 1,
-        "int": -4,
+        "int": -2,
         "wis": 1,
         "cha": 1
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "A nightmare can smell fear, giving it",
       "behavior": "Intelligent and malevolent",
       "feat": "Casts beguile, fey illusion, or sleep glamours, and cause fear. Senses fear.",
       "summary": "Starved black warhorse with vulture wings."
@@ -1358,15 +1725,16 @@
       "id": "pegasus",
       "name": "Pegasus",
       "kind": "fey beast",
-      "page": 150,
+      "page": 146,
       "level": 5,
       "size": "Large",
       "movement": "Very Fast / Fly",
       "armor": "1",
       "hp": "(5d6+15)x2",
+      "attack": 8,
       "attacks": "hooves (2d6+3 blunt)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 7,
         "blast": 9,
         "trick": 14,
@@ -1381,6 +1749,15 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1-2 curious, 3-5 wary, 6 aggressive",
       "feat": "Can spend 1 glamour to fly up to 160 paces.",
       "summary": "White winged warhorse."
@@ -1389,15 +1766,16 @@
       "id": "unicorn",
       "name": "Unicorn",
       "kind": "fey beast",
-      "page": 150,
+      "page": 146,
       "level": 5,
       "size": "Large",
-      "movement": "Very Fast / Fly",
+      "movement": "Fast",
       "armor": "1",
       "hp": "(5d6+15)x2",
+      "attack": 8,
       "attacks": "hooves (2d6+2 blunt)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 9,
         "trick": 11,
@@ -1412,7 +1790,17 @@
         "wis": 2,
         "cha": 2
       },
-      "behavior": "Intelligent – 1-4 wary, 5-6 friendly",
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "medicine",
+          "alertness",
+          "intuition",
+          "survival"
+        ]
+      },
+      "senses": "Emotion Sense",
+      "behavior": "Intelligent - 1-4 wary, 5-6 friendly",
       "feat": "Casts sanctuary and cure critical wounds miracles. Intelligent.",
       "summary": "Intelligent horned horse; often speaks."
     },
@@ -1420,20 +1808,35 @@
       "id": "rustgrub",
       "name": "Rustgrub",
       "kind": "monster",
-      "page": 151,
+      "page": 147,
       "level": 2,
       "size": "Medium",
       "movement": "Slow",
       "armor": "1",
       "hp": "(2d6+4)",
+      "attack": 16,
       "attacks": "bite (0 hp, sundering)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 16,
         "blast": 15,
         "trick": 17,
         "curse": 15
       },
+      "adjustments": {
+        "con": 2,
+        "str": -3,
+        "dex": -2,
+        "int": -4,
+        "wis": -2
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "stealth"
+        ]
+      },
+      "senses": "Can sense ferrous metals up to 5 paces",
       "feat": "Rust metal; spits corrosive saliva (2 glamour). Yields water and stone materia.",
       "summary": "Metal-eating larva of the rust hulk."
     },
@@ -1441,20 +1844,37 @@
       "id": "bloodstirge",
       "name": "Bloodstirge",
       "kind": "monster",
-      "page": 151,
+      "page": 147,
       "level": 1,
       "size": "Tiny",
       "movement": "Fly",
       "armor": "0",
       "hp": "1",
+      "attack": 17,
       "attacks": "latch on (grapple), bite (1 hp)",
       "saves": {
-        "doom": 17,
+        "death": 17,
         "hold": 17,
         "blast": 11,
         "trick": 18,
         "curse": 14
       },
+      "adjustments": {
+        "con": -3,
+        "str": -3,
+        "dex": 3,
+        "int": -4,
+        "wis": 0
+      },
+      "skills": {
+        "threshold": 5,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness"
+        ]
+      },
+      "senses": "Can sense warm-blooded creatures",
       "feat": "Drains Constitution each round until it's knocked off; can carry disease.",
       "summary": "Giant mosquito that drains blood in swarms."
     },
@@ -1462,19 +1882,33 @@
       "id": "fire-beetle",
       "name": "Fire Beetle",
       "kind": "monster",
-      "page": 152,
+      "page": 148,
       "level": 3,
       "size": "Small",
       "movement": "Slow, Fly Slow",
       "armor": "3",
       "hp": "(3d6+6)÷2",
+      "attack": 12,
       "attacks": "bite (1d6 hp)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 12,
         "blast": 12,
         "trick": 16,
         "curse": 12
+      },
+      "adjustments": {
+        "con": 2,
+        "str": 0,
+        "dex": 0,
+        "int": -4,
+        "wis": 0
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "none"
+        ]
       },
       "feat": "Flamethrower: 3 glamour for a 4-pace cone of flame, 2d6 fire damage. Yields flame materia.",
       "summary": "Glowing beetle that sprays flammable acid."
@@ -1483,19 +1917,35 @@
       "id": "cave-spider",
       "name": "Cave Spider",
       "kind": "monster",
-      "page": 152,
+      "page": 148,
       "level": 4,
       "size": "Large",
       "movement": "Climb",
       "armor": "1",
       "hp": "(4d6+8)x2",
+      "attack": 10,
       "attacks": "ensnare (grapple), bite (2d6 poison)",
       "saves": {
-        "doom": 9,
+        "death": 9,
         "hold": 10,
         "blast": 9,
         "trick": 15,
         "curse": 10
+      },
+      "adjustments": {
+        "con": 2,
+        "str": 1,
+        "dex": 2,
+        "int": -4,
+        "wis": 1
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness"
+        ]
       },
       "feat": "Ensnaring web; poison bite; web tremors sense creatures near its lair.",
       "summary": "Overgrown faerie spider; webs cover its lair."
@@ -1504,17 +1954,29 @@
       "id": "gelatinous-ooze",
       "name": "Gelatinous Ooze",
       "kind": "monster",
-      "page": 153,
+      "page": 149,
       "level": 5,
       "size": "Large",
       "movement": "1 pace",
       "armor": "3 (vulnerable cold)",
       "hp": "5d6+25",
+      "attack": 6,
       "attacks": "engulf (grapple), dissolve (2d6 acid)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 6,
         "blast": 12
+      },
+      "adjustments": {
+        "con": 5,
+        "str": 4,
+        "dex": -2
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth"
+        ]
       },
       "feat": "Paralyzing mucus; digestion heals it; splits when cut below half hit points.",
       "summary": "Mindless, transparent slime that engulfs and digests."
@@ -1523,20 +1985,29 @@
       "id": "rust-hulk",
       "name": "Rust Hulk",
       "kind": "monster",
-      "page": 153,
+      "page": 149,
       "level": 6,
       "size": "Large",
       "movement": "Slow, Fly Slow",
       "armor": "3",
       "hp": "6d6 + 5 SP",
+      "attack": 5,
       "attacks": "claws (2d6 blunt), mandibles (1d6 piercing)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 10,
         "trick": 11,
         "curse": 9,
         "fear": 9
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 4,
+        "dex": -1,
+        "int": -2,
+        "wis": 0,
+        "cha": 0
       },
       "feat": "Hard shell; frenzy when damaged. Yields stone materia.",
       "summary": "Beetle-gorilla that eats metal."
@@ -1545,62 +2016,71 @@
       "id": "mimic",
       "name": "Mimic",
       "kind": "monster",
-      "page": 154,
+      "page": 150,
       "level": 7,
       "size": "Small",
       "movement": "Normal",
       "armor": "0",
       "hp": "7d6÷2",
+      "attack": 9,
       "attacks": "grapple (reach 2), bite (2d6 piercing)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 5,
         "trick": 9,
         "curse": 8,
         "fear": 8
       },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 3,
+        "int": -1,
+        "wis": 0,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "finesse",
+          "stealth"
+        ]
+      },
       "feat": "Crushing hug (1d6 bashing per round); poison bite; camouflage as treasure. Yields fey or dream materia.",
       "summary": "Shapeshifting cephalopod that poses as loot."
-    },
-    {
-      "id": "roper",
-      "name": "Roper",
-      "kind": "monster",
-      "page": 153,
-      "level": 8,
-      "size": "Large",
-      "movement": "Climb 3 paces",
-      "armor": "3",
-      "hp": "8d6 + 6 SP",
-      "attacks": "4 tentacles (grapple), bite (1d6 piercing)",
-      "saves": {
-        "doom": 5,
-        "hold": 5,
-        "blast": 5,
-        "trick": 9,
-        "curse": 7,
-        "fear": 7
-      },
-      "feat": "Hard shell; paralyzing bite; nest of 1d6+1 piercers on the ceiling. Yields stone materia.",
-      "summary": "Stalagmite-like mollusc that drops on prey."
     },
     {
       "id": "wisp",
       "name": "Wisp",
       "kind": "fair folk",
-      "page": 156,
+      "page": 152,
       "level": 1,
       "size": "Tiny",
       "movement": "Fly",
       "armor": "0",
       "hp": "1",
-      "attacks": "ranged 1d6 elemental (2 paces)",
+      "attack": 12,
+      "attacks": "The wisp can make a ranged attack",
       "saves": {
         "blast": 12,
         "trick": 15,
         "curse": 14,
         "fear": 12
+      },
+      "adjustments": {
+        "dex": 2,
+        "int": -1,
+        "wis": 0,
+        "cha": 2
+      },
+      "skills": {
+        "threshold": 5,
+        "list": [
+          "alertness",
+          "survival"
+        ]
       },
       "feat": "Primal magic: a first-circle glamour of its element. Regenerates at sunrise or sunset. Can serve a druid as a familiar.",
       "summary": "Elemental bundle of materia; nearly indestructible."
@@ -1609,20 +2089,39 @@
       "id": "pixie",
       "name": "Pixie",
       "kind": "fair folk",
-      "page": 157,
+      "page": 153,
       "level": 2,
       "size": "Tiny",
       "movement": "Slow, Fly",
       "armor": "0",
       "hp": "3",
-      "attacks": "ranged 2d6 psychic, aetheric, or elemental (5 paces)",
+      "attack": 10,
+      "attacks": "The pixie can make a ranged attack",
       "saves": {
-        "doom": 13,
+        "death": 13,
         "hold": 13,
         "blast": 10,
         "trick": 13,
         "curse": 11,
         "fear": 11
+      },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 3,
+        "int": 0,
+        "wis": 2,
+        "cha": 2
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "finesse",
+          "stealth",
+          "survival",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Casts primal magic as a druid.",
       "summary": "Tiny fey wellspring of primal magic."
@@ -1631,20 +2130,39 @@
       "id": "goodfellow",
       "name": "Goodfellow",
       "kind": "fair folk",
-      "page": 157,
+      "page": 153,
       "level": 4,
       "size": "Medium",
       "movement": "Normal",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "4d6",
+      "attack": 10,
       "attacks": "feysilver rapier (1d6 piercing)",
       "saves": {
-        "doom": 11,
+        "death": 11,
         "hold": 11,
         "blast": 11,
         "trick": 11,
         "curse": 9,
         "fear": 9
+      },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "wis": 2,
+        "cha": 2
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "finesse",
+          "lore",
+          "survival",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Casts primal magic as a druid. Can seal a promise as a sworn geas for 3 glamour.",
       "summary": "Fair Folk posing as a traveler; trades aid for secrecy."
@@ -1653,20 +2171,39 @@
       "id": "boggle",
       "name": "Boggle",
       "kind": "fair folk",
-      "page": 157,
+      "page": 153,
       "level": 3,
       "size": "Small",
       "movement": "Normal",
       "armor": "0",
       "hp": "(3d6)÷2",
-      "attacks": "ranged 1d6 psychic and fright (5 paces)",
+      "attack": 12,
+      "attacks": "The boggle can make eye contact",
       "saves": {
-        "doom": 12,
+        "death": 12,
         "hold": 12,
         "blast": 12,
         "trick": 12,
         "curse": 12,
         "fear": 12
+      },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "wis": 0,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "finesse",
+          "stealth",
+          "intuition",
+          "survival",
+          "wit"
+        ]
       },
       "feat": "Shapeshifts to mimic any creature it has observed closely (3 glamour).",
       "summary": "Grey goblin-faced shapechanger."
@@ -1675,20 +2212,37 @@
       "id": "thyrs",
       "name": "Thyrs",
       "kind": "fair folk",
-      "page": 158,
+      "page": 154,
       "level": 5,
       "size": "Large",
       "movement": "Normal",
       "armor": "2",
       "hp": "(5d6+20)x2",
-      "attacks": "per wielded weapon (weapon attacks deal 2x damage)",
+      "attack": 6,
+      "attacks": "per wielded weapon; as a Large creature, a thyrs’s weapon attacks deal 2x damage.",
       "saves": {
-        "doom": 6,
+        "death": 6,
         "hold": 6,
         "blast": 12,
         "trick": 10,
         "curse": 9,
         "fear": 10
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 4,
+        "dex": -2,
+        "int": 0,
+        "wis": 1,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "craft",
+          "survival",
+          "medicine"
+        ]
       },
       "feat": "Regenerates by spending glamour; turned to stone in sunlight.",
       "summary": "Stone troll of barbarian tribes."
@@ -1697,20 +2251,38 @@
       "id": "hag",
       "name": "Hag",
       "kind": "fair folk",
-      "page": 158,
+      "page": 154,
       "level": 6,
       "size": "Medium",
       "movement": "Normal",
       "armor": "0",
       "hp": "6d6+6",
-      "attacks": "Evil Eye (10-pace ranged attack, 2d6 psychic stunning)",
+      "attack": 8,
+      "attacks": "Evil Eye (10 pace ranged attack, 2d6 psychic stunning damage).",
       "saves": {
-        "doom": 7,
-        "hold": 7,
-        "blast": 7,
-        "trick": 7,
-        "curse": 7,
-        "fear": 7
+        "death": 8,
+        "hold": 8,
+        "blast": 8,
+        "trick": 8,
+        "curse": 8,
+        "fear": 8
+      },
+      "adjustments": {
+        "con": 1,
+        "str": 1,
+        "dex": 1,
+        "int": 1,
+        "wis": 1,
+        "cha": 1
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "survival",
+          "intuition",
+          "medicine",
+          "wit"
+        ]
       },
       "feat": "Casts primal magic as a druid. Illusions and enslaved goblin-orc tribes.",
       "summary": "Fear-of-strangers nightmare in an old woman's guise."
@@ -1719,20 +2291,37 @@
       "id": "oreiad",
       "name": "Oreiad",
       "kind": "fair folk",
-      "page": 159,
+      "page": 155,
       "level": 7,
       "size": "Medium",
       "movement": "Normal",
       "armor": "3",
-      "hp": "7d6+9 + 2 SP",
+      "hp": "7d6+9 + 2SP",
+      "attack": 7,
       "attacks": "obsidian shards (1d6 piercing)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 7,
         "blast": 8,
         "trick": 8,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 3,
+        "str": 1,
+        "dex": 0,
+        "int": 0,
+        "wis": 3,
+        "cha": 3
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "intuition",
+          "survival",
+          "charm"
+        ]
       },
       "feat": "Casts Stone- or Fey-aspected glamours. Regenerates on natural stone.",
       "summary": "Stone nymph bound to a boulder or vein."
@@ -1741,20 +2330,37 @@
       "id": "naiad",
       "name": "Naiad",
       "kind": "fair folk",
-      "page": 160,
+      "page": 156,
       "level": 7,
       "size": "Medium",
-      "movement": "Swim 20",
+      "movement": "Swim Fast",
       "armor": "0",
       "hp": "7d6+7",
-      "attacks": "watery grapple (1d6 bashing)",
+      "attack": 7,
+      "attacks": "watery grapple (1d6 blunt)",
       "saves": {
-        "doom": 7,
+        "death": 7,
         "hold": 7,
         "blast": 5,
         "trick": 8,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 1,
+        "str": 1,
+        "dex": 3,
+        "int": 0,
+        "wis": 3,
+        "cha": 3
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "intuition",
+          "survival",
+          "wit"
+        ]
       },
       "feat": "Casts Water- or Fey-aspected glamours. Regenerates in its waters.",
       "summary": "Water nymph bound to a river or lake."
@@ -1763,20 +2369,38 @@
       "id": "dryad",
       "name": "Dryad",
       "kind": "fair folk",
-      "page": 160,
+      "page": 156,
       "level": 7,
       "size": "Medium",
       "movement": "Normal",
       "armor": "1",
       "hp": "7d6+14",
+      "attack": 7,
       "attacks": "thorn rake (1d6 poison)",
       "saves": {
-        "doom": 6,
+        "death": 6,
         "hold": 7,
         "blast": 6,
         "trick": 8,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 2,
+        "str": 1,
+        "dex": 2,
+        "int": 0,
+        "wis": 3,
+        "cha": 3
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "intuition",
+          "survival",
+          "medicine",
+          "charm"
+        ]
       },
       "feat": "Casts Wood- or Fey-aspected glamours. Regenerates near its tree.",
       "summary": "Tree nymph; protects its grove."
@@ -1785,20 +2409,37 @@
       "id": "auriad",
       "name": "Auriad",
       "kind": "fair folk",
-      "page": 161,
+      "page": 157,
       "level": 7,
       "size": "Medium",
-      "movement": "Fly 20",
+      "movement": "Fly Very Fast",
       "armor": "0",
       "hp": "7d6",
-      "attacks": "resonant scream (1d6 thunder)",
+      "attacks": "resonant scream (1d6 thunder, 5 pace cone)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 6,
         "trick": 8,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 2,
+        "int": 0,
+        "wis": 3,
+        "cha": 3
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "agility",
+          "stealth",
+          "craft",
+          "lore"
+        ]
       },
       "feat": "Casts Air- or Fey-aspected glamours. Regenerates flying under open sky.",
       "summary": "Wind nymph that never binds to matter."
@@ -1807,20 +2448,38 @@
       "id": "hestaiad",
       "name": "Hestaiad",
       "kind": "fair folk",
-      "page": 161,
+      "page": 157,
       "level": 7,
       "size": "Medium",
-      "movement": "Dash 25",
+      "movement": "Fast",
       "armor": "0",
       "hp": "7d6+7",
+      "attack": 7,
       "attacks": "burning touch (1d6 fire)",
       "saves": {
-        "doom": 7,
+        "death": 7,
         "hold": 7,
         "blast": 5,
         "trick": 8,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 1,
+        "str": 1,
+        "dex": 3,
+        "int": 0,
+        "wis": 3,
+        "cha": 3
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "intuition",
+          "survival",
+          "medicine",
+          "charm"
+        ]
       },
       "feat": "Casts Flame- or Fey-aspected glamours. Regenerates within its hearth.",
       "summary": "Hearth-flame nymph; wild ones consume what they touch."
@@ -1829,20 +2488,37 @@
       "id": "leannan-si",
       "name": "Leannán-Sí",
       "kind": "fair folk",
-      "page": 162,
+      "page": 158,
       "level": 8,
       "size": "Medium",
       "movement": "Normal",
       "armor": "0",
       "hp": "8d6-16",
-      "attacks": "none; beguile at will",
+      "attacks": "none (but can perform bardsongs)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 5,
         "trick": 6,
         "curse": 6,
         "fear": 5
+      },
+      "adjustments": {
+        "con": -2,
+        "str": -2,
+        "dex": 2,
+        "int": 1,
+        "wis": 1,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "intuition",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Casts primal glamours; drains a willing mortal's years to regain glamour.",
       "summary": "Seductive fey who trades love for vitality."
@@ -1851,20 +2527,37 @@
       "id": "horned-hunter",
       "name": "Horned Hunter",
       "kind": "fair folk",
-      "page": 162,
+      "page": 158,
       "level": 9,
       "size": "Large",
       "movement": "Very Fast",
       "armor": "2",
       "hp": "(9d6+36)x2",
-      "attacks": "Legendary Aetheric Blade (1d6+Str+4 piercing sneak attack); Legendary Windbow (2d6+4 piercing and poison sneak attack)",
+      "attack": 5,
+      "attacks": "Legendary Aetheric Blade dagger",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 8,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 4,
+        "dex": 4,
+        "int": 1,
+        "wis": 4,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "agility",
+          "stealth",
+          "intuition"
+        ]
       },
       "feat": "Casts primal glamours; Wild Hunt marks a quarry it always finds.",
       "summary": "Antlered forest hunter with a spectral hound pack."
@@ -1873,21 +2566,38 @@
       "id": "cockatrice",
       "name": "Cockatrice",
       "kind": "dragon",
-      "page": 164,
+      "page": 160,
       "level": 3,
       "size": "Small",
       "movement": "Fly",
       "armor": "5 (dragonscale)",
-      "hp": "1d6+1 SP",
-      "attacks": "bite (1d6+2 piercing), claws (1d6 slashing)",
+      "hp": "1d6+1SP",
+      "attack": 12,
+      "attacks": "bite (1d6 piercing), claws (1d6)",
       "saves": {
-        "doom": 11,
-        "hold": 10,
+        "death": 13,
+        "hold": 12,
         "blast": 9,
-        "trick": 14,
-        "curse": 10,
-        "fear": 10
+        "trick": 16,
+        "curse": 12,
+        "fear": 14
       },
+      "adjustments": {
+        "con": -1,
+        "str": 0,
+        "dex": 3,
+        "int": -4,
+        "wis": 0,
+        "cha": -2
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "stealth",
+          "survival"
+        ]
+      },
+      "senses": "Dragons have a form of heat vision,",
       "feat": "Petrify: 3d6 stunning gaze in a 10-pace cone.",
       "summary": "Degenerate dragon; its gaze turns flesh to stone."
     },
@@ -1895,21 +2605,38 @@
       "id": "basilisk",
       "name": "Basilisk",
       "kind": "dragon",
-      "page": 164,
+      "page": 160,
       "level": 8,
       "size": "Large",
       "movement": "Normal",
       "armor": "5 (dragonscale)",
-      "hp": "8d6+8 SP",
-      "attacks": "bite (1D6+5 piercing structural), claws (1D6+5 slashing structural), tail bash (2D6 bashing structural)",
+      "hp": "8d6 + 8SP",
+      "attack": 5,
+      "attacks": "bite (1D6+5 piercing structure), claws (1D6+5 structure), tail bash (2D6 blunt structure)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 8,
         "trick": 11,
         "curse": 7,
         "fear": 9
       },
+      "adjustments": {
+        "con": 5,
+        "str": 5,
+        "dex": -1,
+        "int": -4,
+        "wis": 0,
+        "cha": -2
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth",
+          "survival"
+        ]
+      },
+      "senses": "Dragons have a form of heat vision,",
       "feat": "Petrify: 8 ichor for a 3d6 stunning gaze in a 10-pace cone.",
       "summary": "Six-legged crocodile-dragon with a petrifying gaze."
     },
@@ -1917,21 +2644,37 @@
       "id": "celestial-dragon",
       "name": "Celestial Dragon",
       "kind": "dragon",
-      "page": 165,
+      "page": 161,
       "level": 8,
       "size": "Large",
       "movement": "Fly Fast (hover)",
       "armor": "5 (dragonscale)",
-      "hp": "8d6 + 6 SP",
-      "attacks": "bite (1D6 piercing structural), claws (1D6 sundering structural), tail bash (1D6+4 blunt structural)",
+      "hp": "8d6 + 6SP",
+      "attack": 5,
+      "attacks": "bite (1D6 piercing structure), claws (1D6 sundering structure), tail bash (1D6+4 blunt structure)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
       },
+      "adjustments": {
+        "con": 4,
+        "str": 4,
+        "dex": 4,
+        "int": 4,
+        "wis": 4,
+        "cha": 4
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "all skills"
+        ]
+      },
+      "senses": "Dragons have a form of heat vision,",
       "feat": "9 ichor: glamours, breath attack (2D6 structural elemental, 30-pace cone), focused breath (60-pace line).",
       "summary": "Metallic-scaled, made dragon; often a local god."
     },
@@ -1939,21 +2682,37 @@
       "id": "primordial-wyrmling",
       "name": "Primordial Wyrmling",
       "kind": "dragon",
-      "page": 166,
+      "page": 162,
       "level": 9,
       "size": "Large",
       "movement": "Fly Fast",
       "armor": "5 (dragonscale)",
-      "hp": "9d6 + 9 SP",
-      "attacks": "bite (1D6+1 piercing structural), claws (1D6+1 sundering structural), wing buffet (5d6 thunder), tail bash (1D6+5 blunt structural)",
+      "hp": "9d6 + 9SP",
+      "attack": 5,
+      "attacks": "bite (1D6+1 piercing structure), claws (1D6+1 sundering structure), wing buffet (5d6 thunder), tail bash (1D6+5 blunt structure)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
       },
+      "adjustments": {
+        "con": 5,
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "all skills"
+        ]
+      },
+      "senses": "Dragons have a form of heat vision,",
       "feat": "10 ichor: elemental glamours and breath attacks; halves damage of its own element.",
       "summary": "Adult primordial dragon in the making; ravenous for metal."
     },
@@ -1961,13 +2720,14 @@
       "id": "shade",
       "name": "Shade",
       "kind": "undead",
-      "page": 167,
+      "page": 163,
       "level": 1,
       "size": "Medium",
       "movement": "Fly",
       "armor": "0 (immaterial)",
       "hp": "1",
-      "attacks": "2d6 stunning necrotic (critical on a 6)",
+      "attack": 14,
+      "attacks": "2d6 stunning necrotic damage; achieves a",
       "saves": {
         "blast": 14,
         "curse": 14
@@ -1988,9 +2748,9 @@
       "armor": "0 (immaterial)",
       "hp": "per hd",
       "attacks": "2d6 stunning necrotic (critical on a 6)",
-      "abilities": "Dex *, Int +0, Wis *, Cha *; talents any it had in life",
       "feat": "Has dark faith equal to its level for death-domain curses.",
-      "summary": "Spirit of a mortal who kept their identity."
+      "summary": "Spirit of a mortal who kept their identity.",
+      "abilities": "Dex *, Int +0, Wis *, Cha *; talents any it had in life"
     },
     {
       "id": "skeleton",
@@ -2006,9 +2766,9 @@
       "armor": "per worn armor",
       "hp": "per hd",
       "attacks": "per wielded weapon",
-      "abilities": "Con +2, Str +0, Dex +0, Int -2, Wis -2",
       "feat": "Half damage from piercing; double from blunt; instantly slain by divine attacks that deal hit point damage.",
-      "summary": "Animated bones; a mindless wight."
+      "summary": "Animated bones; a mindless wight.",
+      "abilities": "Con +2, Str +0, Dex +0, Int -2, Wis -2"
     },
     {
       "id": "shambler",
@@ -2024,9 +2784,9 @@
       "armor": "0",
       "hp": "per hd",
       "attacks": "unarmed strike (d6+2 bashing), grapple, bite (d6 piercing)",
-      "abilities": "Con +4, Str +2, Dex -2, Int -4, Wis -4",
       "feat": "Half damage from piercing; always slow; infectious (plague).",
-      "summary": "Plague-bearing corpse; can't dash or react."
+      "summary": "Plague-bearing corpse; can't dash or react.",
+      "abilities": "Con +4, Str +2, Dex -2, Int -4, Wis -4"
     },
     {
       "id": "revenant",
@@ -2042,9 +2802,9 @@
       "armor": "per worn armor",
       "hp": "per hd",
       "attacks": "as mortal; bite (1d6+1 stunning necrotic) on a restrained or grappled creature",
-      "abilities": "Con +2, Str +2, Dex +0, Int +0, Wis +0, Cha +0; talents any it had in life",
       "feat": "Dark faith equal to its level; raises shamblers and skeletons; each 10 hit points it inflicts heals 1d6+2.",
-      "summary": "Intelligent undead born of a curse or a botched revival."
+      "summary": "Intelligent undead born of a curse or a botched revival.",
+      "abilities": "Con +2, Str +2, Dex +0, Int +0, Wis +0, Cha +0; talents any it had in life"
     },
     {
       "id": "vampire",
@@ -2060,51 +2820,84 @@
       "armor": "per worn armor",
       "hp": "6d6+12",
       "attacks": "as mortal (x2); bite (1d6 piercing) on a restrained or grappled creature",
-      "abilities": "Con +2, Str +2, Dex +2, Int +2, Wis +2, Cha +2; talents any it had in life",
       "feat": "Spends blood for extra actions, damage, and dark miracles; thralls; immune to poison and disease; rises again unless staked.",
-      "summary": "Apex blood-drinking undead that makes thralls."
+      "summary": "Apex blood-drinking undead that makes thralls.",
+      "abilities": "Con +2, Str +2, Dex +2, Int +2, Wis +2, Cha +2; talents any it had in life"
     },
     {
       "id": "lich",
       "name": "Lich",
       "kind": "undead",
-      "page": 170,
+      "page": 166,
       "level": 10,
       "size": "Medium",
       "movement": "Normal",
-      "armor": "per worn armor",
+      "armor": "Per worn armor",
       "hp": "10d6+40",
-      "attacks": "as a mortal, plus any prepared spells or cantrips (x2)",
+      "attack": 5,
+      "attacks": "as a mortal, plus any prepared spells",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
       },
-      "abilities": "Con +4, Str +0, Dex +0, Int +5, Wis +5, Cha +5; talents all",
+      "adjustments": {
+        "con": 4,
+        "str": 0,
+        "dex": 0,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "all"
+        ]
+      },
       "feat": "10 dark faith: death-domain miracles; arcane spells as a fifth-level wizard; raises undead without limit; regenerates from its animating relic.",
-      "summary": "Undead sorcerer-priest bound to a relic."
+      "summary": "Undead sorcerer-priest bound to a relic.",
+      "abilities": "Con +4, Str +0, Dex +0, Int +5, Wis +5, Cha +5; talents all"
     },
     {
       "id": "jabal",
       "name": "Jabal",
       "kind": "infernal",
-      "page": 172,
+      "page": 168,
       "level": 5,
       "size": "Large",
       "movement": "Normal",
       "armor": "3",
       "hp": "(5d6+20)x2",
-      "attacks": "large weapon (2x damage); may cast flesh to stone at will",
+      "attack": 5,
+      "attacks": "Large weapon (2x damage); may also cast",
       "saves": {
-        "doom": 6,
+        "death": 6,
         "hold": 5,
         "blast": 10,
         "trick": 5,
         "curse": 8,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 5,
+        "dex": 0,
+        "int": 5,
+        "wis": 2,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "craft",
+          "lore",
+          "wit"
+        ]
       },
       "feat": "Djinn magic: Stone- or Fey-aspected glamours. Conjures treasure once a day.",
       "summary": "Earth djinn; conjures wealth and palaces."
@@ -2113,20 +2906,39 @@
       "id": "marid",
       "name": "Marid",
       "kind": "infernal",
-      "page": 173,
+      "page": 169,
       "level": 5,
       "size": "Large",
       "movement": "Normal",
       "armor": "1",
       "hp": "(5d6+20)x2",
-      "attacks": "large weapon (2x damage)",
+      "attack": 5,
+      "attacks": "Large weapon (2x damage)",
       "saves": {
-        "doom": 6,
+        "death": 6,
         "hold": 5,
         "blast": 8,
         "trick": 5,
         "curse": 7,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 5,
+        "dex": 2,
+        "int": 5,
+        "wis": 3,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "craft",
+          "lore",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Djinn magic: Water- or Fey-aspected glamours. Inspires Finesse, Charm, or Bearing rolls.",
       "summary": "Water djinn that counsels its masters toward ruin."
@@ -2135,20 +2947,39 @@
       "id": "sila",
       "name": "Sila",
       "kind": "infernal",
-      "page": 173,
+      "page": 169,
       "level": 5,
       "size": "Medium",
       "movement": "Normal",
       "armor": "1",
-      "hp": "(5d6+10)x2",
-      "attacks": "any weapon; may cast beguile at will",
+      "hp": "(5d6+10)",
+      "attack": 8,
+      "attacks": "any weapon; the sila may also perform",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 2,
+        "str": 2,
+        "dex": 5,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "lore",
+          "intuition",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Djinn magic: Wood- or Fey-aspected glamours. Perfect Lover makes beguiling easier.",
       "summary": "Wood djinn of lust and indulgence."
@@ -2157,20 +2988,37 @@
       "id": "jatham",
       "name": "Jatham",
       "kind": "infernal",
-      "page": 174,
+      "page": 170,
       "level": 5,
       "size": "Large",
       "movement": "Normal",
       "armor": "1",
       "hp": "(5d6)x2",
-      "attacks": "large weapon (2x damage)",
+      "attack": 5,
+      "attacks": "Large weapon (2x damage)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 10,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 5,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "craft",
+          "alertness"
+        ]
       },
       "feat": "Djinn magic: Air- or Fey-aspected glamours. Sage Counsel makes knowledge rolls easier.",
       "summary": "Air djinn of intrigue, travel, and visions."
@@ -2179,20 +3027,39 @@
       "id": "ifrit",
       "name": "Ifrit",
       "kind": "infernal",
-      "page": 174,
+      "page": 170,
       "level": 5,
       "size": "Large",
       "movement": "Normal",
       "armor": "1",
       "hp": "(5d6+20)x2",
-      "attacks": "large weapon (2x damage); elemental grasp and elemental dart (flame) at will",
+      "attack": 5,
+      "attacks": "Large weapon (2x damage); may also cast",
       "saves": {
-        "doom": 6,
+        "death": 6,
         "hold": 6,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 4,
+        "dex": 5,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "craft",
+          "lore",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Djinn magic: Flame- or Fey-aspected glamours. Spur to Glory eases combat rolls while it maintains focus.",
       "summary": "Fire djinn of war and conquest."
@@ -2201,20 +3068,37 @@
       "id": "shedim",
       "name": "Shedim",
       "kind": "infernal",
-      "page": 176,
+      "page": 172,
       "level": 3,
       "size": "Medium",
-      "movement": "Dash 50",
+      "movement": "Very Fast",
       "armor": "0 (immaterial)",
       "hp": "3d6+6",
+      "attack": 10,
       "attacks": "per host",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 10,
         "blast": 10,
         "trick": 10,
         "curse": 10,
         "fear": 10
+      },
+      "adjustments": {
+        "con": 2,
+        "str": 2,
+        "dex": 2,
+        "int": 2,
+        "wis": 2,
+        "cha": 2
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Possesses a human host, adding its hit dice and abilities. Three favor: life- or death-aspected dark miracles, possession.",
       "summary": "Possessing demon that waits for a weak-willed host."
@@ -2223,20 +3107,38 @@
       "id": "imp",
       "name": "Imp",
       "kind": "infernal",
-      "page": 176,
+      "page": 172,
       "level": 1,
       "size": "Small",
-      "movement": "Dash 30 / Fly 5",
+      "movement": "Fast / Fly slow",
       "armor": "1",
       "hp": "3",
+      "attack": 15,
       "attacks": "sting (1d6 poison)",
       "saves": {
-        "doom": 15,
+        "death": 13,
         "hold": 15,
         "blast": 12,
         "trick": 13,
         "curse": 13,
-        "fear": 12
+        "fear": 11
+      },
+      "adjustments": {
+        "con": 1,
+        "str": -1,
+        "dex": 2,
+        "int": 1,
+        "wis": 1,
+        "cha": 3
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "agility",
+          "finesse",
+          "stealth",
+          "wit"
+        ]
       },
       "feat": "Two favor: dark miracles; disappears into the Shadow. Immune to poison and critical hits.",
       "summary": "Tiny summoned demon that whispers to its summoner."
@@ -2245,21 +3147,37 @@
       "id": "hellhound",
       "name": "Hellhound",
       "kind": "infernal",
-      "page": 177,
+      "page": 173,
       "level": 5,
       "size": "Large",
-      "movement": "Dash 50",
+      "movement": "Very Fast",
       "armor": "1",
       "hp": "(5d6+10)x2",
-      "attacks": "bite (2d6+2 piercing), sting (2d6 poison) x2",
+      "attack": 5,
+      "attacks": ": bite (2d6+2 piercing), sting (2d6 poison)",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 5,
         "blast": 8,
-        "trick": 7,
+        "trick": 12,
         "curse": 9,
         "fear": 10
       },
+      "adjustments": {
+        "con": 2,
+        "str": 5,
+        "dex": 2,
+        "int": -2,
+        "wis": 1,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth"
+        ]
+      },
+      "senses": "Smell (superior), Hearing (superior)",
       "feat": "Five favor: war- or death-aspected dark miracles; tracks prey.",
       "summary": "Black, red-eyed dire wolf that guards infernal cults."
     },
@@ -2267,20 +3185,38 @@
       "id": "lilin",
       "name": "Lilin",
       "kind": "infernal",
-      "page": 177,
+      "page": 173,
       "level": 7,
       "size": "Medium",
       "movement": "Normal",
       "armor": "2",
       "hp": "7d6",
-      "attacks": "none; beguile at will",
+      "attacks": "(--): none, but can perform bardsongs",
       "saves": {
-        "doom": 8,
+        "death": 8,
         "hold": 8,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 3,
+        "int": 3,
+        "wis": 3,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "finesse",
+          "craft",
+          "lore",
+          "charm",
+          "wit"
+        ]
       },
       "feat": "Seven favor: beauty, freedom, or fate dark miracles; shapeshifts; succubus kiss (2d6 necrotic).",
       "summary": "Demon of lust who breeds half-infernal children."
@@ -2289,20 +3225,37 @@
       "id": "baal-malak",
       "name": "Baal-malak",
       "kind": "infernal",
-      "page": 178,
+      "page": 174,
       "level": 10,
       "size": "Large",
       "movement": "Fast / Fly Fast",
       "armor": "5 (aetheric form)",
       "hp": "(2D6+10)x2",
-      "attacks": "longsword (1D6+5 fire structure), whip (1D6 lightning structure) x2",
+      "attack": 5,
+      "attacks": "longsword (1D6+5 fire structure damage), whip (1D6 lightning structure damage)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
+      },
+      "adjustments": {
+        "con": 5,
+        "str": 5,
+        "dex": 3,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "craft",
+          "medicine",
+          "lore"
+        ]
       },
       "feat": "Ten favor: fate, war, or death dark miracles; smite (+5d6). Accompanied by 2d20 warlock cultists.",
       "summary": "Duke of Hell that needs a sacrificing cult to manifest."
@@ -2311,21 +3264,40 @@
       "id": "yuggothi-infiltrator",
       "name": "Yuggothi Infiltrator",
       "kind": "qlippothic",
-      "page": 179,
+      "page": 174,
       "level": 3,
       "size": "Medium",
       "movement": "Normal",
       "armor": "2",
-      "hp": "3d6-6",
-      "attacks": "per weapon; arcane ranged weapons (2d6 radiant or aetheric)",
+      "hp": "3d6",
+      "attack": 10,
+      "attacks": "per weapon; Yuggothi infiltrators",
       "saves": {
-        "doom": 12,
+        "death": 12,
         "hold": 12,
         "blast": 10,
-        "trick": 10,
+        "trick": 8,
         "curse": 10,
         "fear": 12
       },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 2,
+        "int": 4,
+        "wis": 2,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth",
+          "craft",
+          "lore",
+          "survival"
+        ]
+      },
+      "senses": "Arcane Sense (superior)",
       "feat": "Eldritch artificer: brews potions and arcane inventions as a fifth-level dweomersmith. Enthralls mortals.",
       "summary": "Fungal crab-insect that enslaves a town."
     },
@@ -2333,20 +3305,37 @@
       "id": "hound-of-tindalos",
       "name": "Hound of Tindalos",
       "kind": "qlippothic",
-      "page": 180,
+      "page": 176,
       "level": 6,
       "size": "Medium",
       "movement": "Very Fast",
       "armor": "structure",
       "hp": "1d6+1 SP",
-      "attacks": "unmaking bite (6d6 aetheric; critical if any die shows a 6)",
+      "attack": 9,
+      "attacks": "unmaking bite (6d6 aetheric damage plus a critical hit if any damage die rolls a ‘6’)",
       "saves": {
-        "doom": 9,
+        "death": 9,
         "hold": 9,
         "blast": 5,
         "trick": 8,
         "curse": 8
       },
+      "adjustments": {
+        "con": 0,
+        "str": 0,
+        "dex": 4,
+        "int": 1,
+        "wis": 1
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "agility",
+          "stealth",
+          "craft"
+        ]
+      },
+      "senses": "Arcane Sense (superior)",
       "feat": "Two charge: tracks prey caught in a temporal paradox; teleports to prey. Immune to poison and critical hits.",
       "summary": "Spiked shadow hunting temporal trespassers."
     },
@@ -2354,21 +3343,40 @@
       "id": "eye-of-yog-sothoth",
       "name": "Eye of Yog-Sothoth",
       "kind": "qlippothic",
-      "page": 180,
+      "page": 176,
       "level": 10,
       "size": "Large",
       "movement": "Fly (hover)",
       "armor": "structure",
       "hp": "2d6+3 SP",
-      "attacks": "bite (2d6 piercing), grab (reach), magic missile, elemental bolt (any) (5+ x2)",
+      "attack": 5,
+      "attacks": "bite (2d6 piercing), grab (reach), magic missile (any)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
       },
+      "adjustments": {
+        "con": 3,
+        "str": 3,
+        "dex": 0,
+        "int": 5,
+        "wis": 1,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth",
+          "craft",
+          "lore",
+          "wit"
+        ]
+      },
+      "senses": "Sight, Arcane Sense (superior)",
       "feat": "Ten charge: any arcane spell by spending its circle; devour magic in a 5-pace cone.",
       "summary": "Sphere of eyes that unmakes magic."
     },
@@ -2376,20 +3384,36 @@
       "id": "treant",
       "name": "Treant",
       "kind": "huge",
-      "page": 182,
-      "level": 4,
-      "size": "Huge 3",
+      "page": 178,
+      "level": "4 Fey Monster",
+      "size": "Huge",
       "movement": "Normal",
       "armor": "2",
       "hp": "[2d6+10]",
+      "attack": 6,
       "attacks": "battering blow (1D6 blunt structure)",
       "saves": {
-        "doom": 6,
+        "death": 6,
         "hold": 6,
         "blast": 13,
         "trick": 13,
-        "curse": 9,
+        "curse": 10,
         "fear": 11
+      },
+      "adjustments": {
+        "con": 5,
+        "str": 5,
+        "dex": -2,
+        "int": -2,
+        "wis": 1,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "stealth",
+          "survival"
+        ]
       },
       "feat": "Hit locations; regenerates its body; sweep attack; Wood-aspected spells.",
       "summary": "Awakened tree; warden of its forest."
@@ -2398,21 +3422,38 @@
       "id": "ogre",
       "name": "Ogre",
       "kind": "huge",
-      "page": 183,
-      "level": 6,
-      "size": "Huge 3",
+      "page": 179,
+      "level": "6 Goblin",
+      "size": "Huge",
       "movement": "Normal",
-      "armor": "2 (0)",
+      "armor": "2",
       "hp": "[3d6+12]",
-      "attacks": "unarmed strike (D6 blunt structure), earthbreaker maul (3D6+4 blunt structure)",
+      "attack": 5,
+      "attacks": "unarmed strike (1D6 blunt structure), earthbreaker maul (3D6+4 blunt structure)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 11,
         "trick": 12,
         "curse": 9,
         "fear": 9
       },
+      "adjustments": {
+        "con": 4,
+        "str": 4,
+        "dex": -2,
+        "int": -3,
+        "wis": 0,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 3,
+        "list": [
+          "alertness",
+          "survival"
+        ]
+      },
+      "senses": "Smell (superior)",
       "feat": "Hit locations; frenzy; sweep attack with rage; smells blood a mile away.",
       "summary": "Huge, blood-hungry goblin-orc."
     },
@@ -2420,20 +3461,37 @@
       "id": "jotunn",
       "name": "Jötunn",
       "kind": "huge",
-      "page": 184,
-      "level": 8,
-      "size": "Huge 4",
+      "page": 180,
+      "level": "8 Fair Folk",
+      "size": "Huge",
       "movement": "Fast",
       "armor": "5 (elemental armor)",
       "hp": "[4d6+20]",
-      "attacks": "unarmed strike (D6 structural bashing), ax or sword (2D6+5 structural slashing)",
+      "attack": 5,
+      "attacks": "unarmed strike (D6 blunt structure), ax or sword (2D6+5 structure)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 7,
         "trick": 7,
         "curse": 7,
         "fear": 7
+      },
+      "adjustments": {
+        "con": 5,
+        "str": 5,
+        "dex": 0,
+        "int": 0,
+        "wis": 0,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "craft",
+          "medicine",
+          "survival"
+        ]
       },
       "feat": "Hit locations; elemental glamour and attacks; elemental armor.",
       "summary": "Titanic Fair Folk king of the elements."
@@ -2442,21 +3500,37 @@
       "id": "primordial-dragon",
       "name": "Primordial Dragon",
       "kind": "huge",
-      "page": 185,
-      "level": 10,
-      "size": "Huge 3",
+      "page": 181,
+      "level": "10 Dragon",
+      "size": "Huge",
       "movement": "Fast / Fly Very Fast",
       "armor": "5 (dragonscale)",
       "hp": "[3d6+15]",
-      "attacks": "claws (2D6 sundering structural), bite (1D6+5 piercing structural), wing buffet (1d6 thunder structural), tail bash (1D6+5 blunt structural) (5+ x2)",
+      "attack": 5,
+      "attacks": "claws (2D6 sundering structure), bite (1D6+5 piercing structure), wing buffet (1d6 thunder structure), tail bash (1D6+5 blunt structure)",
       "saves": {
-        "doom": 5,
+        "death": 5,
         "hold": 5,
         "blast": 5,
         "trick": 5,
         "curse": 5,
         "fear": 5
       },
+      "adjustments": {
+        "con": 5,
+        "str": 5,
+        "dex": 1,
+        "int": 5,
+        "wis": 5,
+        "cha": 5
+      },
+      "skills": {
+        "threshold": 2,
+        "list": [
+          "all skills"
+        ]
+      },
+      "senses": "Dragons have a form of heat vision,",
       "feat": "Hit locations; ten ichor: breath attacks (3D6+15 focused line); dragonscale.",
       "summary": "Fully grown primordial dragon with an elemental essence."
     },
@@ -2471,7 +3545,7 @@
       "hp": "special",
       "attacks": "stomp (5D6+10 blunt structure), bite (5D6+10 piercing structure) (5+)",
       "saves": {
-        "doom": 3,
+        "death": 3,
         "hold": 3,
         "blast": 3,
         "trick": 3,
@@ -2495,8 +3569,8 @@
       "armor": "per worn armor",
       "hp": "per hd",
       "attacks": "as mortal",
-      "abilities": "Con +1, Str +0, Dex +1, Int +0, Wis +0, Cha -1",
-      "summary": "Small goblin-orc; grows into a hobgoblin."
+      "summary": "Small goblin-orc; grows into a hobgoblin.",
+      "abilities": "Con +1, Str +0, Dex +1, Int +0, Wis +0, Cha -1"
     },
     {
       "id": "hobgoblin",
@@ -2512,8 +3586,8 @@
       "armor": "per worn armor",
       "hp": "per hd",
       "attacks": "as mortal",
-      "abilities": "Con +2, Str +2, Dex +1, Int +0, Wis +0, Cha +0",
-      "summary": "Medium goblin-orc."
+      "summary": "Medium goblin-orc.",
+      "abilities": "Con +2, Str +2, Dex +1, Int +0, Wis +0, Cha +0"
     },
     {
       "id": "bugbear",
@@ -2529,8 +3603,8 @@
       "armor": "per worn armor",
       "hp": "per hd (x2)",
       "attacks": "as mortal",
-      "abilities": "Con +3, Str +3, Dex +1, Int +0, Wis +0, Cha +1",
-      "summary": "Large goblin-orc."
+      "summary": "Large goblin-orc.",
+      "abilities": "Con +3, Str +3, Dex +1, Int +0, Wis +0, Cha +1"
     },
     {
       "id": "kobold",
@@ -2546,8 +3620,8 @@
       "armor": "1",
       "hp": "per hd (÷2)",
       "attacks": "as mortal",
-      "abilities": "Con +0, Str +1, Dex +1, Int +0, Wis +0, Cha -1",
-      "summary": "Small lizardfolk orc."
+      "summary": "Small lizardfolk orc.",
+      "abilities": "Con +0, Str +1, Dex +1, Int +0, Wis +0, Cha -1"
     },
     {
       "id": "troglodyte",
@@ -2563,8 +3637,8 @@
       "armor": "2",
       "hp": "per hd",
       "attacks": "as mortal",
-      "abilities": "Con +2, Str +2, Dex +1, Int +0, Wis +0, Cha +0",
-      "summary": "Medium lizardfolk orc."
+      "summary": "Medium lizardfolk orc.",
+      "abilities": "Con +2, Str +2, Dex +1, Int +0, Wis +0, Cha +0"
     },
     {
       "id": "dragonborn",
@@ -2580,8 +3654,8 @@
       "armor": "3",
       "hp": "per hd (x2)",
       "attacks": "as mortal",
-      "abilities": "Con +3, Str +3, Dex +1, Int +0, Wis +0, Cha +0",
-      "summary": "Large lizardfolk orc, brewed into draconic form."
+      "summary": "Large lizardfolk orc, brewed into draconic form.",
+      "abilities": "Con +3, Str +3, Dex +1, Int +0, Wis +0, Cha +0"
     },
     {
       "id": "serpentfolk",
@@ -2597,22 +3671,23 @@
       "armor": "0",
       "hp": "per hd",
       "attacks": "as mortal",
-      "abilities": "Con +0, Str +1, Dex +1, Int +0, Wis +2, Cha +0",
-      "summary": "Dragon-serving serpent folk."
+      "summary": "Dragon-serving serpent folk.",
+      "abilities": "Con +0, Str +1, Dex +1, Int +0, Wis +2, Cha +0"
     },
     {
       "id": "lion",
       "name": "Lion",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 4,
       "size": "Large",
       "movement": "Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(4d6+4)x2",
-      "attacks": "bite (2d6 piercing), claws (2d6+4) (8+ x2)",
+      "attack": 8,
+      "attacks": "bite (2d6 piercing), claws (2d6+4)",
       "saves": {
-        "doom": 10,
+        "death": 10,
         "hold": 8,
         "blast": 9,
         "trick": 15,
@@ -2627,6 +3702,15 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "summary": "Pride-hunting cat."
     },
@@ -2634,15 +3718,16 @@
       "id": "tiger",
       "name": "Tiger",
       "kind": "animal",
-      "page": 146,
+      "page": 142,
       "level": 4,
       "size": "Large",
       "movement": "Fast",
-      "armor": "1 (0)",
+      "armor": "1",
       "hp": "(4d6+8)x2",
-      "attacks": "bite (2d6 piercing), claws (3d6+4) (7+ x2)",
+      "attack": 7,
+      "attacks": "bite (2d6 piercing), claws (3d6+4)",
       "saves": {
-        "doom": 10,
+        "death": 9,
         "hold": 7,
         "blast": 9,
         "trick": 15,
@@ -2657,23 +3742,70 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "stealth",
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
       "feat": "Frenzy: adds +2d6 damage to each attack it makes in an action.",
       "summary": "Solitary, powerful big cat."
     },
     {
-      "id": "grizzly-bear",
-      "name": "Grizzly Bear",
+      "id": "bear-cub",
+      "name": "Bear Cub",
       "kind": "animal",
-      "page": 146,
+      "page": 140,
+      "level": 2,
+      "size": "Medium",
+      "movement": "Normal",
+      "armor": "2",
+      "hp": "(2d6+6)",
+      "attack": 10,
+      "attacks": "claws (2d6), grapple (2d6+3 blunt)",
+      "saves": {
+        "death": 10,
+        "hold": 10,
+        "blast": 13,
+        "trick": 17,
+        "curse": 13,
+        "fear": 13
+      },
+      "adjustments": {
+        "con": 3,
+        "str": 3,
+        "dex": 0,
+        "int": -4,
+        "wis": 0,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "alertness",
+          "survival"
+        ]
+      },
+      "behavior": "1 wary, 2-5 indifferent, 6 aggressive"
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "kind": "animal",
+      "page": 142,
       "level": 4,
       "size": "Large",
       "movement": "Normal",
-      "armor": "2 (1)",
+      "armor": "2",
       "hp": "(4d6+16)x2",
-      "attacks": "bite (2d6 piercing), claws (2d6+4) (7+)",
+      "attack": 7,
+      "attacks": "bite (2d6 piercing), claws (2d6+4)",
       "saves": {
-        "doom": 7,
+        "death": 7,
         "hold": 7,
         "blast": 11,
         "trick": 15,
@@ -2688,9 +3820,54 @@
         "wis": 1,
         "cha": 0
       },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "alertness",
+          "survival"
+        ]
+      },
       "behavior": "1 curious, 2-4 wary, 5-6 aggressive",
-      "feat": "Frenzy: adds +2d6 damage to an attack while it is injured.",
-      "summary": "Heavy, aggressive bear of the high country."
+      "feat": "Frenzy - a bear can add +2d6 damage to an attack while injured."
+    },
+    {
+      "id": "stoneconch-stonespat",
+      "name": "Stoneconch & Stonespat",
+      "kind": "monster",
+      "page": 150,
+      "level": 8,
+      "size": "Large",
+      "movement": "climb 3 paces",
+      "armor": "3",
+      "hp": "8d6 + 6 SP",
+      "attack": 5,
+      "attacks": "4 tentacles (grapple), bite (1d6 piercing)",
+      "saves": {
+        "death": 5,
+        "hold": 5,
+        "blast": 5,
+        "trick": 9,
+        "curse": 7,
+        "fear": 7
+      },
+      "adjustments": {
+        "con": 4,
+        "str": 2,
+        "dex": 2,
+        "int": -2,
+        "wis": 0,
+        "cha": 0
+      },
+      "skills": {
+        "threshold": 4,
+        "list": [
+          "agility",
+          "finesse",
+          "stealth"
+        ]
+      },
+      "feat": "Hard Shell - A stoneconch’s structure points must be depleted before any hit point damage may be dealt, unless the attacker achieves a critical hit.",
+      "summary": "Stalagmite-like mollusc that drops on prey."
     }
   ]
 }
