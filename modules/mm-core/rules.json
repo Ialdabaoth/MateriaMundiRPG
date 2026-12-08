@@ -11,6 +11,23 @@
   "bestiary",
   "lore"
  ],
+ "magic": {
+  "_about": "Materia Mundi's magic as the apps show it (Heph 2026-12-08: nothing hard-coded), laid over e9-core's: a system with an e9-core id adds to it. cantrips = the Panoply list of arcane cantrips; links = book pages beside the circles; rarities = the dweomer rarities in order, with the letter a printed card shows; {origins} in a card line = the systems a dweomer can come from; groups = a rarity system's lists, {rarity} standing for the rarity's name, by dweomer form; forms = the forms its entries can take.",
+  "systems": [
+   {"id": "arcane", "cantrips": "Cantrips"},
+   {"id": "divine", "links": [{"label": "Rebuke the Unholy", "wiki": "Miracles#divine-rebuke"}]},
+   {"id": "primal", "name": "Primal", "noun": "Glamour", "heading": "Primal Druidcraft", "tags": "Families", "by": "circle", "card": "{name} {noun} ({tags})"},
+   {"id": "dweomer", "name": "Dweomer", "noun": "Dweomer", "heading": "Dweomercraft", "by": "rarity", "card": "{origins} {noun} ({form})",
+    "forms": ["weapon", "armor", "shield", "amulet", "belt", "boots", "crown", "ring", "wondrous", "potion"],
+    "groups": [{"label": "{rarity} Alchemy", "forms": ["potion"]}, {"label": "{rarity} Enchantments", "except": ["potion"]}]}
+  ],
+  "rarities": [
+   {"id": "common", "name": "Common", "letter": "C"},
+   {"id": "uncommon", "name": "Uncommon", "letter": "U"},
+   {"id": "rare", "name": "Rare", "letter": "R"},
+   {"id": "legendary", "name": "Legendary", "letter": "L"}
+  ]
+ },
  "kinds": {
   "magic-user": {
    "page": 14,
