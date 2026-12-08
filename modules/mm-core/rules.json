@@ -406,27 +406,32 @@
     {
      "name": "Known Glamours",
      "level": 1,
-     "summary": "Prepare materia talismans at sunrise or sunset; each casts any glamour up to its circle that matches its materia. After casting, roll a d6: if it isn't greater than the glamour's circle, the materia burns to ash."
+     "summary": "Prepare materia talismans at sunrise or sunset; each casts any glamour up to its circle that matches its materia. After casting, roll a d6: if it isn't greater than the glamour's circle, the materia burns to ash.",
+     "text": "You know how to prepare all glamours intuitively. Each sunrise or sunset, you can prepare a number of materia talismans based on your level, which you can use during the day to cast any glamour up to the talisman's circle that matches its materia. Once a glamour is cast, the talisman becomes un-prepared and the druid rolls a d6; if the result isn't greater than the circle of glamour cast, the materia used to create the talisman burns harmlessly to ash."
     },
     {
      "name": "Bardsongs",
      "level": 1,
-     "summary": "At-will magics needing focus: succeed at Charm checks equal to the song's circle, one round each. Circles up to half your level (round up)."
+     "summary": "At-will magics needing focus: succeed at Charm checks equal to the song's circle, one round each. Circles up to half your level (round up).",
+     "text": "You know a number of at-will magics, called bardsongs. Each bardsong requires focus and concentration to perform, as well as talent. You must succeed at a number of Charm checks equal to the song's circle to evoke the song's magic; each check takes one round. You may perform bardsongs of a circle up to half your level (round up)."
     },
     {
      "name": "Wild Shapes",
      "level": 1,
-     "summary": "Prepare wild shape talismans or pelts for natural animals or fey beasts up to half your level (round up). Gear and talismans don't transform; no glamours while transformed."
+     "summary": "Prepare wild shape talismans or pelts for natural animals or fey beasts up to half your level (round up). Gear and talismans don't transform; no glamours while transformed.",
+     "text": "You may also prepare wild shape talismans, which allow you to transform into the animal form represented by the talisman by touching the talisman. However, your armor, gear, and talismans do not transform with you, and you must touch that talisman again to transform back. While you are transformed into a wild shape, you use its abilities, skills, and powers instead of your own; You cannot cast glamours while transformed, but if you transform into a fey beast with magic abilities, you may use its abilities normally. You may prepare and use wild shape talismans or pelts for any natural animal or fey beast up to half your own level (round up)."
     },
     {
      "name": "Primal Magic and Iron",
      "level": 1,
-     "summary": "Touching or carrying iron or steel: no preparing or casting primal glamours."
+     "summary": "Touching or carrying iron or steel: no preparing or casting primal glamours.",
+     "text": "If you are touching iron or steel, or if you have any iron or steel items on your person, you cannot prepare or cast any primal glamours."
     },
     {
      "name": "Skill Training",
      "level": 2,
-     "summary": "Medicine at levels 2 and 6, Survival at levels 4 and 8. Re-prepare glamours during exploration with either: one check and one exploration turn per circle."
+     "summary": "Medicine at levels 2 and 6, Survival at levels 4 and 8. Re-prepare glamours during exploration with either: one check and one exploration turn per circle.",
+     "text": "At levels 2 and 6, you gain training in Medicine; at levels 4 and 8, you gain training in Survival. You may use either of these skills to re-prepare glamours during exploration."
     }
    ],
    "book": "Materia Mundi Compendium, Second Edition"
@@ -507,17 +512,20 @@
     {
      "name": "Craftbook",
      "level": 1,
-     "summary": "Start with three common alchemical formulae and one common magic item blueprint; copy in more as you find them. Prepare dweomers (temporary enchantments on masterwork items, each needing a materia charge) at sunrise or sunset; they last until the next."
+     "summary": "Start with three common alchemical formulae and one common magic item blueprint; copy in more as you find them. Prepare dweomers (temporary enchantments on masterwork items, each needing a materia charge) at sunrise or sunset; they last until the next.",
+     "text": "You begin play with a craftbook, which holds three common alchemical formulae and one common magic item blueprint. As you find other formulae or blueprints in the dungeon, you may copy them into your own craftbook. Each sunrise or sunset, you can prepare dweomers from your craftbook, which are temporary magic item enchantments. Each magic item dweomer requires a materia charge to serve as the item's temporary dragon pearl, and must be enchanted into a masterwork weapon, armor, or item. Each dweomer enchantment maintains its potency until the next sunrise or sunset. Each circle of preparation allows you to prepare the following level of enchantment: First Circle - consume a materia charge of the appropriate element to recharge an expended use of a magic item or dweomer. Second Circle - enchant common dweomer Third Circle - enchant uncommon dweomer Fourth Circle - enchant rare dweomer Fifth Circle - enchant legendary dweomer"
     },
     {
      "name": "Transfer Charge",
      "level": 1,
-     "summary": "Encounter action, no preparation: move a charge from an identified, uncursed item or alchemical formula into an expended use of the same rarity and resonance. Craft check by rarity; on a failure the donor loses its charge and you save vs. Curse or the recipient is cursed."
+     "summary": "Encounter action, no preparation: move a charge from an identified, uncursed item or alchemical formula into an expended use of the same rarity and resonance. Craft check by rarity; on a failure the donor loses its charge and you save vs. Curse or the recipient is cursed.",
+     "text": "You may pull a dweomer charge from an identified and uncursed magic item, or from any alchemical formula, in order to transfer its energy into an expended use of another magic item or dweomer of the same rarity and elemental resonance. Doing so is an encounter action that does not expend a preparation, but requires a Craft check with a difficulty based on the item's rarity; on a failure, the donor item loses its charge without any additional effect, and you must save vs. Curse or the recipient item becomes cursed."
     },
     {
      "name": "Skill Training",
      "level": 2,
-     "summary": "Finesse at levels 2 and 6, Craft at levels 4 and 8. Re-prepare dweomers during exploration with either: one check and one exploration turn per circle."
+     "summary": "Finesse at levels 2 and 6, Craft at levels 4 and 8. Re-prepare dweomers during exploration with either: one check and one exploration turn per circle.",
+     "text": "At levels 2 and 6, you gain training in Finesse; at levels 4 and 8, you gain training in Craft. You may use either of these skills to re-prepare dweomers during exploration."
     }
    ],
    "book": "Materia Mundi Compendium, Second Edition"
