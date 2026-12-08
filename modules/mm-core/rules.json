@@ -11,6 +11,11 @@
   "bestiary",
   "lore"
  ],
+ "damage": {
+  "_about": "Replaces e9-core's lists: Materia Mundi adds metal and aetheric damage.",
+  "types": ["physical", "metal", "petrification", "cold", "acid", "lightning", "thunder", "radiant", "fire", "poison", "aetheric", "psychic"],
+  "elements": ["cold", "acid", "lightning", "thunder", "radiant", "fire", "poison", "aetheric", "psychic"]
+ },
  "bestiary": {
   "_about": "Laid over e9-core's bestiary block, key by key. Huge-kind creatures print as a page; animals and fey beasts can be beast companions.",
   "huge": {"kinds": ["huge"], "sizes": ["Huge"]},
