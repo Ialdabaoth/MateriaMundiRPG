@@ -11,6 +11,11 @@
   "bestiary",
   "lore"
  ],
+ "bestiary": {
+  "_about": "Laid over e9-core's bestiary block, key by key. Huge-kind creatures print as a page; animals and fey beasts can be beast companions.",
+  "huge": {"kinds": ["huge"], "sizes": ["Huge"]},
+  "companions": {"kinds": ["animal", "fey beast"]}
+ },
  "magic": {
   "_about": "Materia Mundi's magic as the apps show it (Heph 2026-12-08: nothing hard-coded), laid over e9-core's: a system with an e9-core id adds to it. cantrips = the Panoply list of arcane cantrips; links = book pages beside the circles; rarities = the dweomer rarities in order, with the letter a printed card shows; {origins} in a card line = the systems a dweomer can come from; groups = a rarity system's lists, {rarity} standing for the rarity's name, by dweomer form; forms = the forms its entries can take.",
   "systems": [
