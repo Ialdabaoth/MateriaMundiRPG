@@ -1,0 +1,549 @@
+{
+ "format": "hexmarch-history/1",
+ "source": "Materia Mundi Compendium, Second Edition, pp. 183-214 (History, Politics, Other Realms). Headings and pages only; the text is in the book (Heph 2026-12-08).",
+ "pages": [
+  183,
+  214
+ ],
+ "chapters": [
+  {
+   "name": "History",
+   "sections": [
+    {
+     "name": "Lore and Myth",
+     "page": 185,
+     "topics": [
+      {
+       "name": "Structure and Origin of the Universe",
+       "page": 185
+      },
+      {
+       "name": "The Aether",
+       "page": 185
+      },
+      {
+       "name": "The Prime Material",
+       "page": 185
+      },
+      {
+       "name": "The Primordial Conjunction",
+       "page": 185
+      },
+      {
+       "name": "Yin and Yang",
+       "page": 186
+      },
+      {
+       "name": "Faerie",
+       "page": 186
+      },
+      {
+       "name": "The Elemental Chaos",
+       "page": 187
+      },
+      {
+       "name": "Materia",
+       "page": 187
+      },
+      {
+       "name": "Shadow",
+       "page": 187
+      },
+      {
+       "name": "Ghosts",
+       "page": 187
+      },
+      {
+       "name": "Ancestor Cults",
+       "page": 188
+      },
+      {
+       "name": "The Underworld",
+       "page": 188
+      },
+      {
+       "name": "Prehistory",
+       "page": 189
+      },
+      {
+       "name": "The Age of Dragons",
+       "page": 189
+      },
+      {
+       "name": "The Starfall",
+       "page": 189
+      },
+      {
+       "name": "The Second Conjunction",
+       "page": 189
+      },
+      {
+       "name": "Celestial and Primordial Dragons",
+       "page": 189
+      },
+      {
+       "name": "The Age of the Ancients",
+       "page": 190
+      },
+      {
+       "name": "The Three Empires",
+       "page": 190
+      },
+      {
+       "name": "The Great Flood",
+       "page": 190
+      },
+      {
+       "name": "The Age of Strife",
+       "page": 190
+      },
+      {
+       "name": "The Rise of the Pharaohs",
+       "page": 190
+      },
+      {
+       "name": "The Pact of Ibram",
+       "page": 190
+      },
+      {
+       "name": "The First Republics",
+       "page": 190
+      }
+     ]
+    },
+    {
+     "name": "Antiquity",
+     "page": 191,
+     "topics": [
+      {
+       "name": "The Old Republic",
+       "page": 191
+      },
+      {
+       "name": "Tyr",
+       "page": 191
+      },
+      {
+       "name": "The Old Empire",
+       "page": 192
+      },
+      {
+       "name": "The Sage and the Prophet",
+       "page": 192
+      },
+      {
+       "name": "War in the Heavens",
+       "page": 192
+      },
+      {
+       "name": "The Rise of the Church",
+       "page": 192
+      }
+     ]
+    },
+    {
+     "name": "The Successor Wars",
+     "page": 193,
+     "topics": [
+      {
+       "name": "The Reconquests",
+       "page": 193
+      },
+      {
+       "name": "Famine and Plague",
+       "page": 194
+      },
+      {
+       "name": "Apostasy",
+       "page": 194
+      },
+      {
+       "name": "The Plague",
+       "page": 195
+      },
+      {
+       "name": "Infection",
+       "page": 195
+      },
+      {
+       "name": "The Disease",
+       "page": 195
+      },
+      {
+       "name": "Treatment",
+       "page": 195
+      },
+      {
+       "name": "The Hiberan Inquisition",
+       "page": 196
+      },
+      {
+       "name": "Baalim and Qlipphothic Cults",
+       "page": 196
+      },
+      {
+       "name": "False Accusations and Persecution",
+       "page": 196
+      },
+      {
+       "name": "Djinn Mischief",
+       "page": 196
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Politics",
+   "sections": [
+    {
+     "name": "The Renaissance",
+     "page": 197,
+     "topics": [
+      {
+       "name": "The Successor Kingdoms",
+       "page": 197
+      },
+      {
+       "name": "Francia",
+       "page": 197
+      },
+      {
+       "name": "Albion",
+       "page": 197
+      },
+      {
+       "name": "Hiberas",
+       "page": 197
+      },
+      {
+       "name": "Byzantios",
+       "page": 197
+      },
+      {
+       "name": "Hansa",
+       "page": 197
+      },
+      {
+       "name": "Kalmar",
+       "page": 198
+      },
+      {
+       "name": "Polarus",
+       "page": 198
+      },
+      {
+       "name": "Vlahia",
+       "page": 198
+      },
+      {
+       "name": "The Sultanate",
+       "page": 198
+      },
+      {
+       "name": "Barbarian Hordes",
+       "page": 198
+      }
+     ]
+    },
+    {
+     "name": "The Successor Kings",
+     "page": 199,
+     "topics": [
+      {
+       "name": "Diplomatic Relations",
+       "page": 199
+      },
+      {
+       "name": "Espionage",
+       "page": 199
+      },
+      {
+       "name": "Honor Duels",
+       "page": 199
+      },
+      {
+       "name": "Titles of Nobility",
+       "page": 200
+      },
+      {
+       "name": "Peasant",
+       "page": 200
+      }
+     ]
+    },
+    {
+     "name": "The Church",
+     "page": 201,
+     "topics": [
+      {
+       "name": "Joining the Faith",
+       "page": 201
+      },
+      {
+       "name": "Church Dogma",
+       "page": 201
+      },
+      {
+       "name": "Communion and Variation",
+       "page": 201
+      },
+      {
+       "name": "The Trinity of Expression",
+       "page": 201
+      },
+      {
+       "name": "Saints and Numina",
+       "page": 201
+      },
+      {
+       "name": "Sects and Heresies",
+       "page": 202
+      },
+      {
+       "name": "Patmians",
+       "page": 202
+      },
+      {
+       "name": "Qaranahu",
+       "page": 202
+      },
+      {
+       "name": "Yeshuits",
+       "page": 202
+      },
+      {
+       "name": "The Clergy",
+       "page": 202
+      },
+      {
+       "name": "Dwarven Strongholds",
+       "page": 203
+      },
+      {
+       "name": "Dwarven Magic and Religion",
+       "page": 203
+      },
+      {
+       "name": "Dwarven Technology",
+       "page": 203
+      },
+      {
+       "name": "Martial Technology",
+       "page": 203
+      },
+      {
+       "name": "Sanitation",
+       "page": 203
+      },
+      {
+       "name": "Agriculture",
+       "page": 203
+      },
+      {
+       "name": "Dwarven Culture and Architecture",
+       "page": 204
+      },
+      {
+       "name": "The Surface",
+       "page": 204
+      },
+      {
+       "name": "The Below",
+       "page": 204
+      },
+      {
+       "name": "The Mines",
+       "page": 204
+      },
+      {
+       "name": "Relations to Other Races",
+       "page": 204
+      },
+      {
+       "name": "Dwarves and Gnomes",
+       "page": 204
+      },
+      {
+       "name": "Dwarves and Humans",
+       "page": 204
+      },
+      {
+       "name": "Barbarian Tribes",
+       "page": 205
+      },
+      {
+       "name": "Druids",
+       "page": 205
+      },
+      {
+       "name": "Hunters and Warriors",
+       "page": 205
+      },
+      {
+       "name": "Chieftains and Elders",
+       "page": 205
+      },
+      {
+       "name": "Fey Barbarian Tribes",
+       "page": 206
+      },
+      {
+       "name": "Beastfolk Cults",
+       "page": 206
+      },
+      {
+       "name": "Gnomish Shires",
+       "page": 206
+      }
+     ]
+    },
+    {
+     "name": "The Sultanate",
+     "page": 207,
+     "topics": [
+      {
+       "name": "The Djinn",
+       "page": 207
+      },
+      {
+       "name": "The Sha’ir",
+       "page": 207
+      },
+      {
+       "name": "The Sultans",
+       "page": 207
+      },
+      {
+       "name": "The Merchant Guilds",
+       "page": 207
+      },
+      {
+       "name": "The Faithful",
+       "page": 207
+      }
+     ]
+    },
+    {
+     "name": "The Empires of the Qans",
+     "page": 208,
+     "topics": [
+      {
+       "name": "The Qanate of Ayrahn",
+       "page": 208
+      },
+      {
+       "name": "The Jade Empire of Yuan Kublai Qaghan",
+       "page": 208
+      },
+      {
+       "name": "Stranger Lands",
+       "page": 208
+      },
+      {
+       "name": "The Ruins of Veda",
+       "page": 208
+      },
+      {
+       "name": "The Ruins of Kemeth",
+       "page": 208
+      },
+      {
+       "name": "The Islands of Yamado",
+       "page": 208
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other Realms",
+   "sections": [
+    {
+     "name": "The Unexplored",
+     "page": 209,
+     "topics": [
+      {
+       "name": "The Sky-Raiders of Magonia",
+       "page": 209
+      },
+      {
+       "name": "The Cavernous Depths",
+       "page": 210
+      },
+      {
+       "name": "The Mountains of Madness",
+       "page": 210
+      },
+      {
+       "name": "The Sunken City",
+       "page": 210
+      },
+      {
+       "name": "The Plateau of Leng",
+       "page": 210
+      },
+      {
+       "name": "Faerie",
+       "page": 211
+      },
+      {
+       "name": "Navigating in Faerie",
+       "page": 211
+      },
+      {
+       "name": "The Fair Folk",
+       "page": 211
+      },
+      {
+       "name": "Numina",
+       "page": 211
+      },
+      {
+       "name": "Feytide",
+       "page": 212
+      },
+      {
+       "name": "Lacunae",
+       "page": 212
+      },
+      {
+       "name": "Fiddler's Green",
+       "page": 212
+      }
+     ]
+    },
+    {
+     "name": "The Elemental Chaos",
+     "page": 212,
+     "topics": [
+      {
+       "name": "The Brazen City",
+       "page": 212
+      },
+      {
+       "name": "Ormrheim",
+       "page": 212
+      },
+      {
+       "name": "Other Worlds",
+       "page": 213
+      },
+      {
+       "name": "The Greening of Agarta",
+       "page": 213
+      },
+      {
+       "name": "The Conquest of Barsoom",
+       "page": 213
+      },
+      {
+       "name": "The Yuggothim",
+       "page": 213
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
