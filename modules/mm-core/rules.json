@@ -6,9 +6,10 @@
  "compendium": [
   "classes",
   "origins",
-  "bestiary",
+  "procedures",
   "panoply",
-  "procedures"
+  "bestiary",
+  "lore"
  ],
  "origins": [
   {
