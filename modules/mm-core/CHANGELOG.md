@@ -33,6 +33,7 @@ Options are parts of the module a campaign can switch on. `e9` (Materia Mundi fo
 - `layout/`: Materia Mundi's own print art (Heph 2026-12-08: each game brings its own art). The 3 x 5 in magic card (`card-magic.svg` art, `card-magic.html` values), its colours by system and element and Heph's symbols (`icons/<tag>.svg`, `divine-divination.svg` for divine, `potion.svg` for potions) in `layout.css` and `icons/`. The Companion lays this over e9-core's layout (character card and pages), since mm-core extends e9-core (Hexmarch #111).
 - `rules.json` `magic`: how the apps show Materia Mundi's magic, laid over e9-core's (Heph 2026-12-08: nothing hard-coded, the apps render what the rules say). Primal (Glamour, "Primal Druidcraft", Families) and dweomer ("Dweomercraft", by rarity, Alchemy and Enchantments, its forms) are added; arcane gains its Cantrips list and divine its Rebuke the Unholy link; the four rarities with their card letters. The magic card's name wraps onto two lines when it is long (Heph: "Protection from Heat and Cold").
 - `layout/card-magic-back`: a back for the magic card on Heph's art (Heph 2026-12-08): the card's colours, with the entry's symbol in the centre circle and no text. Its darker band (`--card-field`) mixes the ornament and line colours.
+- `rules.json` `bestiary`: huge-kind creatures print as a page and fey beasts can be beast companions as well as animals (Heph 2026-12-08: nothing hard-coded); laid over e9-core's block key by key.
 
 ## 0.1.0
 
