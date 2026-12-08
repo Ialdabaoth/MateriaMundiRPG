@@ -3,6 +3,13 @@
  "name": "Materia Mundi",
  "extends": "e9",
  "source": "Materia Mundi Compendium, Second Edition (Heph, Bakagaijin Productions), rebuilt for the E9 core rules. Page numbers refer to the 2E Compendium. Everything not listed here (mechanics, skills, saves, fighter, expert, wizard, priest, human) comes from e9-core.",
+ "compendium": [
+  "classes",
+  "origins",
+  "bestiary",
+  "panoply",
+  "procedures"
+ ],
  "origins": [
   {
    "id": "human",
