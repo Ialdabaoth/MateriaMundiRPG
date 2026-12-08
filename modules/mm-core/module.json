@@ -10,6 +10,7 @@
  "rules": "rules.json",
  "equipment": "equipment.json",
  "bestiary": "bestiary.json",
+ "procedures": "procedures/mm.json",
  "requires": {
   "e9-core": "^0.1"
  },

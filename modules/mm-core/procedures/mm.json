@@ -1,0 +1,749 @@
+{
+ "format": "hexmarch-procedures/1",
+ "rules": [
+  "mm"
+ ],
+ "procedures": {
+  "origin": {
+   "name": "Origin",
+   "page": 12,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "r",
+     "label": "Origin"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        4
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "human"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "dwarf"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "call": "fey-origin",
+         "as": "o"
+        },
+        {
+         "result": {
+          "var": "o"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fey-origin": {
+   "name": "Fey origin",
+   "page": 133,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Fey origin"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        7
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "elf"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "gnome"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "call": "faun",
+         "as": "o"
+        },
+        {
+         "result": {
+          "var": "o"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "call": "pucca",
+         "as": "o"
+        },
+        {
+         "result": {
+          "var": "o"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "call": "centaur",
+         "as": "o"
+        },
+        {
+         "result": {
+          "var": "o"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "call": "troll",
+         "as": "o"
+        },
+        {
+         "result": {
+          "var": "o"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "faun": {
+   "name": "Faun subtype",
+   "page": 135,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "r",
+     "label": "Faun subtype"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "goat-faun"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "wolf-faun"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "cat-faun"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "deer-faun"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk-wise",
+          "subtype": "owl-faun"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk-wise",
+          "subtype": "fox-faun"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "pucca": {
+   "name": "Pucca subtype",
+   "page": 135,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Pucca subtype"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "arktoi",
+          "form": "Bear"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "caitshee",
+          "form": "Cheetah"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "arktoi",
+          "form": "Bear"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk-wise",
+          "subtype": "reyngarou",
+          "form": "Fox"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "loupgarou",
+          "form": "Wolf"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "sea-selkie",
+          "form": "Seal"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "daimgarou",
+          "form": "Deer"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "river-selkie",
+          "form": "Otter"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "tagashee",
+          "form": "Badger"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk-wise",
+          "subtype": "stryx",
+          "form": "Owl"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "tagashee",
+          "form": "Badger"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "centaur": {
+   "name": "Centaur subtype",
+   "page": 136,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Centaur subtype"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk-wise",
+          "subtype": "garda",
+          "summary": "Small; owl, magpie, crow or raven head and shoulders and great wings: fly 20 paces as a dash when unencumbered. Small Size."
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk-wise",
+          "subtype": "merfolk",
+          "summary": "Dolphin or porpoise lower body: hobbled on land, dash 30 paces underwater."
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        5
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "cervitaur",
+          "summary": "Deer or small elk lower body: dash 40 paces unencumbered; difficult terrain is easy."
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        8
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "hippocentaur",
+          "summary": "Small pony lower body: dash 30 paces, 20 encumbered."
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        10
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "leotaur",
+          "summary": "Cheetah lower body: dash 40 paces unencumbered; difficult terrain is easy."
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "serpentfolk",
+          "summary": "Great snake lower body: not hobbled prone, dash 20 paces prone; tail grapple, reach 2 paces; saves vs. Hold to stay put are harder unless wrapped around something."
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "beastfolk",
+          "subtype": "ettercap",
+          "summary": "Giant spider lower body: climb without an Agility check, dash 20 paces climbing; easy to avoid being knocked over or moved."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "troll": {
+   "name": "Troll elemental affinity",
+   "page": 134,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Troll elemental affinity"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "stone"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "water"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "wood"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "wood"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "water"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "stone"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "air"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "flame"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "flame"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "subtype": "air"
+         }
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "result": {
+          "origin": "troll",
+          "choose": "subtype"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
