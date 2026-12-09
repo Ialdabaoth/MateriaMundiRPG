@@ -36,6 +36,7 @@ Options are parts of the module a campaign can switch on. `e9` (Materia Mundi fo
 - `rules.json` `bestiary`: huge-kind creatures print as a page and fey beasts can be beast companions as well as animals (Heph 2026-12-08: nothing hard-coded); laid over e9-core's block key by key.
 - `rules.json` `damage`: Materia Mundi's damage types and elements (e9-core's plus metal and aetheric), so the apps take them from the rules (Heph 2026-12-08: nothing hard-coded).
 - `layout/layout.json`: the magic card's size (3 × 5 in portrait) and its front and back surfaces, so the card's size is the module's too (Heph 2026-12-08).
+- Magic card fixes (Heph 2026-12-09): the title keeps a quarter inch more from the right edge, clear of the corner bevel; an arcane spell's symbol is always its school (Abjuration, Divination, Conjuration or Transmutation), never its element (`magic.systems` arcane `iconTags`).
 
 ## 0.1.0
 
