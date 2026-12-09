@@ -1,0 +1,25 @@
+{
+ "_about": "Optional rule: class-based bonus experience (2E Compendium p. 284), the book's text only. Tallying accomplishments per class group needs Companion work that isn't built yet, so nothing here has mechanics.",
+ "features": [
+  {
+   "name": "Class-Based Experience",
+   "page": 284,
+   "text": "In addition to surviving the adventure, each character can gain one additional experience based on their character class and their actions during the adventure. The party as a whole has a threshold equal to the summed class levels of each member (including retinue); this number determines whether any bonus experience thresholds have been met. Members of the share their accomplishments with all members of the same class group once they have successfully returned home; if a particular tally reaches the appropriate milestone, each member of that class group gains a bonus experience for that adventure. The referee might also award specific player characters one extra experience apiece for specific acts of exceptional cleverness or bravery during an adventure."
+  },
+  {
+   "name": "Fighters",
+   "text": "Fighters gain additional experience through combat. When a group defeats a foe or foes whose total levels exceed their own during an adventure, every fighter in that group gains their bonus experience. When tallying foes, large monsters count as two creatures at their level, while huge monsters count as five.",
+   "page": 284
+  },
+  {
+   "name": "Experts",
+   "text": "Experts gain additional experience through recovering treasure. The gold cost of all mundane (non-magical) treasure brought back from the adventure is tallied; if this exceeds 100 gp x the party's summed levels (including henchmen), then each of the adventuring group's experts gains a bonus experience.",
+   "page": 284
+  },
+  {
+   "name": "Magic-Users",
+   "text": "Each class of magic-user has their own goals, which determine what accomplishments gain them additional experience.\n\nWizards and Dweomersmiths gain additional experience through studying magic. The circle or rarity of each new magic item or arcane spell discovered counts towards their tally.\n\nDruids gain experience by studying fey creatures in their natural habitat; each new kind of fey creature observed for a full hour counts its level towards the druid's tally. Restoring the balance of a damaged ecosystem might automatically grant all druids in the party an extra experience.\n\nPriests gain additional experience through accomplishing the goals of their faith. They track enemies defeated in the same manner as fighters, but if the party willingly kills a mortal that could have reasonably been redeemed instead, no priest that participated in the murder gains experience for the entire adventure. Priests also count the levels of any allies that they save from mortal peril towards their accomplishments, as well as the levels of any creatures willingly converted to the Faith; if this total exceeds the party's total level, each priest in the party gains a bonus experience.",
+   "page": 284
+  }
+ ]
+}

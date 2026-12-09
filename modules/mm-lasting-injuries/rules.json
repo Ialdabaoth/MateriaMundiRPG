@@ -1,0 +1,68 @@
+{
+ "_about": "Optional rule: lasting injuries (2E Compendium pp. 283-284), the book's text and its 2d6 table only. Rolling the table on a critical hit and tracking injuries need Companion work that isn't built yet, so nothing here has mechanics. Items that mention lasting injuries (Elixir of Regeneration, keen blade, golem prostheses) stay in mm-core.",
+ "lastingInjuries": {
+  "page": 283,
+  "text": "The following table provides a detailed description of injury. You can roll on this chart whenever a character or important NPC suffers a critical hit or becomes injured.",
+  "table": {
+   "dice": "2d6",
+   "label": "Lasting Injury",
+   "rows": [
+    {
+     "roll": "2-6",
+     "result": "none"
+    },
+    {
+     "roll": "7",
+     "result": "scarring"
+    },
+    {
+     "roll": "8",
+     "result": "-1 to a random Ability (d6)"
+    },
+    {
+     "roll": "9",
+     "result": "limb (d6): 1 left leg, 2 right leg, 3-4 left arm, 5-6 right arm"
+    },
+    {
+     "roll": "10",
+     "result": "head (d6): 1-4 face, 5 left eye, 6 right eye"
+    },
+    {
+     "roll": "11",
+     "result": "roll (d6+6) twice on this table"
+    },
+    {
+     "roll": "12",
+     "result": "Permanent - roll (d6+6) once on this table"
+    }
+   ]
+  },
+  "injuries": [
+   {
+    "name": "Leg",
+    "text": "a creature with a maimed leg is hobbled, while a creature with two maimed legs is unable to rise from the prone position. Leg injuries will also make dodging, Agility checks, and many Strength-based checks and saving throws harder."
+   },
+   {
+    "name": "Arm",
+    "text": "a creature with a maimed arm cannot wield weapons or tools, carry items, or perform actions with that hand. A creature with two maimed arms cannot wield weapons or tools at all. Arm injuries also make many Strength-based checks and saving throws harder, and might also make some Finesse tasks harder or even impossible to perform. A literate character whose dominant arm is maimed will need to re-learn how to write; a wizard whose dominant arm is maimed will also need to re-learn how to prepare spells."
+   },
+   {
+    "name": "Face",
+    "text": "a creature with a maimed face finds all social reactions harder, and suffers a severe speech impediment when attempting to communicate or cast magic with verbal soma."
+   },
+   {
+    "name": "Eyes",
+    "text": "a creature with a maimed eye finds ranged attacks and Alertness checks harder; a creature with two maimed eyes is blind."
+   },
+   {
+    "name": "Permanent",
+    "text": "a permanent maiming won’t heal when you recover all your hit point damage; nothing but a restoration, an elixir of regeneration, or healing magics of similar potency can heal it. Luckily for most adventurers of means, golem prostheses exist in the Successor Kingdoms for those with the resources to commission their construction."
+   }
+  ],
+  "healing": {
+   "name": "Healing a Lasting Injury",
+   "page": 284,
+   "text": "If a character suffers a non-permanent lasting injury, it will linger until their hit points rise above their injured threshold (half their maximum hp). If they perform any strenuous activity during this time, they risk making the injury permanent unless they successfully save vs. Death.\n\nPermanent lasting injuries can only be healed by a restoration spell, an elixir of regeneration, or magic of equal power. An alternative is to replace lost functionality with a golem prosthesis or similar magic item."
+  }
+ }
+}
