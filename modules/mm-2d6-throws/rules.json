@@ -10,13 +10,17 @@
  "checks": {
   "save": {
    "dice": "2d6",
-   "easier": "3d6kh2",
-   "harder": "3d6kl2"
+   "spectrum": {
+    "easy": "3d6kh2",
+    "hard": "3d6kl2"
+   }
   },
   "attack": {
    "dice": "2d6",
-   "easier": "3d6kh2",
-   "harder": "3d6kl2",
+   "spectrum": {
+    "easy": "3d6kh2",
+    "hard": "3d6kl2"
+   },
    "critical": {
     "roll": 12,
     "improved": {
