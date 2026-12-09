@@ -1,5 +1,5 @@
 {
- "_about": "Optional rule: fighter and expert feats (2E Compendium pp. 285-286), the book's text only. Choosing a feat at level-up needs Companion engine work that isn't built yet, so nothing here has mechanics.",
+ "_about": "Optional rule: fighter and expert feats (2E Compendium pp. 285-286). A fighter or expert picks a feat at levels 1, 3, 5, 7 and 9: the creation step asks at level 1, the levelup step at each odd level (me.level is the new level). The feats themselves are the book's text only, with no mechanics.",
  "feats": {
   "page": 285,
   "text": "One problem that simplified old-school rules often have, is a lack of options for fighter and expert classes as they level up. The easiest solution is to give fighters and experts a list of feats to choose from.",
@@ -134,5 +134,22 @@
     }
    ]
   }
- }
+ },
+ "creation": [
+  {
+   "step": "feat",
+   "do": "feat",
+   "label": "Feat",
+   "when": "has(me.kinds, 'fighter') or has(me.kinds, 'expert')"
+  }
+ ],
+ "levelup": [
+  {
+   "step": "feat",
+   "do": "feat",
+   "label": "Feat",
+   "when": "(has(me.kinds, 'fighter') or has(me.kinds, 'expert')) and mod(me.level, 2) == 1",
+   "unique": true
+  }
+ ]
 }
