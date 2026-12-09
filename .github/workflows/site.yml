@@ -57,8 +57,9 @@ jobs:
           mkdir -p site
           for m in modules/*/module.json; do
             id=$(basename "$(dirname "$m")")
-            # rules modules ("kind": "rules", e.g. modules/mm-core) have no maps; the Companion bundles them
-            python3 -I -c 'import json,sys; sys.exit(json.load(open(sys.argv[1])).get("kind") != "rules")' "$m" && continue
+            # rules and option modules ("kind": "rules" or "option", e.g. modules/mm-core, modules/mm-feats) have no maps;
+            # the Companion bundles them. Only setting modules (no kind, or "setting") build maps.
+            python3 -I -c 'import json,sys; sys.exit(json.load(open(sys.argv[1])).get("kind") not in ("rules", "option"))' "$m" && continue
             python3 -I modules/tools/build.py "modules/$id" "site/modules/$id"
           done
           cp hexmarch.json site/hexmarch.json

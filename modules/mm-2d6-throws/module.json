@@ -1,0 +1,14 @@
+{
+ "format": "hexmarch-rules/1",
+ "kind": "option",
+ "id": "mm-2d6-throws",
+ "title": "2d6 Attacks and Saves",
+ "version": "0.1.0",
+ "license": "CC-BY-4.0",
+ "source": "Materia Mundi Compendium, Second Edition (Heph, Bakagaijin Productions), p. 11-13",
+ "extends": "mm-core",
+ "requires": {
+  "mm-core": "^0.2"
+ },
+ "rules": "rules.json"
+}
