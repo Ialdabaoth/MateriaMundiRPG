@@ -1,0 +1,138 @@
+{
+ "_about": "Optional rule: fighter and expert feats (2E Compendium pp. 285-286), the book's text only. Choosing a feat at level-up needs Companion engine work that isn't built yet, so nothing here has mechanics.",
+ "feats": {
+  "page": 285,
+  "text": "One problem that simplified old-school rules often have, is a lack of options for fighter and expert classes as they level up. The easiest solution is to give fighters and experts a list of feats to choose from.",
+  "fighter": {
+   "levels": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "text": "At level 1, 3, 5, 7, and 9, a fighter may choose any one of the following feats that they have not already chosen:",
+   "features": [
+    {
+     "name": "Cleave",
+     "class": "fighter",
+     "text": "Whenever your melee attack action reduces a creature to zero hit points, you can apply any excess damage to another creature within reach that isn't harder to hit. The new target applies its armor to the attack as normal.\n\nAgainst a huge creature, cleave applies any excess damage after destroying a section of that creature to its body, ignoring armor."
+    },
+    {
+     "name": "Defender",
+     "class": "fighter",
+     "text": "Any creature within reach of your melee weapon that attacks an adjacent ally provokes an interrupt attack from you. While you are wearing a shield, each of those allies are also harder to hit with attacks."
+    },
+    {
+     "name": "Deflect Blows",
+     "class": "fighter",
+     "text": "When you evade or parry, you also double your Armor rating for the round."
+    },
+    {
+     "name": "Leadership",
+     "class": "fighter",
+     "text": "When you declare an attack, each stunned ally that can see or hear you may save vs. Trick to become alert and declare an attack against the same target, even during the surprise round. Whenever an ally within 5 paces fails a save vs. Fear, you can make a Bearing skill check at the same difficulty to turn it into a success."
+    },
+    {
+     "name": "Skill Training",
+     "class": "fighter",
+     "text": "You may train Agility, Stealth, Alertness, Survival, or Bearing. Each of these choices counts as a separate feat, so you can choose a different skill to train at a future class level."
+    },
+    {
+     "name": "Weapon Expertise",
+     "class": "fighter",
+     "text": "You may choose a particular type of weapon to gain expertise in: blades, axes, bludgeons, flails, spears, polearms, bows, or crossbows.\n\nYour attack throws with armaments of that type are easier. Each of these choices counts as a separate feat, so you can choose a different weapon to train at a future class level."
+    },
+    {
+     "name": "Battle-Trance",
+     "class": "fighter",
+     "text": "You can choose to enter your battle-trance when you declare a melee attack if you are unencumbered and wearing no armor; if you do, the trance lasts until the end of combat. If you hit with this attack, anyone within 10 paces that can see you must save vs. Fear or be frightened of you until the end of combat.\n\nWhile in a battle-trance, you cannot evade or perform task actions, but your saving throws vs. Fear automatically succeed, and you add half your level (round up) to each of your melee attack damage rolls.\n\nIf you choose the battle-trance feat, you must pick an initiation as your next feat choice. Each initiation adds its effect to your battle-trance.\n\nElves and beastfolk always gain battle-trance as their level one fighter feat. Elves always choose Mystic Battle-Trance at level 3, while beastfolk always choose an animal trance appropriate to their species.\n\nA fighter in a Bear trance halves all physical damage that they receive.\n\nA fighter in a Boar trance achieves a critical hit on a charge attack if any damage die rolls a '6'.\n\nA fighter in aPanther trance who is wielding only light melee weapons may make two attacks per round - one fast and one slow.\n\nA fighter can enter a Raven trance while dashing. While in Raven trance, they double their base and dash movement speed and add their bonus to their ranged weapon damage.\n\nA fighter can enter Serpent trance while hiding. While in a Serpent trance, they can hide and perform sneak attacks while hidden.\n\nA fighter in aShark trance doubles their swimming speed, and their melee attacks against injured creatures are easier.\n\nWhen a fighter in a Wolf trance declares a melee attack, all allies' attacks made against the same target this round are easier.\n\nA fighter may enter a Mystic trance while evading, may enter trance while in armor, and may evade while in trance. While in a Mystic trance, they may parry any weapon attack that passes within reach with their bare hands, or roll an attack throw to redirect a missed attack to any adjacent target if it was a melee attack, or to another target within 5 paces if ranged."
+    }
+   ]
+  },
+  "expert": {
+   "levels": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "text": "At level 1, 3, 5, 7, and 9, an expert gains a skill level as normal; then they may choose one of the following feats. They may either choose the feat that corresponds to the skill they just raised, or any other feat that they have not already chosen if they possess its associated skill at 3+ or better.",
+   "features": [
+    {
+     "name": "Climb Sheer Surface",
+     "class": "expert",
+     "skill": "agility",
+     "text": "You may automatically climb any surface that would normally require an Agility check at full speed, and climbing vertical walls without handholds is a normal Agility check. Any surface that the referee deems even remotely physically possible to climb can be attempted at a hard difficulty."
+    },
+    {
+     "name": "Pickpocket",
+     "class": "expert",
+     "skill": "finesse",
+     "text": "You can automatically pilfer or plant items on anyone unaware of you; attempting to do so while someone is watching you closely is a normal Finesse check."
+    },
+    {
+     "name": "Hide in Shadow",
+     "class": "expert",
+     "skill": "stealth",
+     "text": "Your normal Stealth checks become easier; any Stealth check that would be easy for another creature becomes automatic for you, and Stealth checks that would normally be impossible (such as hiding in a mere patch of shadow) become hard if there is any physical way to conceal yourself at all. You may also sneak attack anyone adjacent to you who declares an attack against another target, as long as their target is not also adjacent to you."
+    },
+    {
+     "name": "Trapper",
+     "class": "expert",
+     "skill": "craft",
+     "text": "Detecting and disarming traps is easier for you, and you may construct and hide mechanical traps such as snares, tripwires, or pitfalls with sufficient material and time. Simple traps can be constructed with a single Craft roll in one exploration turn; more complex mechanisms will take multiple Craft rolls over multiple exploration turns."
+    },
+    {
+     "name": "Apothecary",
+     "class": "expert",
+     "skill": "medicine",
+     "text": "You may brew non-volatile elixirs and poisons as if you were a magic-user."
+    },
+    {
+     "name": "Read Scroll",
+     "class": "expert",
+     "skill": "lore",
+     "text": "You may attempt to activate magic scrolls or preserved talismans by making a Lore check with a difficulty based on your level and its circle. Magic circles less than half your level (round down) are easy, while circles greater than half your level (round up) are hard."
+    },
+    {
+     "name": "Danger Sense",
+     "class": "expert",
+     "skill": "alertness",
+     "text": "Your Alertness checks and saving throws vs. Blast and Trick become easier."
+    },
+    {
+     "name": "Favored Enemy",
+     "class": "expert",
+     "skill": "intuition",
+     "text": "Choose a species of mortal, natural, or fey creature, or a category of supernatural threat (fair folk, djinn, infernal, qlipphothic, undead, or draconic). All attacks, saves, and task checks to interact with that kind of creature are easier."
+    },
+    {
+     "name": "Favored Environment",
+     "class": "expert",
+     "skill": "survival",
+     "text": "Choose a kind of terrain (grassland, desert, forest, jungle, swamp, open sea, and so on). All Agility, Stealth, and Survival checks that you make in that environment, and any saving throw you make to avoid harm from terrain or environmental damage, are easier."
+    },
+    {
+     "name": "Ringleader",
+     "class": "expert",
+     "skill": "bearing",
+     "text": "Your maximum retinue of followers expands to 5 at Bearing 4+, 10 at Bearing 3+, and 25 at Bearing 2+. Each of your direct underlings gains the same bonus as long as they are reporting directly to you, allowing you to command a staggering network of followers."
+    },
+    {
+     "name": "Bardsong",
+     "class": "expert",
+     "skill": "charm",
+     "text": "Whenever you focus entirely on singing or playing music, you can weave a Bardsong glamour effect into the performance with a circle up to half your level (round down). Performing a bardsong requires a number of successful Charm checks equal to the glamour's circle; each check takes one encounter round."
+    },
+    {
+     "name": "Silvered Tongue",
+     "class": "expert",
+     "skill": "wit",
+     "text": "You may attempt to persuade a creature as if its reaction towards you were one step friendlier. Additionally, whenever you succeed at a Wit check, you may choose to improve your target's reaction towards you by one step (to a maximum of Friendly) for the duration of the conversation, unless they succeed at a save vs. Trick with a difficulty based on their current reaction level."
+    }
+   ]
+  }
+ }
+}

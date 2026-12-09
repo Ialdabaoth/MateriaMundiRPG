@@ -1,0 +1,10 @@
+{
+ "_about": "Optional rule: dual-classing for human characters (2E Compendium p. 284), the book's text only. Two class levels alternating needs Companion engine work that isn't built yet, so nothing here has mechanics.",
+ "features": [
+  {
+   "name": "Dual-Classing",
+   "page": 284,
+   "text": "A player of a human character may choose for their character to gain a second character class during play, becoming a \"dual-class\" adventurer. Gaining a second character class costs all their current experience.\n\nUpon becoming dual-classed, a new fighter immediately gains +2 to their hit die and +2 hit points, while an expert immediately improves one skill of their choice, and a magic-user gains the ability to prepare magic.\n\nWhenever they reach enough experience to gain a class level in their new class, they do so. They do not gain a hit die or adjust their saving throws, but gain the other advantages of their class - fighters gain +2 hit points and +1 to each of their attack throws; experts gain a new skill; magic-users gain the ability to prepare additional magics, and gain a new skill at class levels 2, 4, 6, and 8.\n\nOnce their new class's level matches that of their old class, they may choose which class to train next; when they gain sufficient experience to gain that class's next level, they also gain a new hit die and improve their saving throw thresholds as normal, then gain the benefits of whichever class they chose to improve. They then continue alternating leveling up each class until both classes reach level nine."
+  }
+ ]
+}

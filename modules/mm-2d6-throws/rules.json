@@ -1,0 +1,39 @@
+{
+ "_about": "Optional rule: 2d6 attack and saving throws instead of the d20 (2E Compendium pp. 11-13). Only what changes; checks and attribute groups merge field by field over mm-core and e9-core. throw(x) is the 2d6 threshold for ability + level x (p. 11 table: -2 and -1 10+, 0 and 1 9+ ... 10+ 4+); statThrow converts a d20 threshold listed in a bestiary entry.",
+ "features": [
+  {
+   "name": "2d6 Throws",
+   "page": 11,
+   "text": "If the table desires, you can play the entire game without the d20, using 2d6 for attack and saving throws (easy and hard 2d6 rolls are made by rolling 3d6 and dropping the lowest or highest die). If you do, use the following 2d6 thresholds:"
+  }
+ ],
+ "checks": {
+  "save": {
+   "dice": "2d6",
+   "easier": "3d6kh2",
+   "harder": "3d6kl2"
+  },
+  "attack": {
+   "dice": "2d6",
+   "easier": "3d6kh2",
+   "harder": "3d6kl2",
+   "critical": {
+    "roll": 12,
+    "improved": {
+     "target": 6,
+     "by": 5
+    }
+   }
+  }
+ },
+ "formulas": {
+  "throw": "clamp(10 - floor((x + 2) / 2), 4, 10)",
+  "statThrow": "clamp(10 - floor((17 - x) / 2), 4, 10)"
+ },
+ "attributes": [
+  {
+   "group": "saves",
+   "formula": "clamp(10 - floor((me.level + me[this.ability] + 2) / 2), 4, 10)"
+  }
+ ]
+}
