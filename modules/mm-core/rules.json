@@ -472,5 +472,8 @@
    ],
    "book": "Materia Mundi Compendium, Second Edition"
   }
+ ],
+ "creation": [
+  {"step": "spellbook", "do": "procedure", "procedure": "starting-spellbook", "into": "spellbook", "label": "Roll your spellbook", "when": "me.class == 'wizard'", "about": "Roll 2d6 and keep the lower: 1-5 an Ars spellbook's spells, 6 a custom book of 1d6 random spells (p. 257)."}
  ]
 }
