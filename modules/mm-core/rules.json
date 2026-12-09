@@ -22,14 +22,15 @@
   "companions": {"kinds": ["animal", "fey beast"]}
  },
  "magic": {
-  "_about": "Materia Mundi's magic as the apps show it (Heph 2026-12-08: nothing hard-coded), laid over e9-core's: a system with an e9-core id adds to it. cantrips = the Panoply list of arcane cantrips; iconTags = the only tags that may give a card its symbol (an arcane spell shows its school, never its element, Heph 2026-12-09); links = book pages beside the circles; rarities = the dweomer rarities in order, with the letter a printed card shows; {origins} in a card line = the systems a dweomer can come from; groups = a rarity system's lists, {rarity} standing for the rarity's name, by dweomer form; forms = the forms its entries can take.",
+  "_about": "Materia Mundi's magic as the apps show it (Heph 2026-12-08: nothing hard-coded), laid over e9-core's: a system with an e9-core id adds to it. cantrips = the Panoply list of arcane cantrips; iconTags = the only tags that may give a card its symbol (an arcane spell shows its school, never its element, Heph 2026-12-09); links = book pages beside the circles; rarities = the dweomer rarities in order, with the letter a printed card shows; {origins} in a card line = the systems a dweomer can come from; groups = a rarity system's lists, {rarity} standing for the rarity's name, by dweomer form; forms = the forms its entries can take.; circles = the preparation circle a dweomer takes at each rarity, by form (2E, Heph 2026-12-09): alchemical formulae (potions) are first circle when common, second when uncommon, third when rare (p. 51); magic item enchantments are second circle when common up to fifth when legendary, the first circle only recharging (p. 16).",
   "systems": [
    {"id": "arcane", "cantrips": "Cantrips", "iconTags": ["Abjuration", "Divination", "Conjuration", "Transmutation"]},
    {"id": "divine", "links": [{"label": "Rebuke the Unholy", "wiki": "Miracles#divine-rebuke"}]},
    {"id": "primal", "name": "Primal", "noun": "Glamour", "heading": "Primal Druidcraft", "tags": "Families", "by": "circle", "card": "{name} {noun} ({tags})"},
    {"id": "dweomer", "name": "Dweomer", "noun": "Dweomer", "heading": "Dweomercraft", "by": "rarity", "card": "{origins} {noun} ({form})",
     "forms": ["weapon", "armor", "shield", "amulet", "belt", "boots", "crown", "ring", "wondrous", "potion"],
-    "groups": [{"label": "{rarity} Alchemy", "forms": ["potion"]}, {"label": "{rarity} Enchantments", "except": ["potion"]}]}
+    "groups": [{"label": "{rarity} Alchemy", "forms": ["potion"]}, {"label": "{rarity} Enchantments", "except": ["potion"]}],
+    "circles": [{"forms": ["potion"], "common": 1, "uncommon": 2, "rare": 3}, {"except": ["potion"], "common": 2, "uncommon": 3, "rare": 4, "legendary": 5}]}
   ],
   "rarities": [
    {"id": "common", "name": "Common", "letter": "C"},
