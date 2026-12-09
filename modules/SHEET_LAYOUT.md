@@ -21,6 +21,7 @@ The module names its surfaces and gives their sizes (Heph 2026-12-08: the card l
 | `creature-back` | a bestiary creature card's back | 5 × 3 in |
 | `page-1` … `page-N` | the letter pages, in order | 8.5 × 11 in |
 | an entry card's front and back | one entry each, named in `layout.json` `cards` | mm-core's magic card: 3 × 5 in |
+| `screen` | the character screen in the Companion (not printed): its panels, their order and what each shows | no size |
 
 Text that doesn't fit is shrunk and, on entry and creature cards, goes on to "(cont.)" cards. On a phone the two card faces are the main view: they sit side by side to swipe, and you tap a value to roll it.
 
@@ -32,6 +33,8 @@ Text that doesn't fit is shrunk and, on entry and creature cards, goes on to "(c
   "cards": { "magic": {"front": "card-magic", "back": "card-magic-back"} }
 }
 ```
+
+The `screen` surface (Heph 2026-12-09) makes the whole character screen the module's: which panels there are, in what order, with which values and roll buttons. The Companion keeps only its own editors, which the layout places with `<hexmarch-widget>`, plus the name and portrait header and the Manage buttons.
 
 A module that extends another adds to or replaces its sizes and cards by name. A surface with no size doesn't print. `cards.magic` prints one spell, miracle, glamour or dweomer per card; its back, when there is one, prints as the next page so a double-sided print puts it behind its front.
 
@@ -59,7 +62,7 @@ and names them in its manifest:
 
 A layout file is a fragment of plain HTML using a **whitelist** of elements, plus a few Companion elements. The Companion parses it on load and refuses anything off the list: no scripts, no event attributes, no links out, no images except the portrait slot. Modules come from other authors, so a layout can only arrange; it can't run code.
 
-**Plain elements allowed:** `div span p h1 h2 h3 h4 strong em b i small br hr ul ol li table thead tbody tr th td header footer section`. **Attributes allowed:** `class`, `data-print` and `hexmarch-class` (below).
+**Plain elements allowed:** `div span p h1 h2 h3 h4 strong em b i small br hr ul ol li table thead tbody tr th td header footer section`. **Attributes allowed:** `class`, `data-print`, `hexmarch-class` and `hexmarch-title` (below).
 
 **Companion elements:**
 
@@ -72,10 +75,14 @@ A layout file is a fragment of plain HTML using a **whitelist** of elements, plu
 | `<hexmarch-if key="…">…</hexmarch-if>` | Shows its contents only when the value is set and not zero, false or empty (for example a class with spells). `not` inverts it: `<hexmarch-if key="…" not>`. |
 | `<hexmarch-portrait>` | The one portrait slot. |
 | `<hexmarch-page-ref ref="…">` | A rules page reference, linked to the wiki like `PageRef.svelte`. |
+| `<hexmarch-panel name="…">…</hexmarch-panel>` | A panel on the screen that folds away under its first `<h2>`. The device remembers which panels are open. `name` is one lowercase word and is also the panel's anchor, so the Companion can jump to `magic` or `inventory`. In print it is a plain section. |
+| `<hexmarch-widget name="…">` | One of the Companion's own editors, placed by the layout. These are app features, not rules: `status` (HP, armor, carry and conditions), `hands` (what each hand holds, and the damage roll), `magic` (preparations), `features` (XP, level-up and class features), `gear` (inventory, magic items and notes) and `retinue` (followers). |
 
 **`data-print`** on any element: `only` means it appears only on paper or PDF, `never` means it appears only on screen.
 
 **`hexmarch-class="cls:key"`** on any element adds the class `cls` while the value `key` is set.
+
+**`hexmarch-title="key"`** on any element shows that value as its tooltip (`a.hint`). Explanations go in tooltips.
 
 **Frame values** the Companion supplies to every layout: `frame.live` (the sheet shows live state, such as current HP, rather than the printed record) and `frame.edit` (the card's editors are wired).
 
