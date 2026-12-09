@@ -1,0 +1,10 @@
+{
+  "_about": "Materia Mundi's cards, laid over e9-core's layout.json: the magic card is a 3 x 5 in portrait index card with a back (Heph 2026-12-08).",
+  "sizes": {
+    "card-magic": {"width": 3, "height": 5},
+    "card-magic-back": {"width": 3, "height": 5}
+  },
+  "cards": {
+    "magic": {"front": "card-magic", "back": "card-magic-back"}
+  }
+}

@@ -13,13 +13,27 @@ A campaign has one root (WORKFLOWS.md, "Campaign stack"), so a character has one
 
 ## 1. Surfaces
 
-| Surface id | Size | Today |
-| --- | --- | --- |
-| `card-front` | index card, 5 × 3 in, landscape | front of `Postcard.svelte` |
-| `card-back` | index card, 5 × 3 in, landscape | back of `Postcard.svelte` |
-| `page-1` … `page-N` | US letter, 8.5 × 11 in, portrait | `PageSheet.svelte` |
+The module names its surfaces and gives their sizes (Heph 2026-12-08: the card layout is the module's). A surface is any `layout/<name>.html`; the Companion knows these roles:
 
-Sizes are fixed, so a layout can't grow a card. Text that doesn't fit is clipped on print and scrolls on screen, and the Companion's layout check warns about it. On a phone the two card faces are the main view: they sit side by side to swipe, and you tap a value to roll it.
+| Surface | What prints on it | e9-core's size |
+| --- | --- | --- |
+| `card-front`, `card-back` | a character's index card (and a creature card's front) | 5 × 3 in |
+| `creature-back` | a bestiary creature card's back | 5 × 3 in |
+| `page-1` … `page-N` | the letter pages, in order | 8.5 × 11 in |
+| an entry card's front and back | one entry each, named in `layout.json` `cards` | mm-core's magic card: 3 × 5 in |
+
+Text that doesn't fit is shrunk and, on entry and creature cards, goes on to "(cont.)" cards. On a phone the two card faces are the main view: they sit side by side to swipe, and you tap a value to roll it.
+
+`layout/layout.json` gives each printed surface's size in inches, and the entry cards:
+
+```json
+{
+  "sizes": { "card-magic": {"width": 3, "height": 5}, "card-magic-back": {"width": 3, "height": 5} },
+  "cards": { "magic": {"front": "card-magic", "back": "card-magic-back"} }
+}
+```
+
+A module that extends another adds to or replaces its sizes and cards by name. A surface with no size doesn't print. `cards.magic` prints one spell, miracle, glamour or dweomer per card; its back, when there is one, prints as the next page so a double-sided print puts it behind its front.
 
 ## 2. Files
 
@@ -31,6 +45,7 @@ layout/
   card-back.html
   page-1.html          (as many pages as it needs)
   layout.css           (optional, scoped; see section 5)
+  layout.json          sizes and entry cards (section 1)
 derive.json            how named values are worked out (section 4)
 ```
 
