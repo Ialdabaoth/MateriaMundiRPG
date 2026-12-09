@@ -398,57 +398,6 @@
     "lists": [{"id": "glamours", "label": "Known glamours", "holds": {"system": "primal"}, "rank": "circle"}],
     "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
    },
-   "magic": {
-    "system": "primal",
-    "book": "Known glamours",
-    "prepared": "Talisman",
-    "circleWord": "Circle",
-    "slots": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      2,
-      2,
-      1
-     ],
-     [
-      2,
-      2,
-      2
-     ],
-     [
-      0,
-      3,
-      2,
-      1
-     ],
-     [
-      0,
-      2,
-      2,
-      2
-     ],
-     [
-      0,
-      0,
-      3,
-      2,
-      1
-     ]
-    ]
-   },
    "features": [
     {
      "name": "Known Glamours",
@@ -500,64 +449,6 @@
    "resources": {
     "lists": [{"id": "craftbook", "label": "Craftbook", "holds": {"system": "dweomer"}, "rank": "circle"}],
     "pools": [{"id": "prepared", "label": "Dweomer", "kind": "slots", "rank": "circle", "from": "craftbook", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
-   },
-   "magic": {
-    "system": "dweomer",
-    "book": "Craftbook",
-    "prepared": "Dweomer",
-    "circleWord": "Circle",
-    "slots": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      2,
-      1
-     ],
-     [
-      2,
-      2
-     ],
-     [
-      2,
-      2,
-      1
-     ],
-     [
-      2,
-      2,
-      2
-     ],
-     [
-      0,
-      3,
-      2,
-      1
-     ],
-     [
-      0,
-      2,
-      2,
-      2
-     ],
-     [
-      0,
-      0,
-      3,
-      2,
-      1
-     ]
-    ],
-    "circles": [
-     "Recharge an expended use of a magic item or dweomer",
-     "Common dweomer",
-     "Uncommon dweomer",
-     "Rare dweomer",
-     "Legendary dweomer"
-    ]
    },
    "features": [
     {
