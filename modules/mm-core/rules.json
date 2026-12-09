@@ -395,8 +395,8 @@
     "8": "survival"
    },
    "resources": {
-    "lists": [{"id": "glamours", "label": "Known glamours", "holds": {"system": "primal"}, "rank": "circle"}],
-    "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
+    "lists": [{"id": "glamours", "label": "Glamours", "holds": {"system": "primal"}, "rank": "circle", "all": true}],
+    "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "prepares": "tag", "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
    },
    "features": [
     {
@@ -447,7 +447,7 @@
     "8": "craft"
    },
    "resources": {
-    "lists": [{"id": "craftbook", "label": "Craftbook", "holds": {"system": "dweomer"}, "rank": "circle"}],
+    "lists": [{"id": "craftbook", "label": "Craftbook", "holds": {"system": "dweomer"}, "rank": "circle", "in": "item"}],
     "pools": [{"id": "prepared", "label": "Dweomer", "kind": "slots", "rank": "circle", "from": "craftbook", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
    },
    "features": [
