@@ -2787,7 +2787,7 @@
     {
      "roll": "2d6",
      "as": "b",
-     "label": "Craftbook (2 Custom, 3 Ars Sclopetorum et Bombardarum, 4 Ars Artificiorum III, 5 Ars Artificiorum II, 6 Ars Artificiorum I, 7 Ars Pharmaceutica, 8 Ars Solve et Coagula, 9 Ars Gladiorum, 10 Ars Armorum, 11 Ars Suppletionis Chirurgicae, 12 Custom)"
+     "label": "Craftbook (2 Custom, 3 Ars Sclopetorum et Bombardarum, 4 Ars Artificiorum, 5 Ars Ornamentorum, 6 Ars Vestimentorum, 7 Ars Pharmaceutica, 8 Ars Solve et Coagula, 9 Ars Armorum, 10 Ars Loricae, 11 Ars Suppletionis Chirurgicae, 12 Custom)"
     },
     {
      "branch": "b",
