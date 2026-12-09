@@ -744,6 +744,4141 @@
      ]
     }
    ]
+  },
+  "spell-circle-1": {
+   "name": "First circle spell",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "grp",
+     "label": "Group (odd A, even B)"
+    },
+    {
+     "branch": "grp",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "First circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "arcane-bolts"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "arcane-mark"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "beguile-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "continual-light"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "darkness"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "elemental-cone"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "First circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "feather-fall"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "floating-hand"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "shield-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "silent-image"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sleep-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "subtle-weave"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "First circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "arcane-bolts"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "arcane-mark"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "beguile-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "continual-light"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "darkness"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "elemental-cone"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "First circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "feather-fall"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "floating-hand"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "shield-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "silent-image"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sleep-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "subtle-weave"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "First circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "arcane-bolts"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "arcane-mark"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "beguile-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "continual-light"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "darkness"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "elemental-cone"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "First circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "feather-fall"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "floating-hand"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "shield-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "silent-image"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sleep-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "subtle-weave"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "spell-circle-2": {
+   "name": "Second circle spell",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "grp",
+     "label": "Group (odd A, even B)"
+    },
+    {
+     "branch": "grp",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Second circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "arcane-sight"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "arcane-lock"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "comprehend"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "elemental-ray"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "hear-thoughts"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "invisibility"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Second circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "knock"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "levitate"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "locate-object"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "phantasm-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sending"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "thoughtshield"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Second circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "arcane-sight"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "arcane-lock"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "comprehend"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "elemental-ray"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "hear-thoughts"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "invisibility"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Second circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "knock"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "levitate"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "locate-object"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "phantasm-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sending"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "thoughtshield"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Second circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "arcane-sight"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "arcane-lock"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "comprehend"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "elemental-ray"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "hear-thoughts"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "invisibility"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Second circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "knock"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "levitate"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "locate-object"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "phantasm-spell"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sending"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "thoughtshield"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "spell-circle-3": {
+   "name": "Third circle spell",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "grp",
+     "label": "Group (odd A, even B)"
+    },
+    {
+     "branch": "grp",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Third circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "cloud-of-daggers"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "cone-of-cold"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "fireball"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "fly"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "hold-person"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "lightning-bolt"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Third circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "circle-of-protection"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "clairvoyance"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "darkvision"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "dispel-magic"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sheltering-dome"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "suggestion-spell"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Third circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "cloud-of-daggers"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "cone-of-cold"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "fireball"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "fly"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "hold-person"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "lightning-bolt"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Third circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "circle-of-protection"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "clairvoyance"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "darkvision"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "dispel-magic"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sheltering-dome"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "suggestion-spell"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Third circle, group A"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "cloud-of-daggers"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "cone-of-cold"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "fireball"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "fly"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "hold-person"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "lightning-bolt"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "roll": "1d6",
+         "as": "s",
+         "label": "Third circle, group B"
+        },
+        {
+         "branch": "s",
+         "ranges": [
+          {
+           "roll": [
+            1,
+            1
+           ],
+           "steps": [
+            {
+             "gain": "circle-of-protection"
+            }
+           ]
+          },
+          {
+           "roll": [
+            2,
+            2
+           ],
+           "steps": [
+            {
+             "gain": "clairvoyance"
+            }
+           ]
+          },
+          {
+           "roll": [
+            3,
+            3
+           ],
+           "steps": [
+            {
+             "gain": "darkvision"
+            }
+           ]
+          },
+          {
+           "roll": [
+            4,
+            4
+           ],
+           "steps": [
+            {
+             "gain": "dispel-magic"
+            }
+           ]
+          },
+          {
+           "roll": [
+            5,
+            5
+           ],
+           "steps": [
+            {
+             "gain": "sheltering-dome"
+            }
+           ]
+          },
+          {
+           "roll": [
+            6,
+            6
+           ],
+           "steps": [
+            {
+             "gain": "suggestion-spell"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "spell-circle-4": {
+   "name": "Fourth circle spell",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "s",
+     "label": "Fourth circle"
+    },
+    {
+     "branch": "s",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "arcane-eye"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "confusion-spell"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "dimension-door"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "dominate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "elemental-wall"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "weave-element"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "spell-circle-5": {
+   "name": "Fifth circle spell",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "s",
+     "label": "Fifth circle"
+    },
+    {
+     "branch": "s",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "disintegrate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "flesh-to-stone"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "giant-fist"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "resilient-sphere"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "summon-elemental"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "telepathic-bond"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "random-spell": {
+   "name": "Random spell",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "2d6kl1",
+     "as": "c",
+     "label": "Spell circle"
+    },
+    {
+     "branch": "c",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "call": "spell-circle-1"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "call": "spell-circle-2"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "call": "spell-circle-3"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "call": "spell-circle-4"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "call": "spell-circle-5"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "starting-spellbook": {
+   "name": "Starting spellbook",
+   "page": 257,
+   "steps": [
+    {
+     "roll": "2d6kl1",
+     "as": "b",
+     "label": "Spellbook (1 Ars Aether, 2 Ars Momentum, 3 Ars Materia, 4 Ars Lux, 5 Ars Mentis, 6 custom)"
+    },
+    {
+     "branch": "b",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "arcane-bolts"
+        },
+        {
+         "gain": "shield-spell"
+        },
+        {
+         "gain": "sheltering-dome"
+        },
+        {
+         "gain": "dimension-door"
+        },
+        {
+         "gain": "disintegrate"
+        },
+        {
+         "gain": "resilient-sphere"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "feather-fall"
+        },
+        {
+         "gain": "floating-hand"
+        },
+        {
+         "gain": "arcane-lock"
+        },
+        {
+         "gain": "knock"
+        },
+        {
+         "gain": "levitate"
+        },
+        {
+         "gain": "fly"
+        },
+        {
+         "gain": "hold-person"
+        },
+        {
+         "gain": "giant-fist"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "elemental-cone"
+        },
+        {
+         "gain": "elemental-ray"
+        },
+        {
+         "gain": "cloud-of-daggers"
+        },
+        {
+         "gain": "cone-of-cold"
+        },
+        {
+         "gain": "fireball"
+        },
+        {
+         "gain": "lightning-bolt"
+        },
+        {
+         "gain": "elemental-wall"
+        },
+        {
+         "gain": "weave-element"
+        },
+        {
+         "gain": "flesh-to-stone"
+        },
+        {
+         "gain": "summon-elemental"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "arcane-mark"
+        },
+        {
+         "gain": "continual-light"
+        },
+        {
+         "gain": "darkness"
+        },
+        {
+         "gain": "subtle-weave"
+        },
+        {
+         "gain": "arcane-sight"
+        },
+        {
+         "gain": "invisibility"
+        },
+        {
+         "gain": "locate-object"
+        },
+        {
+         "gain": "circle-of-protection"
+        },
+        {
+         "gain": "clairvoyance"
+        },
+        {
+         "gain": "darkvision"
+        },
+        {
+         "gain": "dispel-magic"
+        },
+        {
+         "gain": "arcane-eye"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "beguile-spell"
+        },
+        {
+         "gain": "silent-image"
+        },
+        {
+         "gain": "sleep-spell"
+        },
+        {
+         "gain": "comprehend"
+        },
+        {
+         "gain": "hear-thoughts"
+        },
+        {
+         "gain": "phantasm-spell"
+        },
+        {
+         "gain": "thoughtshield"
+        },
+        {
+         "gain": "sending"
+        },
+        {
+         "gain": "suggestion-spell"
+        },
+        {
+         "gain": "confusion-spell"
+        },
+        {
+         "gain": "dominate"
+        },
+        {
+         "gain": "telepathic-bond"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "repeat": "1d6",
+         "do": [
+          {
+           "call": "random-spell"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "custom-craftbook": {
+   "name": "Custom craftbook",
+   "page": 255,
+   "steps": [
+    {
+     "repeat": "1d6",
+     "do": [
+      {
+       "call": "loot-formula"
+      }
+     ]
+    }
+   ]
+  },
+  "starting-craftbook": {
+   "name": "Starting craftbook",
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "b",
+     "label": "Craftbook (2 Custom, 3 Ars Sclopetorum et Bombardarum, 4 Ars Artificiorum III, 5 Ars Artificiorum II, 6 Ars Artificiorum I, 7 Ars Pharmaceutica, 8 Ars Solve et Coagula, 9 Ars Gladiorum, 10 Ars Armorum, 11 Ars Suppletionis Chirurgicae, 12 Custom)"
+    },
+    {
+     "branch": "b",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "call": "custom-craftbook"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "cannon"
+        },
+        {
+         "gain": "firearm"
+        },
+        {
+         "gain": "ammunition"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "clockwork-servitor"
+        },
+        {
+         "gain": "flying-carpet"
+        },
+        {
+         "gain": "folding-carriage"
+        },
+        {
+         "gain": "lantern-of-revealing"
+        },
+        {
+         "gain": "magic-wand"
+        },
+        {
+         "gain": "magic-staff"
+        },
+        {
+         "gain": "magnificent-mansion"
+        },
+        {
+         "gain": "mapmakers-kit"
+        },
+        {
+         "gain": "mirror-of-distant-visions"
+        },
+        {
+         "gain": "ornithoptoculus"
+        },
+        {
+         "gain": "portable-hole"
+        },
+        {
+         "gain": "replenishing-decanter"
+        },
+        {
+         "gain": "revealing-mirror"
+        },
+        {
+         "gain": "teleportation-circle"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "artificial-dragon-pearl"
+        },
+        {
+         "gain": "amulets-of-friendship"
+        },
+        {
+         "gain": "amulet-of-protection"
+        },
+        {
+         "gain": "amulet-of-water-breathing"
+        },
+        {
+         "gain": "foreigners-amulet"
+        },
+        {
+         "gain": "iron-will-amulet"
+        },
+        {
+         "gain": "magic-pendant"
+        },
+        {
+         "gain": "pendant-of-recall"
+        },
+        {
+         "gain": "soulcage-amulet"
+        },
+        {
+         "gain": "crown-of-command"
+        },
+        {
+         "gain": "diadem-of-splendour"
+        },
+        {
+         "gain": "puppeteers-crowns"
+        },
+        {
+         "gain": "radiant-diadem"
+        },
+        {
+         "gain": "stone-of-aioun"
+        },
+        {
+         "gain": "rings-of-companionship"
+        },
+        {
+         "gain": "ring-of-disguise"
+        },
+        {
+         "gain": "ring-of-elemental-power"
+        },
+        {
+         "gain": "ring-of-guidance"
+        },
+        {
+         "gain": "ring-of-protection"
+        },
+        {
+         "gain": "ring-of-regeneration"
+        },
+        {
+         "gain": "ring-of-warding"
+        },
+        {
+         "gain": "dragon-pearl"
+        },
+        {
+         "gain": "aether-pearl"
+        },
+        {
+         "gain": "dream-pearl"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "mage-robes"
+        },
+        {
+         "gain": "robes-of-disguise"
+        },
+        {
+         "gain": "robes-of-splendour"
+        },
+        {
+         "gain": "bag-of-holding"
+        },
+        {
+         "gain": "boots-of-stability"
+        },
+        {
+         "gain": "boots-of-swiftness"
+        },
+        {
+         "gain": "boots-of-traceless-passage"
+        },
+        {
+         "gain": "grip-boots"
+        },
+        {
+         "gain": "seven-league-boots"
+        },
+        {
+         "gain": "aetheric-glove"
+        },
+        {
+         "gain": "grip-gloves"
+        },
+        {
+         "gain": "belt-of-haste"
+        },
+        {
+         "gain": "girdle-of-duplication"
+        },
+        {
+         "gain": "cloak-of-invisibility"
+        },
+        {
+         "gain": "cloak-of-shadows"
+        },
+        {
+         "gain": "gull-wing-cloak"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "elixir-of-antivenin"
+        },
+        {
+         "gain": "barkskin-elixir"
+        },
+        {
+         "gain": "elixir-of-darkvision"
+        },
+        {
+         "gain": "elixir-of-enhanced-ability"
+        },
+        {
+         "gain": "elixir-of-giant-growth"
+        },
+        {
+         "gain": "elixir-of-haste"
+        },
+        {
+         "gain": "elixir-of-health"
+        },
+        {
+         "gain": "longstrider-elixir"
+        },
+        {
+         "gain": "elixir-of-prophylaxis"
+        },
+        {
+         "gain": "elixir-of-regeneration"
+        },
+        {
+         "gain": "elixir-of-water-breathing"
+        },
+        {
+         "gain": "delirium-poison"
+        },
+        {
+         "gain": "death-poison"
+        },
+        {
+         "gain": "disability-poison"
+        },
+        {
+         "gain": "love-potion"
+        },
+        {
+         "gain": "polymorph-potion"
+        },
+        {
+         "gain": "potion-of-sleeping-death"
+        },
+        {
+         "gain": "sleeping-powder"
+        },
+        {
+         "gain": "truth-serum"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "earth-binding-potion"
+        },
+        {
+         "gain": "potion-of-elemental-fury"
+        },
+        {
+         "gain": "potion-of-entanglement"
+        },
+        {
+         "gain": "potion-of-faerie-fire"
+        },
+        {
+         "gain": "potion-of-bottled-fog"
+        },
+        {
+         "gain": "bottle-of-illusory-visions"
+        },
+        {
+         "gain": "magic-ink"
+        },
+        {
+         "gain": "salve-of-slipperiness"
+        },
+        {
+         "gain": "sovereign-glue"
+        },
+        {
+         "gain": "tincture-of-elemental-essence"
+        },
+        {
+         "gain": "tempest-in-a-bottle"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "earthbreaker"
+        },
+        {
+         "gain": "flametongue"
+        },
+        {
+         "gain": "flying-blade"
+        },
+        {
+         "gain": "frostbrand"
+        },
+        {
+         "gain": "keen-blade"
+        },
+        {
+         "gain": "sparkwhip"
+        },
+        {
+         "gain": "sunlance"
+        },
+        {
+         "gain": "thunderhammer"
+        },
+        {
+         "gain": "venom-scythe"
+        },
+        {
+         "gain": "windbow"
+        },
+        {
+         "gain": "quiver-of-elemental-bolts"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "bracer-of-shielding"
+        },
+        {
+         "gain": "dwarven-apron"
+        },
+        {
+         "gain": "feysilver-armor"
+        },
+        {
+         "gain": "flying-shield"
+        },
+        {
+         "gain": "mirror-shield"
+        },
+        {
+         "gain": "orichalc-plate"
+        },
+        {
+         "gain": "aegis-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "golem-prosthesis-leg"
+        },
+        {
+         "gain": "golem-prosthesis-arm"
+        },
+        {
+         "gain": "golem-eye"
+        },
+        {
+         "gain": "darkvision-goggles"
+        },
+        {
+         "gain": "spectacles-of-arcane-sight"
+        },
+        {
+         "gain": "spectacles-of-distant-vision"
+        },
+        {
+         "gain": "spectacles-of-true-seeing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "call": "custom-craftbook"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-elemental-melee-weapon": {
+   "name": "Elemental Melee Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Elemental Melee Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "frostbrand"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "keen-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "venom-scythe"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "earthbreaker"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "frostbrand"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "keen-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "flametongue"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "thunderhammer"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "sparkwhip"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "keen-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "flametongue"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-aetheric-melee-weapon": {
+   "name": "Aetheric Melee Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Aetheric Melee Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "aetheric-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "moonblade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "holy-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "holy-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "relic-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "aetheric-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "luckcatcher"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-elemental-ranged-weapon": {
+   "name": "Elemental Ranged Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Elemental Ranged Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "windbow"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "windbow"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "windbow"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "flying-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "flying-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "flying-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-siege-weapon": {
+   "name": "Siege Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "r",
+     "label": "Siege Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "cannon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "sunlance"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-armor": {
+   "name": "Armor",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Armor"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-enchanted-armor": {
+   "name": "Enchanted Armor",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Enchanted Armor"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "aegis-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "flying-shield"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "bracer-of-shielding"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "thornweave-hide"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "living-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "robes-of-splendour"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "robes-of-disguise"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "mage-robes"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "flying-shield"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "mirror-shield"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-boots": {
+   "name": "Boots",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Boots"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-swiftness"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-traceless-passage"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-stability"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "grip-boots"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "seven-league-boots"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-belt": {
+   "name": "Belt",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Belt"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "belt-of-feral-might"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "bag-of-holding"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "quiver-of-elemental-bolts"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "belt-of-haste"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "girdle-of-duplication"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-amulet": {
+   "name": "Amulet",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Amulet"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "amulets-of-friendship"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "amulets-of-friendship"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "amulet-of-dedication"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "foreigners-amulet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "amulet-of-protection"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "amulet-of-water-breathing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "iron-will-amulet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "cloak-of-shadows"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "cloak-of-invisibility"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "pendant-of-recall"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "gull-wing-cloak"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-crown": {
+   "name": "Crown",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Crown"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "spectacles-of-arcane-sight"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "spectacles-of-true-seeing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "spectacles-of-distant-vision"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "darkvision-goggles"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "radiant-diadem"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "diadem-of-splendour"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "puppeteers-crowns"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "crown-of-command"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "stone-of-aioun"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-ring": {
+   "name": "Ring",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Ring"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "aetheric-glove"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "grip-gloves"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "rings-of-companionship"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-warding"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-protection"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-disguise"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-elemental-power"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-elemental-power"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-guidance"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-regeneration"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-focus": {
+   "name": "Focus",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Focus"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "aether-pearl"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "dragon-pearl"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "healers-staff"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "magic-staff"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "magic-wand"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "lantern-of-revealing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "holy-relic"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-wondrous-item": {
+   "name": "Wondrous Item",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Wondrous Item"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "magnificent-mansion"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "flying-carpet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "mirror-of-distant-visions"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "mapmakers-kit"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "ornithoptoculus"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "enchanted-crockery"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "replenishing-decanter"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "revealing-mirror"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "folding-carriage"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "portable-hole"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "clockwork-servitor"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-formula": {
+   "name": "Random magic item formula",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "3d6",
+     "as": "t",
+     "label": "Item type"
+    },
+    {
+     "branch": "t",
+     "ranges": [
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "call": "loot-siege-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "call": "loot-aetheric-melee-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "call": "loot-wondrous-item"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "call": "loot-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "call": "loot-boots"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "call": "loot-elemental-ranged-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "call": "loot-elemental-melee-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "call": "loot-focus"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "call": "loot-amulet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        13,
+        13
+       ],
+       "steps": [
+        {
+         "call": "loot-crown"
+        }
+       ]
+      },
+      {
+       "roll": [
+        14,
+        14
+       ],
+       "steps": [
+        {
+         "call": "loot-belt"
+        }
+       ]
+      },
+      {
+       "roll": [
+        15,
+        15
+       ],
+       "steps": [
+        {
+         "call": "loot-enchanted-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        16,
+        16
+       ],
+       "steps": [
+        {
+         "call": "loot-ring"
+        }
+       ]
+      },
+      {
+       "roll": [
+        17,
+        17
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        18,
+        18
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }
