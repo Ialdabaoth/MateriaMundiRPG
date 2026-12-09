@@ -2766,6 +2766,665 @@
      ]
     }
    ]
+  },
+  "common-formula": {
+   "name": "Common alchemical formula",
+   "page": 18,
+   "steps": [
+    {
+     "roll": "1d8",
+     "as": "f",
+     "label": "Common alchemical formula"
+    },
+    {
+     "branch": "f",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "elixir-of-health"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "longstrider-elixir"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "magic-ink"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "potion-of-bottled-fog"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "potion-of-elemental-fury"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "potion-of-entanglement"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "potion-of-faerie-fire"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "salve-of-slipperiness"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "common-blueprint": {
+   "name": "Common magic item blueprint",
+   "page": 18,
+   "steps": [
+    {
+     "roll": "1d7",
+     "as": "f",
+     "label": "Common magic item blueprint"
+    },
+    {
+     "branch": "f",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "ammunition"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-stability"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-traceless-passage"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "cloak-of-shadows"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "mapmakers-kit"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "radiant-diadem"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "custom-craftbook": {
+   "name": "Custom craftbook",
+   "page": 18,
+   "steps": [
+    {
+     "repeat": "3",
+     "do": [
+      {
+       "call": "common-formula"
+      }
+     ]
+    },
+    {
+     "call": "common-blueprint"
+    }
+   ]
+  },
+  "starting-craftbook": {
+   "name": "Starting craftbook",
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "b",
+     "label": "Craftbook (2 Custom, 3 Ars Sclopetorum et Bombardarum, 4 Ars Artificiorum III, 5 Ars Artificiorum II, 6 Ars Artificiorum I, 7 Ars Pharmaceutica, 8 Ars Solve et Coagula, 9 Ars Gladiorum, 10 Ars Armorum, 11 Ars Suppletionis Chirurgicae, 12 Custom)"
+    },
+    {
+     "branch": "b",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "call": "custom-craftbook"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "cannon"
+        },
+        {
+         "gain": "firearm"
+        },
+        {
+         "gain": "ammunition"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "clockwork-servitor"
+        },
+        {
+         "gain": "flying-carpet"
+        },
+        {
+         "gain": "folding-carriage"
+        },
+        {
+         "gain": "lantern-of-revealing"
+        },
+        {
+         "gain": "magic-wand"
+        },
+        {
+         "gain": "magic-staff"
+        },
+        {
+         "gain": "magnificent-mansion"
+        },
+        {
+         "gain": "mapmakers-kit"
+        },
+        {
+         "gain": "mirror-of-distant-visions"
+        },
+        {
+         "gain": "ornithoptoculus"
+        },
+        {
+         "gain": "portable-hole"
+        },
+        {
+         "gain": "replenishing-decanter"
+        },
+        {
+         "gain": "revealing-mirror"
+        },
+        {
+         "gain": "teleportation-circle"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "artificial-dragon-pearl"
+        },
+        {
+         "gain": "amulets-of-friendship"
+        },
+        {
+         "gain": "amulet-of-protection"
+        },
+        {
+         "gain": "amulet-of-water-breathing"
+        },
+        {
+         "gain": "foreigners-amulet"
+        },
+        {
+         "gain": "iron-will-amulet"
+        },
+        {
+         "gain": "magic-pendant"
+        },
+        {
+         "gain": "pendant-of-recall"
+        },
+        {
+         "gain": "soulcage-amulet"
+        },
+        {
+         "gain": "crown-of-command"
+        },
+        {
+         "gain": "diadem-of-splendour"
+        },
+        {
+         "gain": "puppeteers-crowns"
+        },
+        {
+         "gain": "radiant-diadem"
+        },
+        {
+         "gain": "stone-of-aioun"
+        },
+        {
+         "gain": "rings-of-companionship"
+        },
+        {
+         "gain": "ring-of-disguise"
+        },
+        {
+         "gain": "ring-of-elemental-power"
+        },
+        {
+         "gain": "ring-of-guidance"
+        },
+        {
+         "gain": "ring-of-protection"
+        },
+        {
+         "gain": "ring-of-regeneration"
+        },
+        {
+         "gain": "ring-of-warding"
+        },
+        {
+         "gain": "dragon-pearl"
+        },
+        {
+         "gain": "aether-pearl"
+        },
+        {
+         "gain": "dream-pearl"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "mage-robes"
+        },
+        {
+         "gain": "robes-of-disguise"
+        },
+        {
+         "gain": "robes-of-splendour"
+        },
+        {
+         "gain": "bag-of-holding"
+        },
+        {
+         "gain": "boots-of-stability"
+        },
+        {
+         "gain": "boots-of-swiftness"
+        },
+        {
+         "gain": "boots-of-traceless-passage"
+        },
+        {
+         "gain": "grip-boots"
+        },
+        {
+         "gain": "seven-league-boots"
+        },
+        {
+         "gain": "aetheric-glove"
+        },
+        {
+         "gain": "grip-gloves"
+        },
+        {
+         "gain": "belt-of-haste"
+        },
+        {
+         "gain": "girdle-of-duplication"
+        },
+        {
+         "gain": "cloak-of-invisibility"
+        },
+        {
+         "gain": "cloak-of-shadows"
+        },
+        {
+         "gain": "gull-wing-cloak"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "elixir-of-antivenin"
+        },
+        {
+         "gain": "barkskin-elixir"
+        },
+        {
+         "gain": "elixir-of-darkvision"
+        },
+        {
+         "gain": "elixir-of-enhanced-ability"
+        },
+        {
+         "gain": "elixir-of-giant-growth"
+        },
+        {
+         "gain": "elixir-of-haste"
+        },
+        {
+         "gain": "elixir-of-health"
+        },
+        {
+         "gain": "longstrider-elixir"
+        },
+        {
+         "gain": "elixir-of-prophylaxis"
+        },
+        {
+         "gain": "elixir-of-regeneration"
+        },
+        {
+         "gain": "elixir-of-water-breathing"
+        },
+        {
+         "gain": "delirium-poison"
+        },
+        {
+         "gain": "death-poison"
+        },
+        {
+         "gain": "disability-poison"
+        },
+        {
+         "gain": "love-potion"
+        },
+        {
+         "gain": "polymorph-potion"
+        },
+        {
+         "gain": "potion-of-sleeping-death"
+        },
+        {
+         "gain": "sleeping-powder"
+        },
+        {
+         "gain": "truth-serum"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "earth-binding-potion"
+        },
+        {
+         "gain": "potion-of-elemental-fury"
+        },
+        {
+         "gain": "potion-of-entanglement"
+        },
+        {
+         "gain": "potion-of-faerie-fire"
+        },
+        {
+         "gain": "potion-of-bottled-fog"
+        },
+        {
+         "gain": "bottle-of-illusory-visions"
+        },
+        {
+         "gain": "magic-ink"
+        },
+        {
+         "gain": "salve-of-slipperiness"
+        },
+        {
+         "gain": "sovereign-glue"
+        },
+        {
+         "gain": "tincture-of-elemental-essence"
+        },
+        {
+         "gain": "tempest-in-a-bottle"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "earthbreaker"
+        },
+        {
+         "gain": "flametongue"
+        },
+        {
+         "gain": "flying-blade"
+        },
+        {
+         "gain": "frostbrand"
+        },
+        {
+         "gain": "keen-blade"
+        },
+        {
+         "gain": "sparkwhip"
+        },
+        {
+         "gain": "sunlance"
+        },
+        {
+         "gain": "thunderhammer"
+        },
+        {
+         "gain": "venom-scythe"
+        },
+        {
+         "gain": "windbow"
+        },
+        {
+         "gain": "quiver-of-elemental-bolts"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "bracer-of-shielding"
+        },
+        {
+         "gain": "dwarven-apron"
+        },
+        {
+         "gain": "feysilver-armor"
+        },
+        {
+         "gain": "flying-shield"
+        },
+        {
+         "gain": "mirror-shield"
+        },
+        {
+         "gain": "orichalc-plate"
+        },
+        {
+         "gain": "aegis-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "golem-prosthesis-leg"
+        },
+        {
+         "gain": "golem-prosthesis-arm"
+        },
+        {
+         "gain": "golem-eye"
+        },
+        {
+         "gain": "darkvision-goggles"
+        },
+        {
+         "gain": "spectacles-of-arcane-sight"
+        },
+        {
+         "gain": "spectacles-of-distant-vision"
+        },
+        {
+         "gain": "spectacles-of-true-seeing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "call": "custom-craftbook"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }
