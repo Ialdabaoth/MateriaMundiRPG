@@ -34,6 +34,7 @@ Options are parts of the module a campaign can switch on. `e9` (Materia Mundi fo
 - `rules.json` `magic`: how the apps show Materia Mundi's magic, laid over e9-core's (Heph 2026-12-08: nothing hard-coded, the apps render what the rules say). Primal (Glamour, "Primal Druidcraft", Families) and dweomer ("Dweomercraft", by rarity, Alchemy and Enchantments, its forms) are added; arcane gains its Cantrips list and divine its Rebuke the Unholy link; the four rarities with their card letters. The magic card's name wraps onto two lines when it is long (Heph: "Protection from Heat and Cold").
 - `layout/card-magic-back`: a back for the magic card on Heph's art (Heph 2026-12-08): the card's colours, with the entry's symbol in the centre circle and no text. Its darker band (`--card-field`) mixes the ornament and line colours.
 - `rules.json` `bestiary`: huge-kind creatures print as a page and fey beasts can be beast companions as well as animals (Heph 2026-12-08: nothing hard-coded); laid over e9-core's block key by key.
+- `rules.json` `damage`: Materia Mundi's damage types and elements (e9-core's plus metal and aetheric), so the apps take them from the rules (Heph 2026-12-08: nothing hard-coded).
 
 ## 0.1.0
 
