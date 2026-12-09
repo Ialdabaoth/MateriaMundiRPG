@@ -2767,217 +2767,17 @@
     }
    ]
   },
-  "common-formula": {
-   "name": "Common alchemical formula",
-   "page": 18,
-   "steps": [
-    {
-     "roll": "1d8",
-     "as": "f",
-     "label": "Common alchemical formula"
-    },
-    {
-     "branch": "f",
-     "ranges": [
-      {
-       "roll": [
-        1,
-        1
-       ],
-       "steps": [
-        {
-         "gain": "elixir-of-health"
-        }
-       ]
-      },
-      {
-       "roll": [
-        2,
-        2
-       ],
-       "steps": [
-        {
-         "gain": "longstrider-elixir"
-        }
-       ]
-      },
-      {
-       "roll": [
-        3,
-        3
-       ],
-       "steps": [
-        {
-         "gain": "magic-ink"
-        }
-       ]
-      },
-      {
-       "roll": [
-        4,
-        4
-       ],
-       "steps": [
-        {
-         "gain": "potion-of-bottled-fog"
-        }
-       ]
-      },
-      {
-       "roll": [
-        5,
-        5
-       ],
-       "steps": [
-        {
-         "gain": "potion-of-elemental-fury"
-        }
-       ]
-      },
-      {
-       "roll": [
-        6,
-        6
-       ],
-       "steps": [
-        {
-         "gain": "potion-of-entanglement"
-        }
-       ]
-      },
-      {
-       "roll": [
-        7,
-        7
-       ],
-       "steps": [
-        {
-         "gain": "potion-of-faerie-fire"
-        }
-       ]
-      },
-      {
-       "roll": [
-        8,
-        8
-       ],
-       "steps": [
-        {
-         "gain": "salve-of-slipperiness"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "common-blueprint": {
-   "name": "Common magic item blueprint",
-   "page": 18,
-   "steps": [
-    {
-     "roll": "1d7",
-     "as": "f",
-     "label": "Common magic item blueprint"
-    },
-    {
-     "branch": "f",
-     "ranges": [
-      {
-       "roll": [
-        1,
-        1
-       ],
-       "steps": [
-        {
-         "gain": "ammunition"
-        }
-       ]
-      },
-      {
-       "roll": [
-        2,
-        2
-       ],
-       "steps": [
-        {
-         "gain": "boots-of-stability"
-        }
-       ]
-      },
-      {
-       "roll": [
-        3,
-        3
-       ],
-       "steps": [
-        {
-         "gain": "boots-of-traceless-passage"
-        }
-       ]
-      },
-      {
-       "roll": [
-        4,
-        4
-       ],
-       "steps": [
-        {
-         "gain": "cloak-of-shadows"
-        }
-       ]
-      },
-      {
-       "roll": [
-        5,
-        5
-       ],
-       "steps": [
-        {
-         "gain": "dwarven-apron"
-        }
-       ]
-      },
-      {
-       "roll": [
-        6,
-        6
-       ],
-       "steps": [
-        {
-         "gain": "mapmakers-kit"
-        }
-       ]
-      },
-      {
-       "roll": [
-        7,
-        7
-       ],
-       "steps": [
-        {
-         "gain": "radiant-diadem"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "custom-craftbook": {
    "name": "Custom craftbook",
-   "page": 18,
+   "page": 255,
    "steps": [
     {
-     "repeat": "3",
+     "repeat": "1d6",
      "do": [
       {
-       "call": "common-formula"
+       "call": "loot-formula"
       }
      ]
-    },
-    {
-     "call": "common-blueprint"
     }
    ]
   },
@@ -3419,6 +3219,1660 @@
        "steps": [
         {
          "call": "custom-craftbook"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-elemental-melee-weapon": {
+   "name": "Elemental Melee Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Elemental Melee Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "frostbrand"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "keen-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "venom-scythe"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "earthbreaker"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "frostbrand"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "keen-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "flametongue"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "thunderhammer"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "sparkwhip"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "keen-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "flametongue"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-aetheric-melee-weapon": {
+   "name": "Aetheric Melee Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Aetheric Melee Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "aetheric-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "moonblade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "holy-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "holy-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "relic-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "aetheric-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "luckcatcher"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-elemental-ranged-weapon": {
+   "name": "Elemental Ranged Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Elemental Ranged Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "windbow"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "windbow"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "windbow"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "flying-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "flying-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "flying-blade"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "firearm"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-siege-weapon": {
+   "name": "Siege Weapon",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "1d6",
+     "as": "r",
+     "label": "Siege Weapon"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        1
+       ],
+       "steps": [
+        {
+         "gain": "cannon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "sunlance"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-armor": {
+   "name": "Armor",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Armor"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "feysilver-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "orichalc-plate"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-enchanted-armor": {
+   "name": "Enchanted Armor",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Enchanted Armor"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "aegis-plate"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "flying-shield"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "bracer-of-shielding"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "thornweave-hide"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "living-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "dwarven-apron"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "robes-of-splendour"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "robes-of-disguise"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "mage-robes"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "flying-shield"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "mirror-shield"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-boots": {
+   "name": "Boots",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Boots"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-swiftness"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-traceless-passage"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "boots-of-stability"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "grip-boots"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "seven-league-boots"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-belt": {
+   "name": "Belt",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Belt"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "belt-of-feral-might"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "bag-of-holding"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "quiver-of-elemental-bolts"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "belt-of-haste"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "girdle-of-duplication"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-amulet": {
+   "name": "Amulet",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Amulet"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "amulets-of-friendship"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "amulets-of-friendship"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "amulet-of-dedication"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "foreigners-amulet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "amulet-of-protection"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "amulet-of-water-breathing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "iron-will-amulet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "cloak-of-shadows"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "cloak-of-invisibility"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "pendant-of-recall"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "gull-wing-cloak"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-crown": {
+   "name": "Crown",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Crown"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "spectacles-of-arcane-sight"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "spectacles-of-true-seeing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "spectacles-of-distant-vision"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "darkvision-goggles"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "radiant-diadem"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "diadem-of-splendour"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "puppeteers-crowns"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "crown-of-command"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "stone-of-aioun"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-ring": {
+   "name": "Ring",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Ring"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "aetheric-glove"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "grip-gloves"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "rings-of-companionship"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-warding"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-protection"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-disguise"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-elemental-power"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-elemental-power"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-guidance"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "ring-of-regeneration"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-focus": {
+   "name": "Focus",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Focus"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "aether-pearl"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "dragon-pearl"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "healers-staff"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "magic-staff"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "magic-wand"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "lantern-of-revealing"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "holy-relic"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-wondrous-item": {
+   "name": "Wondrous Item",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "2d6",
+     "as": "r",
+     "label": "Wondrous Item"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        2,
+        2
+       ],
+       "steps": [
+        {
+         "gain": "magnificent-mansion"
+        }
+       ]
+      },
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "gain": "flying-carpet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "gain": "mirror-of-distant-visions"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "gain": "mapmakers-kit"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "gain": "ornithoptoculus"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "gain": "enchanted-crockery"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "gain": "replenishing-decanter"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "gain": "revealing-mirror"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "gain": "folding-carriage"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "gain": "portable-hole"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "gain": "clockwork-servitor"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "loot-formula": {
+   "name": "Random magic item formula",
+   "page": 255,
+   "steps": [
+    {
+     "roll": "3d6",
+     "as": "t",
+     "label": "Item type"
+    },
+    {
+     "branch": "t",
+     "ranges": [
+      {
+       "roll": [
+        3,
+        3
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        4,
+        4
+       ],
+       "steps": [
+        {
+         "call": "loot-siege-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        5,
+        5
+       ],
+       "steps": [
+        {
+         "call": "loot-aetheric-melee-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        6,
+        6
+       ],
+       "steps": [
+        {
+         "call": "loot-wondrous-item"
+        }
+       ]
+      },
+      {
+       "roll": [
+        7,
+        7
+       ],
+       "steps": [
+        {
+         "call": "loot-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        8,
+        8
+       ],
+       "steps": [
+        {
+         "call": "loot-boots"
+        }
+       ]
+      },
+      {
+       "roll": [
+        9,
+        9
+       ],
+       "steps": [
+        {
+         "call": "loot-elemental-ranged-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        10,
+        10
+       ],
+       "steps": [
+        {
+         "call": "loot-elemental-melee-weapon"
+        }
+       ]
+      },
+      {
+       "roll": [
+        11,
+        11
+       ],
+       "steps": [
+        {
+         "call": "loot-focus"
+        }
+       ]
+      },
+      {
+       "roll": [
+        12,
+        12
+       ],
+       "steps": [
+        {
+         "call": "loot-amulet"
+        }
+       ]
+      },
+      {
+       "roll": [
+        13,
+        13
+       ],
+       "steps": [
+        {
+         "call": "loot-crown"
+        }
+       ]
+      },
+      {
+       "roll": [
+        14,
+        14
+       ],
+       "steps": [
+        {
+         "call": "loot-belt"
+        }
+       ]
+      },
+      {
+       "roll": [
+        15,
+        15
+       ],
+       "steps": [
+        {
+         "call": "loot-enchanted-armor"
+        }
+       ]
+      },
+      {
+       "roll": [
+        16,
+        16
+       ],
+       "steps": [
+        {
+         "call": "loot-ring"
+        }
+       ]
+      },
+      {
+       "roll": [
+        17,
+        17
+       ],
+       "steps": [
+        {
+         "again": true
+        }
+       ]
+      },
+      {
+       "roll": [
+        18,
+        18
+       ],
+       "steps": [
+        {
+         "again": true
         }
        ]
       }
