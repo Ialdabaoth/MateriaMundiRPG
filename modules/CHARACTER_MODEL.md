@@ -60,9 +60,25 @@ The Companion has no game in it. It doesn't know what an ability, skill, save, s
 - `dice`: any dice expression, including `dF` (Fate) and pools (`"pool": "value", "dice": "d6", "count": "atleast:5"`).
 - `against` / `add` / `pass`: roll over a target, roll under the value, add the value and beat a difficulty, or count successes.
 - Each attribute group (or item) names its `check`. A layout's `<hexmarch-roll check="…">` takes these ids, in place of the Companion's built-in `talent` and `save`.
-- Easier/harder steps, help and other modifiers are the module's: a check may name a procedure to run instead (`"run": "e9-check"`) when the plain forms aren't enough.
+- Roll modifiers are the module's (section 2.1). A check may also name a procedure to run instead (`"run": "e9-check"`) when the plain forms aren't enough.
 
 The E9 numbers stay exactly as they are; only where they live changes. (The values above are a shape sketch, not E9's rules.)
+
+### 2.1 Roll modifiers
+
+Tapping a roll button rolls it plain. Holding it offers what the rules say (Heph 2026-12-09). The app knows only those two gestures; every choice, its name and what it does come from `rules.json` `"modifiers"`, which a check can override field by field with its own `"modifiers"`.
+
+- **`"hold": "slide"`** offers one step of a **spectrum**: an ordered scale from worst to best with the plain roll in the middle. Better steps show above the button and worse ones below; slide onto one and let go. Slide only ever gives a spectrum.
+- **`"hold": "pick"`** opens a panel of **checkboxes** (`"picks"`) ticked together, then Roll. Several situational modifiers at once, e.g. OSE +2 cover and −1 light.
+
+A step or a pick may `add` a number. A pick may also move `step` places along the spectrum (+ toward the best end), so opposite picks cancel and a run holds at either end (E9: easy and hard cancel). A step changes the dice only through the check's own `"spectrum"`, which maps step ids to dice; a step it doesn't name rolls the check's plain `dice`.
+
+```json
+"modifiers": {"hold": "slide", "spectrum": [{"id": "hard", "label": "Hard"}, {"id": "normal", "label": "Normal"}, {"id": "easy", "label": "Easy"}]},
+"checks": {"save": {"dice": "d20", "against": "target", "pass": "atleast", "spectrum": {"easy": "2d20kh1", "hard": "2d20kl1"}}}
+```
+
+Other games, as a check: 5E `[disadvantage, normal, advantage]` with `2d20kl1`/`2d20kh1`; a ±N scale as steps that only `add`; OSE `"hold": "pick"` with `{"id": "cover", "label": "Cover", "add": 2}`. Rules that set a step themselves (E9 follower loyalty in `attitudes.direct`, terrain grades) name a step id, and a circumstance the player holds is combined with it along the same spectrum. Roll modifiers are the options of the `roll` verb (section 4.4); `<hexmarch-do verb="roll">` and its short form `<hexmarch-roll>` take them.
 
 ## 3. Creation
 
