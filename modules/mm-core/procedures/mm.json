@@ -4879,6 +4879,24 @@
      ]
     }
    ]
+  },
+  "bardsong": {
+   "name": "Bardsong",
+   "page": 129,
+   "steps": [
+    {
+     "text": "Perform {magic}: one Charm check per circle, one round each."
+    },
+    {
+     "repeat": "{circle}",
+     "do": [
+      {
+       "roll": "1d6",
+       "label": "Charm check"
+      }
+     ]
+    }
+   ]
   }
  }
 }

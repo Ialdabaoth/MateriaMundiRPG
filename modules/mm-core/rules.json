@@ -395,8 +395,8 @@
     "8": "survival"
    },
    "resources": {
-    "lists": [{"id": "glamours", "label": "Glamours", "holds": {"system": "primal"}, "rank": "circle", "all": true}],
-    "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "prepares": "tag", "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
+    "lists": [{"id": "glamours", "label": "Glamours", "holds": {"system": "primal", "except": ["Song"]}, "rank": "circle", "all": true}, {"id": "bardsongs", "label": "Bardsongs", "holds": {"system": "primal", "tags": ["Song"]}, "rank": "circle", "all": true}],
+    "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "prepares": "tag", "tags": ["Stone", "Water", "Air", "Flame", "Wood", "Dream", "Wyrd"], "borrow": {"Beast": "*"}, "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}, {"id": "songs", "label": "Bardsong", "kind": "free", "from": "bardsongs", "rank": "circle", "upto": "ceil(me.level / 2)", "use": "bardsong"}]
    },
    "features": [
     {
