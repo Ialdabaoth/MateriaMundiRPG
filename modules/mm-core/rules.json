@@ -379,6 +379,10 @@
   "page": 12,
   "summary": "A non-human origin is two classes at once (three for elves). It needs twice (three times) the experience per level and raises every class together: one hit die and saving throw increase, then each class's own level-up bonus. When a magic-user class and an expert class both train a skill on the same level, the expert may not pick the skill the magic-user class raised."
  },
+ "mechanics": {"opposed": {"Death": "Life", "Life": "Death", "Fate": "Freedom", "Freedom": "Fate", "War": "Peace", "Peace": "War", "Truth": "Beauty", "Beauty": "Truth", "Nature": "Artifice", "Artifice": "Nature"}},
+ "attributes": [
+  {"group": "faith", "label": "Faith", "type": "choice", "when": "me.class == 'priest'", "items": [{"id": "domain", "label": "Domain of faith", "options": ["Death", "Life", "Fate", "Freedom", "War", "Peace", "Truth", "Beauty", "Nature", "Artifice"]}]}
+ ],
  "classes": [
   {
    "id": "druid",
@@ -395,8 +399,8 @@
     "8": "survival"
    },
    "resources": {
-    "lists": [{"id": "glamours", "label": "Glamours", "holds": {"system": "primal"}, "rank": "circle", "all": true}],
-    "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "prepares": "tag", "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}]
+    "lists": [{"id": "glamours", "label": "Glamours", "holds": {"system": "primal", "except": ["Song"]}, "rank": "circle", "all": true}, {"id": "bardsongs", "label": "Bardsongs", "holds": {"system": "primal", "tags": ["Song"]}, "rank": "circle", "all": true}],
+    "pools": [{"id": "prepared", "label": "Talisman", "kind": "slots", "prepares": "tag", "tags": ["Stone", "Water", "Air", "Flame", "Wood", "Dream", "Wyrd"], "casts": "[slot.tag, 'Beast']", "use": "talisman", "about": "A druid carves a piece of materia into a talisman while making a quiet bargain with local fey energies, carving simple runic patterns into the talisman to dedicate the materia to Faerie. When the talisman is activated, the pact is completed and the druid may guide the released energies into any desired glamour of the same type, up to the talisman's prepared circle.", "rank": "circle", "from": "glamours", "table": [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [0, 3, 2, 1], [0, 2, 2, 2], [0, 0, 3, 2, 1]], "holds": "lower", "refresh": "rest"}, {"id": "songs", "label": "Bardsong", "kind": "free", "from": "bardsongs", "rank": "circle", "upto": "ceil(me.level / 2)", "use": "bardsong"}]
    },
    "features": [
     {
@@ -471,9 +475,11 @@
     }
    ],
    "book": "Materia Mundi Compendium, Second Edition"
-  }
+  },
+  {"id": "priest", "resources": {"pools": [{"id": "prepared", "casts": "if(slot.tag == lookup(mechanics.opposed, me.domain), [], [me.domain, 'Common'])", "about": "You choose a domain of faith when you become a priest. You may perform miracles of the associated domain, as well as common miracles, using any prayer strip of the same or higher circle, unless you prepared it with a miracle of the opposing domain."}]}}
  ],
  "creation": [
+  {"step": "domain", "do": "pick", "attribute": "domain", "label": "Domain of faith", "after": "class", "when": "me.class == 'priest'", "about": "Pick the aspect of the Divine you dedicate yourself to (p. 15, domains p. 110)."},
   {"step": "spellbook", "do": "procedure", "procedure": "starting-spellbook", "into": "spellbook", "label": "Roll your spellbook", "when": "me.class == 'wizard'", "about": "Roll 2d6 and keep the lower: 1-5 an Ars spellbook's spells, 6 a custom book of 1d6 random spells (p. 257)."},
   {"step": "craftbook", "do": "procedure", "procedure": "starting-craftbook", "into": "craftbook", "label": "Roll your craftbook", "when": "me.class == 'dweomersmith' or me.class == 'fighter+dweomersmith'", "about": "Roll 2d6: 3-11 an Ars craftbook's formulae, 2 or 12 a custom craftbook of 1d6 formulae rolled on the magic item loot tables (p. 255)."}
  ]

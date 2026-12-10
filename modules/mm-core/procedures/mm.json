@@ -4879,6 +4879,63 @@
      ]
     }
    ]
+  },
+  "bardsong": {
+   "name": "Bardsong",
+   "page": 129,
+   "steps": [
+    {
+     "text": "Perform {magic}: one Charm check per circle, one round each."
+    },
+    {
+     "repeat": "{circle}",
+     "do": [
+      {
+       "roll": "1d6",
+       "label": "Charm check",
+       "need": "{me.charm}"
+      }
+     ]
+    }
+   ]
+  },
+  "talisman": {
+   "name": "Talisman",
+   "page": 15,
+   "steps": [
+    {
+     "roll": "1d6-{circle}",
+     "as": "r",
+     "label": "Materia (d6 over the circle keeps it)"
+    },
+    {
+     "branch": "r",
+     "ranges": [
+      {
+       "roll": [
+        1,
+        6
+       ],
+       "steps": [
+        {
+         "text": "The talisman's materia survives."
+        }
+       ]
+      },
+      {
+       "roll": [
+        -5,
+        0
+       ],
+       "steps": [
+        {
+         "text": "The talisman's materia burns harmlessly to ash."
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  }
 }
