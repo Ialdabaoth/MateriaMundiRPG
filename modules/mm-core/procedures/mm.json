@@ -4892,7 +4892,8 @@
      "do": [
       {
        "roll": "1d6",
-       "label": "Charm check"
+       "label": "Charm check",
+       "need": "{me.charm}"
       }
      ]
     }
