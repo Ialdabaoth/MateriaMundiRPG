@@ -379,6 +379,7 @@
   "page": 12,
   "summary": "A non-human origin is two classes at once (three for elves). It needs twice (three times) the experience per level and raises every class together: one hit die and saving throw increase, then each class's own level-up bonus. When a magic-user class and an expert class both train a skill on the same level, the expert may not pick the skill the magic-user class raised."
  },
+ "names": {"character": [{"when": "me.class == 'priest'", "format": "Level {level} {me.domain} {class}"}, {"when": "me.origin != 'human'", "format": "Level {level} {origin}"}, {"format": "Level {level} {class}"}]},
  "mechanics": {"opposed": {"Death": "Life", "Life": "Death", "Fate": "Freedom", "Freedom": "Fate", "War": "Peace", "Peace": "War", "Truth": "Beauty", "Beauty": "Truth", "Nature": "Artifice", "Artifice": "Nature"}},
  "attributes": [
   {"group": "faith", "label": "Faith", "type": "choice", "when": "me.class == 'priest'", "items": [{"id": "domain", "label": "Domain of faith", "options": ["Death", "Life", "Fate", "Freedom", "War", "Peace", "Truth", "Beauty", "Nature", "Artifice"]}]}
