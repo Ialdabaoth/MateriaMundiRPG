@@ -14,6 +14,10 @@
  "formulas": {
   "beasts": "max(0, 7 - me.survival)"
  },
+ "retinue": {
+  "_about": "Beast companions (2E p. 26): PCs trained in Survival keep a second retinue, using Survival rather than Bearing.",
+  "kinds": [{"id": "beast", "label": "Beast companions", "one": "Beast companion", "count": "beasts()", "by": "hd", "from": "companions", "direct": "survival", "start": {"hp": 4, "attitude": "Friendly"}}]
+ },
  "damage": {
   "_about": "Replaces e9-core's lists: Materia Mundi adds metal and aetheric damage.",
   "types": ["physical", "metal", "petrification", "cold", "acid", "lightning", "thunder", "radiant", "fire", "poison", "aetheric", "psychic"],
