@@ -6,6 +6,7 @@ Options are parts of the module a campaign can switch on. `e9` (Materia Mundi fo
 
 ## 0.2.0 (draft, in progress)
 
+- Weapon `reach` is the total distance in paces (2E p. 31): polearms 2 (spear, glaive, halberd, quarterstaff, lance), reach weapons 3 (whip, chain whip, pike), as in e9-core.
 - Cantrip damage types in lower case everywhere (Heph 2026-12-11): Cone of Cold, Fireball, Lightning Bolt, Disintegrate.
 - Cantrip weapons (Heph 2026-12-11): virtual weapons Elemental Grasp (light melee) and Magic Missile (light ranged, range 10) in `items` with `"virtual": true` (pp. 97-98). Spells with those cantrips carry `grants` [{item, damage}], so while one is prepared its weapon can be held. Elemental Cone, Elemental Ray and Elemental Wall carry `choices` [{id, materia, name, damage}] picked when prepared; their grant deals `{choice.damage}`. Cloud of Daggers' cantrip is Magic Missile (piercing), per the book's spell list. Summon Elemental waits on its element list. Continual Light's cantrip is now Elemental Grasp (radiant) and the Flickering Glow cantrip is gone (Heph 2026-12-11, also changed in the Compendium).
 - Dweomer form icons (Heph's art, 2026-12-11) in `layout/icons/`: amulet, armor, shield (same art as armor), belt, boots, crown, ring, weapon, wondrous. A dweomer card's circle shows its form's symbol.
