@@ -222,12 +222,13 @@ The procedure gets the entry, the character and the pool, and may `spend`, `refr
 What changes a pool is written in the effects language magic items already use (equipment `magic[].effects`), with two new targets:
 
 ```json
-{"pool": "prepared", "less": [1, 1], "when": {"armor": ["light"]}}
-{"block": "prepared", "when": {"armor": ["medium", "heavy", "shield"]}}
+{"pool": "prepared", "less": [1, 1], "if": "me.slots.armor and me.slots.armor.type == 'light'"}
+{"block": "prepared", "if": "me.slots.armor and has(['medium', 'heavy'], me.slots.armor.type) or me.slots.off and me.slots.off.shield", "by": "if(me.slots.off and me.slots.off.shield, me.slots.off.name, me.slots.armor.name)"}
 ```
 
+- `if`: a formula over `me` (it can read `me.slots.<id>`, false when empty, and `me.pools.<id>`); the effect applies while it is true.
 - `less`: slots taken off each rank (or a number off a counter's `max`).
-- `block`: the pool can't be spent while the condition holds; the Companion says why.
+- `block`: the pool can't be spent while the condition holds; the Companion says why, naming the cause from the optional `by` formula (Companion 0.6.95).
 
 This replaces the wizard's `magic.armor` block.
 
