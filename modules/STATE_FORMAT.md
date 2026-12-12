@@ -59,7 +59,7 @@ One small JSON file holds the campaign's shared record between sessions: its par
 
 - Making a party (Atlas, Referee mode) adds it to `parties` with its start, a clock from the start's date and hour, `at: null` and session 0, and makes it `active`. The Atlas then places it at the start's place, or the referee places it on the map. The start's own `revealed` places become knowledge of each character as they join the party.
 - Moving a party in the Atlas sets its `at`. Any travel time the Atlas adds also passes on that party's clock. Resetting the Atlas's running time does not turn the clock back. The hexes the party travels through become knowledge of its members.
-- The referee can pass a party's time by hand (+1 hour, +8 hours, +1 day), set its start date, and start or end its session. Open and Close session procedures (EVENTS_FORMAT.md) will take over the session fields.
+- The referee can pass a party's time by hand (+1 hour, +8 hours, +1 day), set its start date, and start or end its session in Hexmarch, which runs the ruleset's `session.onstart` and `session.onfinish` (EVENTS_FORMAT.md section 8, "Session hooks"). Ending a session moves `parties[].log` into the session's record.
 - Saving the file brings `characters` up to date from the party on the referee's device. Players named in the file are kept.
 
 Readers fill anything missing with the defaults above and ignore hexes that aren't 100-ft addresses, so a hand-written file still opens. Files from before parties (top-level `clock`, `party`, `session`) are not read: until 0.8.X there is no compatibility layer (WORKFLOWS.md "Protocol names"), so rebuild them. A file with a higher `version` than the reader knows is refused.
