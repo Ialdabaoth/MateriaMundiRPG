@@ -485,7 +485,7 @@
  ],
  "creation": [
   {"step": "domain", "do": "pick", "attribute": "domain", "label": "Domain of faith", "after": "class", "when": "me.class == 'priest'", "about": "Pick the aspect of the Divine you dedicate yourself to (p. 15, domains p. 110)."},
-  {"step": "spellbook", "do": "procedure", "procedure": "starting-spellbook", "into": "spellbook", "label": "Roll your spellbook", "when": "me.class == 'wizard'", "about": "Roll 2d6 and keep the lower: 1-5 an Ars spellbook's spells, 6 a custom book of 1d6 random spells (p. 257)."},
-  {"step": "craftbook", "do": "procedure", "procedure": "starting-craftbook", "into": "craftbook", "label": "Roll your craftbook", "when": "me.class == 'dweomersmith' or me.class == 'fighter+dweomersmith'", "about": "Roll 2d6: 3-11 an Ars craftbook's formulae, 2 or 12 a custom craftbook of 1d6 formulae rolled on the magic item loot tables (p. 255)."}
+  {"step": "spellbook", "do": "procedure", "procedure": "starting-spellbook", "into": "spellbook", "label": "Your spellbook", "when": "me.class == 'wizard'", "about": "Roll 2d6 and keep the lower: 1-5 an Ars spellbook's spells, 6 a custom book of 1d6 random spells (p. 257)."},
+  {"step": "craftbook", "do": "procedure", "procedure": "starting-craftbook", "into": "craftbook", "label": "Your craftbook", "when": "me.class == 'dweomersmith' or me.class == 'fighter+dweomersmith'", "about": "Roll 2d6: 3-11 an Ars craftbook's formulae, 2 or 12 a custom craftbook of 1d6 formulae rolled on the magic item loot tables (p. 255)."}
  ]
 }
