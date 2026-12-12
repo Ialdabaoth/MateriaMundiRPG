@@ -21,6 +21,7 @@ The module names its surfaces and gives their sizes (Heph 2026-12-08: the card l
 | `creature-back` | a bestiary creature card's back | 5 × 3 in |
 | `page-1` … `page-N` | the letter pages, in order | 8.5 × 11 in |
 | an entry card's front and back | one entry each, named in `layout.json` `cards` | mm-core's magic card: 3 × 5 in |
+| `paper-1` … `paper-N` | the full character editor drawn live on the record sheet's art (on screen) | the art's size |
 | `screen` | the character screen in the Companion (not printed): its panels, their order and what each shows | no size |
 
 Text that doesn't fit is shrunk and, on entry and creature cards, goes on to "(cont.)" cards. On a phone the two card faces are the main view: they sit side by side to swipe, and you tap a value to roll it.
@@ -35,6 +36,10 @@ Text that doesn't fit is shrunk and, on entry and creature cards, goes on to "(c
 ```
 
 The `screen` surface (Heph 2026-12-09) makes the whole character screen the module's: which panels there are, in what order, with which values and roll buttons. The Companion keeps only its own editors, which the layout places with `<hexmarch-widget>`, plus the name and portrait header and the Manage buttons.
+
+`layout.json` may also give an `"art"` map so a surface borrows another's art and size, e.g. `{"paper-1": "page-1"}`. Art drawn inline has its whites recoloured to `--art-paper` and its blacks to `--art-ink` (Hexmarch #175).
+
+The character's values are named `me.*` in every layout (Hexmarch #174; they were `d.*`). Paper pages also read `me.ab.<id>.id`, `me.tal.<id>.id` and `me.slot.<id>` (id, label, name).
 
 A module that extends another adds to or replaces its sizes and cards by name. A surface with no size doesn't print. `cards.magic` prints one spell, miracle, glamour or dweomer per card; its back, when there is one, prints as the next page so a double-sided print puts it behind its front.
 
@@ -68,10 +73,10 @@ A layout file is a fragment of plain HTML using a **whitelist** of elements, plu
 
 | Element | What it does |
 | --- | --- |
-| `<hexmarch-value key="…">` | Shows a named value (section 4), e.g. `key="stats.name"` or `key="d.ac"`. Optional `format="signed"` shows +1 / −1; `empty="—"` is the text shown when the value is empty. |
+| `<hexmarch-value key="…">` | Shows a named value (section 4), e.g. `key="stats.name"` or `key="me.ac"`. Optional `format="signed"` shows +1 / −1; `empty="—"` is the text shown when the value is empty. |
 | `<hexmarch-roll check="…" key="…" label="…" min="…">text</hexmarch-roll>` | A value you tap to roll. `check` is a check the rules name (`rules.json` `"checks"`, CHARACTER_MODEL.md section 2; e9-core: `ability`, `save`, `skill`, `attack`) with an attribute id in `key`, or one of the Companion's own: `attack` takes its threshold, `damage` rolls the main-hand weapon, `dice` takes an expression. `label` names the roll in the log, `min` is the lowest total. Tap for a plain roll; hold for the rules' roll modifiers (CHARACTER_MODEL.md section 2.1: slide along a spectrum, or pick checkboxes); `damage` and `dice` have none. On paper it prints as plain text. Short for `<hexmarch-do verb="roll">`. |
-| `<hexmarch-do verb="…" …>text</hexmarch-do>` | Every layout button is a verb on a target (Heph 2026-12-09). `verb="roll"` takes `<hexmarch-roll>`'s attributes; `verb="prepare"` takes `key` (the preparation level) and `off`, like `<hexmarch-action do="prep">`. `verb="add"` takes `key` and `by`: a whole number, a value (`d.level`, `-d.con`) or dice (`-1d6`, `1d6+{d.con}`), rolled and added, logged under the optional `label`. `verb="set"` takes `key` and `to` (a number or a value). `verb="close"` closes the popup it is in. `verb="pick"` takes `slot` (a rules slot id) and `off`, and opens that slot's picker. `spend` and `refresh` come with resources (CHARACTER_MODEL.md section 4.4). Editable keys so far: `d.hp`, `d.xpNow` (Companion, Hexmarch #173). Scope keys added there: `d.xpNow`, `d.xpNext`, `d.carry.state`, `d.slotLabel.<slot>`, `d.shield`, `levels[].start`. |
-| `<hexmarch-field key="…" label="…" focus>` | A number box bound to an editable value (`d.hp`, `d.xpNow`); `focus` puts the cursor in it when its popup opens. |
+| `<hexmarch-do verb="…" …>text</hexmarch-do>` | Every layout button is a verb on a target (Heph 2026-12-09). `verb="roll"` takes `<hexmarch-roll>`'s attributes; `verb="prepare"` takes `key` (the preparation level) and `off`, like `<hexmarch-action do="prep">`. `verb="add"` takes `key` and `by`: a whole number, a value (`me.level`, `-me.con`) or dice (`-1d6`, `1d6+{me.con}`), rolled and added, logged under the optional `label`. `verb="set"` takes `key` and `to` (a number or a value). `verb="close"` closes the popup it is in. `verb="pick"` takes `slot` (a rules slot id) and `off`, and opens that slot's picker. `spend` and `refresh` come with resources (CHARACTER_MODEL.md section 4.4). Editable keys so far: `me.hp`, `me.xpNow` (Companion, Hexmarch #173). Scope keys added there: `me.xpNow`, `me.xpNext`, `me.carry.state`, `me.slotLabel.<slot>`, `me.shield`, `levels[].start`. |
+| `<hexmarch-field key="…" label="…" focus>` | A number box bound to an editable value (`me.hp`, `me.xpNow`); `focus` puts the cursor in it when its popup opens. |
 | `<hexmarch-action do="prep" key="…" off="…">text</hexmarch-action>` | Prepares magic at level `key` straight from a card; `off` names a value that disables it when set. On paper it prints as plain text. Every other tap is a `<hexmarch-go>`. |
 | `<hexmarch-go to="…" quick="…" key="…" off="…">text</hexmarch-go>` | A deep link into the screen sheet (Heph 2026-12-09): `to` is a panel name, or `panel.spot` for a `<hexmarch-anchor>` inside it; the screen unfolds that panel and scrolls to it. With `quick`, a tap first opens the small popup surface `quick-<quick>.html` from the same module, with a "Full editor ›" button that goes to `to`. `key` is handed to the popup's widgets (a slot, a preparation level). `off` disables it when set. Names use lowercase words joined by hyphens. |
 | `<hexmarch-anchor name="…">` | A spot inside a panel that `<hexmarch-go to="panel.name">` lands on. |
@@ -98,11 +103,11 @@ A layout file is a fragment of plain HTML using a **whitelist** of elements, plu
   <hexmarch-portrait></hexmarch-portrait>
   <div>
     <h2><hexmarch-value key="stats.name"></hexmarch-value></h2>
-    <small><hexmarch-value key="d.classLine"></hexmarch-value></small>
+    <small><hexmarch-value key="me.classLine"></hexmarch-value></small>
   </div>
 </div>
 <table class="saves">
-  <hexmarch-each list="d.saves" as="s">
+  <hexmarch-each list="me.saves" as="s">
     <tr><th><hexmarch-value key="s.name"></hexmarch-value></th>
         <td><hexmarch-roll check="save" key="s.id"><hexmarch-value key="s.target"></hexmarch-value></hexmarch-roll></td></tr>
   </hexmarch-each>
@@ -127,9 +132,9 @@ A layout can only show values that exist. They come from two places.
     "saves":      { "by": ["class", "level"], "rows": [ "…" ] }
   },
   "values": {
-    "d.strMod":   "lookup(abilityMod, stats.abilities.str)",
-    "d.saves":    "lookup(saves, stats.class, stats.level)",
-    "d.xpNext":   "lookup(xp, stats.class, stats.level + 1)"
+    "me.strMod":   "lookup(abilityMod, stats.abilities.str)",
+    "me.saves":    "lookup(saves, stats.class, stats.level)",
+    "me.xpNext":   "lookup(xp, stats.class, stats.level + 1)"
   }
 }
 ```
@@ -152,7 +157,7 @@ E9 and MM keep their current engine (`rules.ts`) at first, and the frame exposes
 When the Companion or Scribe opens a module with a layout, it checks:
 
 - that every element and attribute is on the whitelist
-- that every `key`, `list` and `check` resolves for that root and for every sheet, including keys inside an `hexmarch-if`. So a root defines every value it names for every sheet: e9-core's `d.magic` is always an object, with empty strings when there is no magic.
+- that every `key`, `list` and `check` resolves for that root and for every sheet, including keys inside an `hexmarch-if`. So a root defines every value it names for every sheet: e9-core's `me.magic` is always an object, with empty strings when there is no magic.
 - that every `<hexmarch-go to>` lands on a panel or anchor of the module's `screen` surface, and every `quick` names a `quick-<name>.html` surface
 - that `derive.json` has no cycles or missing rows
 - that the content fits each fixed surface at default size
