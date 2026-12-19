@@ -5,6 +5,7 @@ This module's version is its own. It does not follow the E9 Atlas (`modules/tool
 ## 0.4.19 (2026-12-19)
 
 - The castellan of the Pale Keep is now Sir John Staunton (Heph), after John Staunton, the real constable of Trim Castle in 1422. Only the name changes in the module text; the creature id is now `sir-john-staunton-the-castellan`.
+- The keep tavern's d6 rumour table has a new 1, Heph's: "The wolf-warriors that roam the countryside can't hurt a traveller if they hold up a cross woven from rushes." The missing-merchant rumour (was 1–2) is now 2.
 
 ## 0.4.18 (2026-12-19)
 
