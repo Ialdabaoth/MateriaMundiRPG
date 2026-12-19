@@ -108,14 +108,14 @@
      "site": "baile-atha-troim"
     }
    },
-   "sir-edward-the-castellan": {
-    "name": "Sir Edward the Castellan",
+   "sir-john-staunton-the-castellan": {
+    "name": "Sir John Staunton the Castellan",
     "kind": "npc",
     "is": "champion",
     "lair": {
      "site": "baile-atha-troim"
     },
-    "description": "The castellan is Sir Edward, a sixth-level war priest. He possesses an uncommon (+2) keen longsword, as well a legendary (+4) relic dagger which serves as the ‘ignition key’ for his golem armor, the Siege Perilous.\n\nSir Edward is a friendly man, and deeply committed to the defense of his people. He knows about the rumors of the orc caves and the Athach (ogre), but he feels that right now the beastfolk and Péistdaoine (lizardfolk) across the river are the primary threat. He can’t afford to send his men away from the keep to deal with something that’s only a rumor; even if the party comes back with proof, he’ll be more worried about leaving the keep undefended than about clearing out Crom Cruach’s temple.\n\nIf persuaded, may be willing to send a squad of guards with the party to help clear out the caves. This will consist of nine first-level warriors from the gatehouse commanded by a second-level sergeant."
+    "description": "The castellan is Sir John Staunton, a sixth-level war priest. He possesses an uncommon (+2) keen longsword, as well a legendary (+4) relic dagger which serves as the ‘ignition key’ for his golem armor, the Siege Perilous.\n\nSir John is a friendly man, and deeply committed to the defense of his people. He knows about the rumors of the orc caves and the Athach (ogre), but he feels that right now the beastfolk and Péistdaoine (lizardfolk) across the river are the primary threat. He can’t afford to send his men away from the keep to deal with something that’s only a rumor; even if the party comes back with proof, he’ll be more worried about leaving the keep undefended than about clearing out Crom Cruach’s temple.\n\nIf persuaded, may be willing to send a squad of guards with the party to help clear out the caves. This will consist of nine first-level warriors from the gatehouse commanded by a second-level sergeant."
    },
    "dame-macgeralt": {
     "name": "Dame MacGearailt",
