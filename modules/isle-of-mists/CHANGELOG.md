@@ -2,6 +2,11 @@
 
 This module's version is its own. It does not follow the E9 Atlas (`modules/tools/ATLAS_VERSION`) or the E9 Companion; a change to the tools or apps alone never bumps it. Bump it only for changes to this module's content (text, sites, creatures, encounters, maps), using the rules in [WORKFLOWS.md](../WORKFLOWS.md#versioning).
 
+## 0.4.19 (2026-12-19)
+
+- The castellan of the Pale Keep is now Sir John Staunton (Heph), after John Staunton, the real constable of Trim Castle in 1422. Only the name changes in the module text; the creature id is now `sir-john-staunton-the-castellan`.
+- The keep tavern's d6 rumour table has a new 1, Heph's: "The wolf-warriors that roam the countryside can't hurt a traveller if they hold up a cross woven from rushes." The missing-merchant rumour (was 1–2) is now 2.
+
 ## 0.4.18 (2026-12-19)
 
 - New site Mainistir Mhuire (St Mary's Abbey), the Augustinian abbey of Our Lady of Trim on the north bank of the Bóinn across from the Pale Keep (Heph). It sits at Heph's abbey centre, 53.5564332, -6.7885138, and shows from the League view down (rank 3). The Pale Keep's chapel is the keep's adjunct to Mainistir Mhuire (Heph).
