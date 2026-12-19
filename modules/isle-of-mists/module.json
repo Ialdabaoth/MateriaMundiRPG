@@ -5,7 +5,7 @@
  ],
  "title": "Beyond the Pale: The Isle of Mists, 1422",
  "short": "Beyond the Pale · The Isle of Mists, 1422",
- "version": "0.4.17",
+ "version": "0.4.18",
  "license": "CC-BY-4.0",
  "languages": {"ga": "Gaeilge", "en": "English"},
  "starts": [
@@ -161,6 +161,7 @@
  },
  "site_encounters": {
   "Baile Átha Troim": [{"map": "pale-keep", "label": "The Pale Keep"}],
+  "Mainistir Mhuire": [{"map": "mainistir-mhuire", "label": "St Mary's Abbey and the Yellow Steeple"}],
   "Móin Chluain Caoimhín (bog bodies)": [{"map": "bog-barrows", "label": "The Péistduine barrows"}],
   "Nead an Damháin Alla": [{"map": "nead-an-damhain-alla", "label": "The web across the road"}],
   "Dúnad Faoladh": [{"map": "dunad-faoladh", "label": "The wolf camp"}],
@@ -193,6 +194,7 @@
  },
  "site_ranks": {
   "Baile Átha Troim": 1,
+  "Mainistir Mhuire": 3,
   "Cill Chainnigh": 1,
   "Maigh Nuad": 1,
   "Carraig Fhearghais": 1,
@@ -292,6 +294,13 @@
      53.555548,
      -6.789539,
      "castle"
+    ],
+    [
+     "Mainistir Mhuire",
+     53.5564332,
+     -6.7885138,
+     "abbey",
+     "Augustinian abbey of St Mary; Our Lady of Trim"
     ],
     [
      "Cnoc na Teamhrach",
@@ -3844,6 +3853,9 @@
   },
   "Baile Átha Troim": {
    "en": "Trim"
+  },
+  "Mainistir Mhuire": {
+   "en": "St Mary's Abbey"
   },
   "Baile Átha Í": {
    "en": "Athy"

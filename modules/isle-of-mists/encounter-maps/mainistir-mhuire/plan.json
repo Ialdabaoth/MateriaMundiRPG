@@ -1,0 +1,542 @@
+{
+ "title": "Mainistir Mhuire: St Mary's Abbey, Trim",
+ "size": [
+  64,
+  56
+ ],
+ "px": 24,
+ "seed": 1422,
+ "style": "outdoor",
+ "ground": "grass",
+ "road": [
+  {
+   "path": [
+    [
+     29,
+     0
+    ],
+    [
+     29,
+     8
+    ],
+    [
+     28,
+     16
+    ],
+    [
+     26,
+     21.5
+    ]
+   ],
+   "w": 3
+  }
+ ],
+ "cobbles": [
+  {
+   "rect": [
+    21,
+    31.5,
+    17.5,
+    14
+   ],
+   "plain": true
+  }
+ ],
+ "walls": [
+  {
+   "path": [
+    [
+     2,
+     4
+    ],
+    [
+     26,
+     4
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "path": [
+    [
+     32,
+     4
+    ],
+    [
+     62,
+     4
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "path": [
+    [
+     62,
+     4
+    ],
+    [
+     62,
+     55
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "path": [
+    [
+     62,
+     55
+    ],
+    [
+     2,
+     55
+    ]
+   ],
+   "w": 1.0
+  },
+  {
+   "path": [
+    [
+     2,
+     55
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "w": 1.0
+  }
+ ],
+ "openings": [
+  {
+   "rect": [
+    27.2,
+    1,
+    3.6,
+    7
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "rect": [
+    26,
+    1.5,
+    6,
+    5
+   ],
+   "roof": "slate"
+  },
+  {
+   "rect": [
+    14,
+    22.5,
+    34,
+    6
+   ],
+   "roof": "lead"
+  },
+  {
+   "rect": [
+    47,
+    21,
+    8,
+    8.5
+   ],
+   "roof": "stone"
+  },
+  {
+   "rect": [
+    19,
+    28.5,
+    21.5,
+    3
+   ],
+   "roof": "slate"
+  },
+  {
+   "rect": [
+    19,
+    45.5,
+    21.5,
+    1.5
+   ],
+   "roof": "slate"
+  },
+  {
+   "rect": [
+    19,
+    31.5,
+    2,
+    14
+   ],
+   "roof": "slate"
+  },
+  {
+   "rect": [
+    38.5,
+    31.5,
+    2,
+    14
+   ],
+   "roof": "slate"
+  },
+  {
+   "rect": [
+    40.5,
+    28.5,
+    6.5,
+    24
+   ],
+   "roof": "slate"
+  },
+  {
+   "rect": [
+    11,
+    31,
+    8,
+    17
+   ],
+   "roof": "stone"
+  },
+  {
+   "rect": [
+    19,
+    47,
+    21.5,
+    6.5
+   ],
+   "roof": "slate"
+  }
+ ],
+ "trees": [
+  {
+   "in": {
+    "rect": [
+     50,
+     34,
+     11,
+     19
+    ]
+   },
+   "n": 18,
+   "kind": "oak",
+   "r": 1.2
+  },
+  {
+   "in": {
+    "rect": [
+     4,
+     6,
+     9,
+     14
+    ]
+   },
+   "n": 6,
+   "kind": "scrub",
+   "r": 0.7
+  }
+ ],
+ "marks": [
+  {
+   "t": "well",
+   "at": [
+    29.75,
+    38.5
+   ]
+  },
+  {
+   "t": "door",
+   "at": [
+    29,
+    22.5
+   ],
+   "dir": "h"
+  },
+  {
+   "t": "door",
+   "at": [
+    24,
+    28.5
+   ],
+   "dir": "h"
+  },
+  {
+   "t": "door",
+   "at": [
+    47,
+    25
+   ],
+   "dir": "v"
+  },
+  {
+   "t": "door",
+   "at": [
+    40.5,
+    36
+   ],
+   "dir": "v"
+  },
+  {
+   "t": "door",
+   "at": [
+    19,
+    40
+   ],
+   "dir": "v"
+  },
+  {
+   "t": "door",
+   "at": [
+    11,
+    36
+   ],
+   "dir": "v"
+  },
+  {
+   "t": "door",
+   "at": [
+    29,
+    47
+   ],
+   "dir": "h"
+  },
+  {
+   "t": "door",
+   "at": [
+    47,
+    33
+   ],
+   "dir": "v"
+  },
+  {
+   "t": "door",
+   "at": [
+    29,
+    6.5
+   ],
+   "dir": "h"
+  },
+  {
+   "t": "garden",
+   "at": [
+    56,
+    9
+   ],
+   "size": [
+    8,
+    3
+   ]
+  },
+  {
+   "t": "garden",
+   "at": [
+    56,
+    13.5
+   ],
+   "size": [
+    8,
+    3
+   ]
+  },
+  {
+   "t": "garden",
+   "at": [
+    56,
+    18
+   ],
+   "size": [
+    8,
+    3
+   ]
+  },
+  {
+   "t": "label",
+   "at": [
+    51,
+    25.25
+   ],
+   "text": "Yellow\nSteeple"
+  },
+  {
+   "t": "label",
+   "at": [
+    30,
+    25.5
+   ],
+   "text": "St Mary's church"
+  },
+  {
+   "t": "label",
+   "at": [
+    29.75,
+    35
+   ],
+   "text": "Cloister"
+  },
+  {
+   "t": "label",
+   "at": [
+    43.7,
+    40
+   ],
+   "text": "Chapter house",
+   "rot": 90
+  },
+  {
+   "t": "label",
+   "at": [
+    15,
+    39.5
+   ],
+   "text": "Talbot's Castle",
+   "rot": 90
+  },
+  {
+   "t": "label",
+   "at": [
+    29.75,
+    50.2
+   ],
+   "text": "Refectory"
+  },
+  {
+   "t": "label",
+   "at": [
+    29,
+    10.5
+   ],
+   "text": "Graveyard"
+  },
+  {
+   "t": "label",
+   "at": [
+    29,
+    3.4
+   ],
+   "text": "Gatehouse"
+  },
+  {
+   "t": "label",
+   "at": [
+    55.5,
+    44
+   ],
+   "text": "Orchard"
+  },
+  {
+   "t": "label",
+   "at": [
+    56,
+    6.3
+   ],
+   "text": "Garden"
+  }
+ ],
+ "areas": {
+  "gatehouse": {
+   "squares": [
+    25,
+    0,
+    8,
+    8
+   ],
+   "title": "The gatehouse"
+  },
+  "graveyard": {
+   "squares": [
+    3,
+    5,
+    45,
+    17
+   ],
+   "title": "The graveyard"
+  },
+  "church": {
+   "squares": [
+    14,
+    22,
+    33,
+    7
+   ],
+   "title": "St Mary's church"
+  },
+  "steeple": {
+   "squares": [
+    47,
+    21,
+    8,
+    9
+   ],
+   "title": "The Yellow Steeple"
+  },
+  "cloister": {
+   "squares": [
+    19,
+    28,
+    22,
+    19
+   ],
+   "title": "The cloister"
+  },
+  "chapter-house": {
+   "squares": [
+    40,
+    28,
+    7,
+    25
+   ],
+   "title": "The east range and chapter house"
+  },
+  "talbots-castle": {
+   "squares": [
+    11,
+    31,
+    8,
+    17
+   ],
+   "title": "Talbot's Castle"
+  },
+  "refectory": {
+   "squares": [
+    19,
+    47,
+    22,
+    7
+   ],
+   "title": "The refectory"
+  },
+  "garden": {
+   "squares": [
+    50,
+    6,
+    12,
+    24
+   ],
+   "title": "The garden"
+  },
+  "orchard": {
+   "squares": [
+    48,
+    32,
+    14,
+    22
+   ],
+   "title": "The orchard"
+  }
+ },
+ "anchor": {
+  "square": [
+   51,
+   25.25
+  ],
+  "ft": [
+   -64,
+   -22
+  ],
+  "rotate": 0
+ },
+ "notes": "Augustinian abbey of St Mary, Our Lady of Trim, on the north bank of the Bóinn across from the Pale Keep. The Pale Keep's chapel is the keep's adjunct to Mainistir Mhuire (Heph 2026-12-19). Placed at Heph's abbey centre 53.5564332, -6.7885138; the Yellow Steeple stands at the church's east end (Heph), on the surveyed tower point 53.556444, -6.788611 (Irish Stones). The steeple is the bell tower rebuilt after the fire of 1368; Talbot's Castle is the 1415 house Sir John Talbot made in the abbey's buildings; it is drawn as the west range, on Heph's pin 53.5562510, -6.7894049. The rest of the plan is a reconstruction of a typical Augustinian house (church, cloister to the south, east range and refectory), not a survey."
+}

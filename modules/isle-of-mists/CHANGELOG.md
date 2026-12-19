@@ -2,6 +2,11 @@
 
 This module's version is its own. It does not follow the E9 Atlas (`modules/tools/ATLAS_VERSION`) or the E9 Companion; a change to the tools or apps alone never bumps it. Bump it only for changes to this module's content (text, sites, creatures, encounters, maps), using the rules in [WORKFLOWS.md](../WORKFLOWS.md#versioning).
 
+## 0.4.18 (2026-12-19)
+
+- New site Mainistir Mhuire (St Mary's Abbey), the Augustinian abbey of Our Lady of Trim on the north bank of the Bóinn across from the Pale Keep (Heph). It sits at Heph's abbey centre, 53.5564332, -6.7885138, and shows from the League view down (rank 3). The Pale Keep's chapel is the keep's adjunct to Mainistir Mhuire (Heph).
+- New battle map `mainistir-mhuire` (64 × 56 squares): church, the Yellow Steeple at its east end (Heph), cloister, chapter house on the east range, refectory on the south range, Talbot's Castle (Sir John Talbot's house of 1415) as the west range on Heph's pin 53.5562510, -6.7894049, graveyard, garden, orchard and precinct wall with a gatehouse to the town. It is anchored so the steeple stands on its surveyed point, 53.556444, -6.788611. Apart from the steeple and Talbot's Castle, the layout is a reconstruction of a typical Augustinian house, not a survey.
+
 ## 0.4.17 (2026-11-29)
 
 - Rivers are baked into the 100-ft hexes (module.json `atlas.bake_rivers`, needs Hexmarch #90; Heph). Every hex a river's water touches rolls d6 + 6 × the share of the hex it covers: 1–2 no change, 3–4 bog, 5 or more water ("Lake or river"). Wide rivers such as the Bóinn at Trim become a strip of water hexes, and small streams leave scattered pools and marsh. The river lines are still drawn. The painted March PNGs in `atlas/terrain/` are unchanged; the baking happens when the Atlas is built.
