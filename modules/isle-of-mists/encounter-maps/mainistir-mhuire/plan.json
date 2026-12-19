@@ -34,9 +34,9 @@
  "cobbles": [
   {
    "rect": [
-    19.5,
+    21,
     31.5,
-    19,
+    17.5,
     14
    ],
    "plain": true
@@ -149,25 +149,25 @@
   },
   {
    "rect": [
-    17.5,
+    19,
     28.5,
-    23,
+    21.5,
     3
    ],
    "roof": "slate"
   },
   {
    "rect": [
-    17.5,
+    19,
     45.5,
-    23,
+    21.5,
     1.5
    ],
    "roof": "slate"
   },
   {
    "rect": [
-    17.5,
+    19,
     31.5,
     2,
     14
@@ -194,21 +194,21 @@
   },
   {
    "rect": [
-    10.5,
-    28.5,
-    7,
-    23.5
+    11,
+    31,
+    8,
+    17
    ],
-   "roof": "slate"
+   "roof": "stone"
   },
   {
    "rect": [
-    17.5,
+    19,
     47,
-    23,
+    21.5,
     6.5
    ],
-   "roof": "stone"
+   "roof": "slate"
   }
  ],
  "trees": [
@@ -243,7 +243,7 @@
   {
    "t": "well",
    "at": [
-    29,
+    29.75,
     38.5
    ]
   },
@@ -282,8 +282,16 @@
   {
    "t": "door",
    "at": [
-    17.5,
+    19,
     40
+   ],
+   "dir": "v"
+  },
+  {
+   "t": "door",
+   "at": [
+    11,
+    36
    ],
    "dir": "v"
   },
@@ -363,7 +371,7 @@
   {
    "t": "label",
    "at": [
-    29,
+    29.75,
     35
    ],
    "text": "Cloister"
@@ -380,19 +388,19 @@
   {
    "t": "label",
    "at": [
-    14,
-    40
+    15,
+    39.5
    ],
-   "text": "Guest hall",
+   "text": "Talbot's Castle",
    "rot": 90
   },
   {
    "t": "label",
    "at": [
-    29,
+    29.75,
     50.2
    ],
-   "text": "Talbot's Castle"
+   "text": "Refectory"
   },
   {
    "t": "label",
@@ -466,9 +474,9 @@
   },
   "cloister": {
    "squares": [
-    17,
+    19,
     28,
-    24,
+    22,
     19
    ],
    "title": "The cloister"
@@ -482,23 +490,23 @@
    ],
    "title": "The east range and chapter house"
   },
-  "guest-hall": {
-   "squares": [
-    10,
-    28,
-    8,
-    24
-   ],
-   "title": "The west range and guest hall"
-  },
   "talbots-castle": {
    "squares": [
-    17,
-    47,
-    24,
-    7
+    11,
+    31,
+    8,
+    17
    ],
    "title": "Talbot's Castle"
+  },
+  "refectory": {
+   "squares": [
+    19,
+    47,
+    22,
+    7
+   ],
+   "title": "The refectory"
   },
   "garden": {
    "squares": [
@@ -530,5 +538,5 @@
   ],
   "rotate": 0
  },
- "notes": "Augustinian abbey of St Mary, Our Lady of Trim, on the north bank of the Bóinn across from the Pale Keep. The Pale Keep's chapel is the keep's adjunct to Mainistir Mhuire (Heph 2026-12-19). Placed at Heph's abbey centre 53.5564332, -6.7885138; the Yellow Steeple stands at the church's east end (Heph), on the surveyed tower point 53.556444, -6.788611 (Irish Stones). The steeple is the bell tower rebuilt after the fire of 1368; Talbot's Castle is the 1415 house Sir John Talbot made in the abbey's buildings, drawn here on the south range where the old refectory stood. The rest of the plan is a reconstruction of a typical Augustinian house (church, cloister to the south, east and west ranges), not a survey."
+ "notes": "Augustinian abbey of St Mary, Our Lady of Trim, on the north bank of the Bóinn across from the Pale Keep. The Pale Keep's chapel is the keep's adjunct to Mainistir Mhuire (Heph 2026-12-19). Placed at Heph's abbey centre 53.5564332, -6.7885138; the Yellow Steeple stands at the church's east end (Heph), on the surveyed tower point 53.556444, -6.788611 (Irish Stones). The steeple is the bell tower rebuilt after the fire of 1368; Talbot's Castle is the 1415 house Sir John Talbot made in the abbey's buildings; it is drawn as the west range, on Heph's pin 53.5562510, -6.7894049. The rest of the plan is a reconstruction of a typical Augustinian house (church, cloister to the south, east range and refectory), not a survey."
 }
