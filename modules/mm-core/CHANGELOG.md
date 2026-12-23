@@ -6,6 +6,7 @@ Options are parts of the module a campaign can switch on. `e9` (Materia Mundi fo
 
 ## 0.2.0 (draft, in progress)
 
+- Creation steps read "Your spellbook" / "Your craftbook" (Companion 0.6.101 lets you roll or choose).
 - Beast companions as a retinue kind (`retinue.kinds` beast: count `beasts()`, by hd, from bestiary companions, Direct with Survival, p. 26).
 - Weapon `reach` is the total distance in paces (2E p. 31): polearms 2 (spear, glaive, halberd, quarterstaff, lance), reach weapons 3 (whip, chain whip, pike), as in e9-core.
 - Cantrip damage types in lower case everywhere (Heph 2026-12-11): Cone of Cold, Fireball, Lightning Bolt, Disintegrate.
