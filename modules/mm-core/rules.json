@@ -383,7 +383,7 @@
   "page": 12,
   "summary": "A non-human origin is two classes at once (three for elves). It needs twice (three times) the experience per level and raises every class together: one hit die and saving throw increase, then each class's own level-up bonus. When a magic-user class and an expert class both train a skill on the same level, the expert may not pick the skill the magic-user class raised."
  },
- "names": {"character": [{"when": "me.class == 'priest'", "format": "Level {level} {me.domain} {class}"}, {"when": "me.origin != 'human'", "format": "Level {level} {origin}"}, {"format": "Level {level} {class}"}]},
+ "names": {"character": [{"when": "me.class == 'priest'", "format": "Level {level} {me.domain} {class}"}, {"when": "me.origin != 'human'", "format": "Level {level} {origin}"}, {"format": "Level {level} {class}"}], "class": [{"when": "me.class == 'priest'", "format": "{class} ({me.domain})"}, {"format": "{class}"}]},
  "mechanics": {"opposed": {"Death": "Life", "Life": "Death", "Fate": "Freedom", "Freedom": "Fate", "War": "Peace", "Peace": "War", "Truth": "Beauty", "Beauty": "Truth", "Nature": "Artifice", "Artifice": "Nature"}},
  "attributes": [
   {"group": "faith", "label": "Faith", "type": "choice", "when": "me.class == 'priest'", "items": [{"id": "domain", "label": "Domain of faith", "options": ["Death", "Life", "Fate", "Freedom", "War", "Peace", "Truth", "Beauty", "Nature", "Artifice"]}]}
@@ -481,7 +481,8 @@
    ],
    "book": "Materia Mundi Compendium, Second Edition"
   },
-  {"id": "priest", "resources": {"pools": [{"id": "prepared", "casts": "if(slot.tag == lookup(mechanics.opposed, me.domain), [], [me.domain, 'Common'])", "about": "You choose a domain of faith when you become a priest. You may perform miracles of the associated domain, as well as common miracles, using any prayer strip of the same or higher circle, unless you prepared it with a miracle of the opposing domain."}]}}
+  {"id": "priest", "resources": {"pools": [{"id": "prepared", "casts": "if(slot.tag == lookup(mechanics.opposed, me.domain), [], [me.domain, 'Common'])",
+   "offer": "not has([me.domain, 'Common'], entry.tags[0])", "about": "You choose a domain of faith when you become a priest. You may perform miracles of the associated domain, as well as common miracles, using any prayer strip of the same or higher circle, unless you prepared it with a miracle of the opposing domain."}]}}
  ],
  "creation": [
   {"step": "domain", "do": "pick", "attribute": "domain", "label": "Domain of faith", "after": "class", "when": "me.class == 'priest'", "about": "Pick the aspect of the Divine you dedicate yourself to (p. 15, domains p. 110)."},
